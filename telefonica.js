@@ -553,7 +553,7 @@ window.telefonicaData = [
     "ref": "078-TEL-ART-BEL.C",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/078-TEL-ART-BEL.C.JPG",
+    "image": "fotos/telefonica/078-TEL-ART-BEL.C.jpg",
     "type": "Avulso"
   },
   {
@@ -573,7 +573,7 @@ window.telefonicaData = [
     "ref": "113-TEL-JUS-AV.14",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/113-TEL-JUS-AV.14.JPG",
+    "image": "fotos/telefonica/113-TEL-JUS-AV.14.jpg",
     "type": "Avulso"
   },
   {
@@ -593,7 +593,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.11-A flor",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.11-A flor.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.11-A flor.jpg",
     "type": "Avulso"
   },
   {
@@ -623,7 +623,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.14-Celular",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.14-Celular.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.14-Celular.jpg",
     "type": "Avulso"
   },
   {
@@ -643,7 +643,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.16-Dogtown",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.16-Dogtown.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.16-Dogtown.jpg",
     "type": "Avulso"
   },
   {
@@ -663,7 +663,7 @@ window.telefonicaData = [
     "ref": "001-TEL-CMG-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/001-TEL-CMG-AV.03.JPG",
+    "image": "fotos/telefonica/001-TEL-CMG-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -673,7 +673,7 @@ window.telefonicaData = [
     "ref": "001-TEL-CMG-AV.04",
     "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/001-TEL-CMG-AV.04.JPG",
+    "image": "fotos/telefonica/001-TEL-CMG-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -683,7 +683,7 @@ window.telefonicaData = [
     "ref": "001-TEL-CMG-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/001-TEL-CMG-AV.05.JPG",
+    "image": "fotos/telefonica/001-TEL-CMG-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -693,7 +693,7 @@ window.telefonicaData = [
     "ref": "001-TEL-CMG-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/001-TEL-CMG-AV.06.JPG",
+    "image": "fotos/telefonica/001-TEL-CMG-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -703,7 +703,7 @@ window.telefonicaData = [
     "ref": "001-TEL-CMG-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/001-TEL-CMG-AV.07.JPG",
+    "image": "fotos/telefonica/001-TEL-CMG-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -713,7 +713,7 @@ window.telefonicaData = [
     "ref": "001-TEL-CMG-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/001-TEL-CMG-AV.09.JPG",
+    "image": "fotos/telefonica/001-TEL-CMG-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -723,7 +723,7 @@ window.telefonicaData = [
     "ref": "001-TEL-CMG-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/001-TEL-CMG-AV.10.JPG",
+    "image": "fotos/telefonica/001-TEL-CMG-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -744,7 +744,7 @@ window.telefonicaData = [
     "ref": "003-TEL-ANV-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/003-TEL-ANV-AV.01.JPG",
+    "image": "fotos/telefonica/003-TEL-ANV-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -754,7 +754,7 @@ window.telefonicaData = [
     "ref": "003-TEL-ANV-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/003-TEL-ANV-AV.02.JPG",
+    "image": "fotos/telefonica/003-TEL-ANV-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -764,7 +764,7 @@ window.telefonicaData = [
     "ref": "003-TEL-ANV-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/003-TEL-ANV-AV.03.JPG",
+    "image": "fotos/telefonica/003-TEL-ANV-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -785,7 +785,7 @@ window.telefonicaData = [
     "ref": "004-TEL-FRU-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/004-TEL-FRU-AV.01.JPG",
+    "image": "fotos/telefonica/004-TEL-FRU-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -795,7 +795,7 @@ window.telefonicaData = [
     "ref": "005-TEL-TRA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/005-TEL-TRA-AV.02.JPG",
+    "image": "fotos/telefonica/005-TEL-TRA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -805,7 +805,7 @@ window.telefonicaData = [
     "ref": "005-TEL-TRA-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/005-TEL-TRA-AV.03.JPG",
+    "image": "fotos/telefonica/005-TEL-TRA-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -815,7 +815,7 @@ window.telefonicaData = [
     "ref": "005-TEL-TRA-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/005-TEL-TRA-AV.06.JPG",
+    "image": "fotos/telefonica/005-TEL-TRA-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -825,7 +825,7 @@ window.telefonicaData = [
     "ref": "005-TEL-TRA-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/005-TEL-TRA-AV.08.JPG",
+    "image": "fotos/telefonica/005-TEL-TRA-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -835,7 +835,7 @@ window.telefonicaData = [
     "ref": "005-TEL-TRA-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/005-TEL-TRA-AV.09.JPG",
+    "image": "fotos/telefonica/005-TEL-TRA-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -855,7 +855,7 @@ window.telefonicaData = [
     "ref": "006-TEL-FOL-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/006-TEL-FOL-AV.02.JPG",
+    "image": "fotos/telefonica/006-TEL-FOL-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -865,7 +865,7 @@ window.telefonicaData = [
     "ref": "006-TEL-FOL-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/006-TEL-FOL-AV.03.JPG",
+    "image": "fotos/telefonica/006-TEL-FOL-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -875,7 +875,7 @@ window.telefonicaData = [
     "ref": "006-TEL-FOL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/006-TEL-FOL-AV.04.JPG",
+    "image": "fotos/telefonica/006-TEL-FOL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -885,7 +885,7 @@ window.telefonicaData = [
     "ref": "007-TEL-IDO-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/007-TEL-IDO-AV.01.JPG",
+    "image": "fotos/telefonica/007-TEL-IDO-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -895,7 +895,7 @@ window.telefonicaData = [
     "ref": "007-TEL-IDO-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/007-TEL-IDO-AV.02.JPG",
+    "image": "fotos/telefonica/007-TEL-IDO-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -905,7 +905,7 @@ window.telefonicaData = [
     "ref": "007-TEL-IDO-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/007-TEL-IDO-AV.03.JPG",
+    "image": "fotos/telefonica/007-TEL-IDO-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -915,7 +915,7 @@ window.telefonicaData = [
     "ref": "007-TEL-IDO-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/007-TEL-IDO-AV.04.JPG",
+    "image": "fotos/telefonica/007-TEL-IDO-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -925,7 +925,7 @@ window.telefonicaData = [
     "ref": "007-TEL-IDO-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/007-TEL-IDO-AV.06.JPG",
+    "image": "fotos/telefonica/007-TEL-IDO-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -935,7 +935,7 @@ window.telefonicaData = [
     "ref": "008-TEL-IGR-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/008-TEL-IGR-AV.03.JPG",
+    "image": "fotos/telefonica/008-TEL-IGR-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -945,7 +945,7 @@ window.telefonicaData = [
     "ref": "008-TEL-IGR-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/008-TEL-IGR-AV.04.JPG",
+    "image": "fotos/telefonica/008-TEL-IGR-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -965,7 +965,7 @@ window.telefonicaData = [
     "ref": "008-TEL-IGR-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/008-TEL-IGR-AV.09.JPG",
+    "image": "fotos/telefonica/008-TEL-IGR-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -975,7 +975,7 @@ window.telefonicaData = [
     "ref": "009-TEL-EVE-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/009-TEL-EVE-AV.04.JPG",
+    "image": "fotos/telefonica/009-TEL-EVE-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -985,7 +985,7 @@ window.telefonicaData = [
     "ref": "010-TEL-DIA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/010-TEL-DIA-AV.01.JPG",
+    "image": "fotos/telefonica/010-TEL-DIA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -995,7 +995,7 @@ window.telefonicaData = [
     "ref": "010-TEL-DIA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/010-TEL-DIA-AV.02.JPG",
+    "image": "fotos/telefonica/010-TEL-DIA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1005,7 +1005,7 @@ window.telefonicaData = [
     "ref": "010-TEL-DIA-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/010-TEL-DIA-AV.03.JPG",
+    "image": "fotos/telefonica/010-TEL-DIA-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1025,7 +1025,7 @@ window.telefonicaData = [
     "ref": "011-TEL-LEN-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/011-TEL-LEN-AV.01.JPG",
+    "image": "fotos/telefonica/011-TEL-LEN-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1045,7 +1045,7 @@ window.telefonicaData = [
     "ref": "012-TEL-GAV-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/012-TEL-GAV-AV.01.JPG",
+    "image": "fotos/telefonica/012-TEL-GAV-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1055,7 +1055,7 @@ window.telefonicaData = [
     "ref": "013-TEL-U15-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/013-TEL-U15-AV.01.JPG",
+    "image": "fotos/telefonica/013-TEL-U15-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1065,7 +1065,7 @@ window.telefonicaData = [
     "ref": "013-TEL-U15-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/013-TEL-U15-AV.04.JPG",
+    "image": "fotos/telefonica/013-TEL-U15-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1075,7 +1075,7 @@ window.telefonicaData = [
     "ref": "013-TEL-U15-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/013-TEL-U15-AV.06.JPG",
+    "image": "fotos/telefonica/013-TEL-U15-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1085,7 +1085,7 @@ window.telefonicaData = [
     "ref": "014-TEL-ALI-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/014-TEL-ALI-AV.01.JPG",
+    "image": "fotos/telefonica/014-TEL-ALI-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1095,7 +1095,7 @@ window.telefonicaData = [
     "ref": "014-TEL-ALI-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/014-TEL-ALI-AV.02.JPG",
+    "image": "fotos/telefonica/014-TEL-ALI-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1105,7 +1105,7 @@ window.telefonicaData = [
     "ref": "015-TEL-AMA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/015-TEL-AMA-AV.01.JPG",
+    "image": "fotos/telefonica/015-TEL-AMA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1115,7 +1115,7 @@ window.telefonicaData = [
     "ref": "015-TEL-AMA-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/015-TEL-AMA-AV.04.JPG",
+    "image": "fotos/telefonica/015-TEL-AMA-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1125,7 +1125,7 @@ window.telefonicaData = [
     "ref": "015-TEL-AMA-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/015-TEL-AMA-AV.07.JPG",
+    "image": "fotos/telefonica/015-TEL-AMA-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -1135,7 +1135,7 @@ window.telefonicaData = [
     "ref": "015-TEL-AMA-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/015-TEL-AMA-AV.08.JPG",
+    "image": "fotos/telefonica/015-TEL-AMA-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -1145,7 +1145,7 @@ window.telefonicaData = [
     "ref": "015-TEL-AMA-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/015-TEL-AMA-AV.09.JPG",
+    "image": "fotos/telefonica/015-TEL-AMA-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -1185,7 +1185,7 @@ window.telefonicaData = [
     "ref": "018-TEL-DMA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/018-TEL-DMA-AV.02.JPG",
+    "image": "fotos/telefonica/018-TEL-DMA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1195,7 +1195,7 @@ window.telefonicaData = [
     "ref": "019-TEL-MAE-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/019-TEL-MAE-AV.01.JPG",
+    "image": "fotos/telefonica/019-TEL-MAE-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1205,7 +1205,7 @@ window.telefonicaData = [
     "ref": "019-TEL-MAE-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/019-TEL-MAE-AV.04.JPG",
+    "image": "fotos/telefonica/019-TEL-MAE-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1215,7 +1215,7 @@ window.telefonicaData = [
     "ref": "019-TEL-MAE-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/019-TEL-MAE-AV.05.JPG",
+    "image": "fotos/telefonica/019-TEL-MAE-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -1225,7 +1225,7 @@ window.telefonicaData = [
     "ref": "019-TEL-MAE-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/019-TEL-MAE-AV.06.JPG",
+    "image": "fotos/telefonica/019-TEL-MAE-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1235,7 +1235,7 @@ window.telefonicaData = [
     "ref": "019-TEL-MAE-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/019-TEL-MAE-AV.07.JPG",
+    "image": "fotos/telefonica/019-TEL-MAE-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -1245,7 +1245,7 @@ window.telefonicaData = [
     "ref": "019-TEL-MAE-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/019-TEL-MAE-AV.09.JPG",
+    "image": "fotos/telefonica/019-TEL-MAE-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -1255,7 +1255,7 @@ window.telefonicaData = [
     "ref": "019-TEL-MAE-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/019-TEL-MAE-AV.10.JPG",
+    "image": "fotos/telefonica/019-TEL-MAE-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -1265,7 +1265,7 @@ window.telefonicaData = [
     "ref": "020-TEL-HMU-AV.28",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/020-TEL-HMU-AV.28.JPG",
+    "image": "fotos/telefonica/020-TEL-HMU-AV.28.jpg",
     "type": "Avulso"
   },
   {
@@ -1285,7 +1285,7 @@ window.telefonicaData = [
     "ref": "021-TEL-PAZ-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/021-TEL-PAZ-AV.02.JPG",
+    "image": "fotos/telefonica/021-TEL-PAZ-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1295,7 +1295,7 @@ window.telefonicaData = [
     "ref": "022-TEL-NLI-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/022-TEL-NLI-AV.01.JPG",
+    "image": "fotos/telefonica/022-TEL-NLI-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1305,7 +1305,7 @@ window.telefonicaData = [
     "ref": "023-TEL-BAR-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/023-TEL-BAR-AV.02.JPG",
+    "image": "fotos/telefonica/023-TEL-BAR-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1325,7 +1325,7 @@ window.telefonicaData = [
     "ref": "024-TEL-BRA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/024-TEL-BRA-AV.01.JPG",
+    "image": "fotos/telefonica/024-TEL-BRA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1335,7 +1335,7 @@ window.telefonicaData = [
     "ref": "024-TEL-BRA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/024-TEL-BRA-AV.02.JPG",
+    "image": "fotos/telefonica/024-TEL-BRA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1345,7 +1345,7 @@ window.telefonicaData = [
     "ref": "024-TEL-BRA-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/024-TEL-BRA-AV.03.JPG",
+    "image": "fotos/telefonica/024-TEL-BRA-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1355,7 +1355,7 @@ window.telefonicaData = [
     "ref": "024-TEL-BRA-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/024-TEL-BRA-AV.04.JPG",
+    "image": "fotos/telefonica/024-TEL-BRA-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1365,7 +1365,7 @@ window.telefonicaData = [
     "ref": "024-TEL-BRA-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/024-TEL-BRA-AV.05.JPG",
+    "image": "fotos/telefonica/024-TEL-BRA-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -1375,7 +1375,7 @@ window.telefonicaData = [
     "ref": "025-TEL-OSA-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/025-TEL-OSA-AV.06.JPG",
+    "image": "fotos/telefonica/025-TEL-OSA-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1395,7 +1395,7 @@ window.telefonicaData = [
     "ref": "026-TEL-PRU-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/026-TEL-PRU-AV.01.JPG",
+    "image": "fotos/telefonica/026-TEL-PRU-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1405,7 +1405,7 @@ window.telefonicaData = [
     "ref": "026-TEL-PRU-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/026-TEL-PRU-AV.06.JPG",
+    "image": "fotos/telefonica/026-TEL-PRU-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1435,7 +1435,7 @@ window.telefonicaData = [
     "ref": "028-TEL-SSO-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/028-TEL-SSO-AV.01.JPG",
+    "image": "fotos/telefonica/028-TEL-SSO-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1445,7 +1445,7 @@ window.telefonicaData = [
     "ref": "028-TEL-SSO-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/028-TEL-SSO-AV.02.JPG",
+    "image": "fotos/telefonica/028-TEL-SSO-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1455,7 +1455,7 @@ window.telefonicaData = [
     "ref": "028-TEL-SSO-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/028-TEL-SSO-AV.03.JPG",
+    "image": "fotos/telefonica/028-TEL-SSO-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1465,7 +1465,7 @@ window.telefonicaData = [
     "ref": "029-TEL-FUT-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/029-TEL-FUT-AV.05.JPG",
+    "image": "fotos/telefonica/029-TEL-FUT-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -1475,7 +1475,7 @@ window.telefonicaData = [
     "ref": "029-TEL-FUT-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/029-TEL-FUT-AV.06.JPG",
+    "image": "fotos/telefonica/029-TEL-FUT-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1485,7 +1485,7 @@ window.telefonicaData = [
     "ref": "029-TEL-FUT-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/029-TEL-FUT-AV.07.JPG",
+    "image": "fotos/telefonica/029-TEL-FUT-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -1495,7 +1495,7 @@ window.telefonicaData = [
     "ref": "029-TEL-FUT-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/029-TEL-FUT-AV.08.JPG",
+    "image": "fotos/telefonica/029-TEL-FUT-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -1505,7 +1505,7 @@ window.telefonicaData = [
     "ref": "030-TEL-VAU-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/030-TEL-VAU-AV.01.JPG",
+    "image": "fotos/telefonica/030-TEL-VAU-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1515,7 +1515,7 @@ window.telefonicaData = [
     "ref": "030-TEL-VAU-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/030-TEL-VAU-AV.04.JPG",
+    "image": "fotos/telefonica/030-TEL-VAU-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1525,7 +1525,7 @@ window.telefonicaData = [
     "ref": "031-TEL-CDR-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/031-TEL-CDR-AV.02.JPG",
+    "image": "fotos/telefonica/031-TEL-CDR-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1535,7 +1535,7 @@ window.telefonicaData = [
     "ref": "032-TEL-AMI-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/032-TEL-AMI-AV.01.JPG",
+    "image": "fotos/telefonica/032-TEL-AMI-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1545,7 +1545,7 @@ window.telefonicaData = [
     "ref": "032-TEL-AMI-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/032-TEL-AMI-AV.02.JPG",
+    "image": "fotos/telefonica/032-TEL-AMI-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1555,7 +1555,7 @@ window.telefonicaData = [
     "ref": "032-TEL-AMI-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/032-TEL-AMI-AV.03.JPG",
+    "image": "fotos/telefonica/032-TEL-AMI-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1565,7 +1565,7 @@ window.telefonicaData = [
     "ref": "032-TEL-AMI-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/032-TEL-AMI-AV.04.JPG",
+    "image": "fotos/telefonica/032-TEL-AMI-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1575,7 +1575,7 @@ window.telefonicaData = [
     "ref": "032-TEL-AMI-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/032-TEL-AMI-AV.05.JPG",
+    "image": "fotos/telefonica/032-TEL-AMI-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -1585,7 +1585,7 @@ window.telefonicaData = [
     "ref": "033-TEL-ANO-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/033-TEL-ANO-AV.06.JPG",
+    "image": "fotos/telefonica/033-TEL-ANO-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1595,7 +1595,7 @@ window.telefonicaData = [
     "ref": "034-TEL-ESP-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/034-TEL-ESP-AV.01.JPG",
+    "image": "fotos/telefonica/034-TEL-ESP-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1605,7 +1605,7 @@ window.telefonicaData = [
     "ref": "034-TEL-ESP-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/034-TEL-ESP-AV.04.JPG",
+    "image": "fotos/telefonica/034-TEL-ESP-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1615,7 +1615,7 @@ window.telefonicaData = [
     "ref": "035-TEL-FLO-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/035-TEL-FLO-AV.01.JPG",
+    "image": "fotos/telefonica/035-TEL-FLO-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1625,7 +1625,7 @@ window.telefonicaData = [
     "ref": "035-TEL-FLO-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/035-TEL-FLO-AV.02.JPG",
+    "image": "fotos/telefonica/035-TEL-FLO-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1635,7 +1635,7 @@ window.telefonicaData = [
     "ref": "035-TEL-FLO-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/035-TEL-FLO-AV.03.JPG",
+    "image": "fotos/telefonica/035-TEL-FLO-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1645,7 +1645,7 @@ window.telefonicaData = [
     "ref": "035-TEL-FLO-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/035-TEL-FLO-AV.04.JPG",
+    "image": "fotos/telefonica/035-TEL-FLO-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1655,7 +1655,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.01.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1665,7 +1665,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.02.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1675,7 +1675,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.03.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1685,7 +1685,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.04.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1695,7 +1695,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.05.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -1705,7 +1705,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.06.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1715,7 +1715,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.07.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -1725,7 +1725,7 @@ window.telefonicaData = [
     "ref": "036-TEL-PEI-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/036-TEL-PEI-AV.08.JPG",
+    "image": "fotos/telefonica/036-TEL-PEI-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -1735,7 +1735,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.01.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1745,7 +1745,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.02.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1755,7 +1755,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.03.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1765,7 +1765,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.04.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1775,7 +1775,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.05.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -1785,7 +1785,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.06.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1795,7 +1795,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.07.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -1805,7 +1805,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.08.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -1815,7 +1815,7 @@ window.telefonicaData = [
     "ref": "037-TEL-CPA-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/037-TEL-CPA-AV.09.JPG",
+    "image": "fotos/telefonica/037-TEL-CPA-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -1825,7 +1825,7 @@ window.telefonicaData = [
     "ref": "038-TEL-NEG-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/038-TEL-NEG-AV.02.JPG",
+    "image": "fotos/telefonica/038-TEL-NEG-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1835,7 +1835,7 @@ window.telefonicaData = [
     "ref": "038-TEL-NEG-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/038-TEL-NEG-AV.04.JPG",
+    "image": "fotos/telefonica/038-TEL-NEG-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1845,7 +1845,7 @@ window.telefonicaData = [
     "ref": "039-TEL-PRO-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/039-TEL-PRO-AV.01.JPG",
+    "image": "fotos/telefonica/039-TEL-PRO-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1865,7 +1865,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/040-TEL-CID-AV.01.JPG",
+    "image": "fotos/telefonica/040-TEL-CID-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1875,7 +1875,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/040-TEL-CID-AV.04.JPG",
+    "image": "fotos/telefonica/040-TEL-CID-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1885,7 +1885,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/040-TEL-CID-AV.05.JPG",
+    "image": "fotos/telefonica/040-TEL-CID-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -1895,7 +1895,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/040-TEL-CID-AV.06.JPG",
+    "image": "fotos/telefonica/040-TEL-CID-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -1905,7 +1905,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/040-TEL-CID-AV.07.JPG",
+    "image": "fotos/telefonica/040-TEL-CID-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -1915,7 +1915,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/040-TEL-CID-AV.08.JPG",
+    "image": "fotos/telefonica/040-TEL-CID-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -1925,7 +1925,7 @@ window.telefonicaData = [
     "ref": "041-TEL-ESV-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/041-TEL-ESV-AV.01.JPG",
+    "image": "fotos/telefonica/041-TEL-ESV-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1935,7 +1935,7 @@ window.telefonicaData = [
     "ref": "042-TEL-DRI-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/042-TEL-DRI-AV.02.JPG",
+    "image": "fotos/telefonica/042-TEL-DRI-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1945,7 +1945,7 @@ window.telefonicaData = [
     "ref": "042-TEL-DRI-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/042-TEL-DRI-AV.04.JPG",
+    "image": "fotos/telefonica/042-TEL-DRI-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -1955,7 +1955,7 @@ window.telefonicaData = [
     "ref": "042-TEL-DRI-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/042-TEL-DRI-AV.08.JPG",
+    "image": "fotos/telefonica/042-TEL-DRI-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -1965,7 +1965,7 @@ window.telefonicaData = [
     "ref": "043-TEL-COL-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/043-TEL-COL-AV.01.JPG",
+    "image": "fotos/telefonica/043-TEL-COL-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -1975,7 +1975,7 @@ window.telefonicaData = [
     "ref": "043-TEL-COL-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/043-TEL-COL-AV.02.JPG",
+    "image": "fotos/telefonica/043-TEL-COL-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -1985,7 +1985,7 @@ window.telefonicaData = [
     "ref": "043-TEL-COL-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/043-TEL-COL-AV.03.JPG",
+    "image": "fotos/telefonica/043-TEL-COL-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -1995,7 +1995,7 @@ window.telefonicaData = [
     "ref": "043-TEL-COL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/043-TEL-COL-AV.04.JPG",
+    "image": "fotos/telefonica/043-TEL-COL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2005,7 +2005,7 @@ window.telefonicaData = [
     "ref": "043-TEL-COL-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/043-TEL-COL-AV.06.JPG",
+    "image": "fotos/telefonica/043-TEL-COL-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -2015,7 +2015,7 @@ window.telefonicaData = [
     "ref": "043-TEL-COL-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/043-TEL-COL-AV.07.JPG",
+    "image": "fotos/telefonica/043-TEL-COL-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -2025,7 +2025,7 @@ window.telefonicaData = [
     "ref": "044-TEL-DBA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/044-TEL-DBA-AV.01.JPG",
+    "image": "fotos/telefonica/044-TEL-DBA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2035,7 +2035,7 @@ window.telefonicaData = [
     "ref": "045-TEL-BAN-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/045-TEL-BAN-AV.02.JPG",
+    "image": "fotos/telefonica/045-TEL-BAN-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2055,7 +2055,7 @@ window.telefonicaData = [
     "ref": "046-TEL-PAS-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/046-TEL-PAS-AV.01.JPG",
+    "image": "fotos/telefonica/046-TEL-PAS-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2065,7 +2065,7 @@ window.telefonicaData = [
     "ref": "046-TEL-PAS-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/046-TEL-PAS-AV.02.JPG",
+    "image": "fotos/telefonica/046-TEL-PAS-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2085,7 +2085,7 @@ window.telefonicaData = [
     "ref": "047-TEL-DIC-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/047-TEL-DIC-AV.02.JPG",
+    "image": "fotos/telefonica/047-TEL-DIC-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2095,7 +2095,7 @@ window.telefonicaData = [
     "ref": "047-TEL-DIC-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/047-TEL-DIC-AV.07.JPG",
+    "image": "fotos/telefonica/047-TEL-DIC-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -2105,7 +2105,7 @@ window.telefonicaData = [
     "ref": "047-TEL-DIC-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/047-TEL-DIC-AV.09.JPG",
+    "image": "fotos/telefonica/047-TEL-DIC-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -2115,7 +2115,7 @@ window.telefonicaData = [
     "ref": "048-TEL-REF-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/048-TEL-REF-AV.03.JPG",
+    "image": "fotos/telefonica/048-TEL-REF-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2125,7 +2125,7 @@ window.telefonicaData = [
     "ref": "048-TEL-REF-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/048-TEL-REF-AV.04.JPG",
+    "image": "fotos/telefonica/048-TEL-REF-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2135,7 +2135,7 @@ window.telefonicaData = [
     "ref": "048-TEL-REF-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/048-TEL-REF-AV.07.JPG",
+    "image": "fotos/telefonica/048-TEL-REF-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -2145,7 +2145,7 @@ window.telefonicaData = [
     "ref": "048-TEL-REF-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/048-TEL-REF-AV.10.JPG",
+    "image": "fotos/telefonica/048-TEL-REF-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -2155,7 +2155,7 @@ window.telefonicaData = [
     "ref": "049-TEL-VOL-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/049-TEL-VOL-AV.01.JPG",
+    "image": "fotos/telefonica/049-TEL-VOL-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2165,7 +2165,7 @@ window.telefonicaData = [
     "ref": "049-TEL-VOL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/049-TEL-VOL-AV.04.JPG",
+    "image": "fotos/telefonica/049-TEL-VOL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2175,7 +2175,7 @@ window.telefonicaData = [
     "ref": "049-TEL-VOL-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/049-TEL-VOL-AV.05.JPG",
+    "image": "fotos/telefonica/049-TEL-VOL-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -2185,7 +2185,7 @@ window.telefonicaData = [
     "ref": "049-TEL-VOL-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/049-TEL-VOL-AV.06.JPG",
+    "image": "fotos/telefonica/049-TEL-VOL-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -2206,7 +2206,7 @@ window.telefonicaData = [
     "ref": "050-TEL-FOL-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/050-TEL-FOL-AV.01.JPG",
+    "image": "fotos/telefonica/050-TEL-FOL-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2216,7 +2216,7 @@ window.telefonicaData = [
     "ref": "051-TEL-URB-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/051-TEL-URB-AV.02.JPG",
+    "image": "fotos/telefonica/051-TEL-URB-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2226,7 +2226,7 @@ window.telefonicaData = [
     "ref": "051-TEL-URB-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/051-TEL-URB-AV.04.JPG",
+    "image": "fotos/telefonica/051-TEL-URB-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2236,7 +2236,7 @@ window.telefonicaData = [
     "ref": "052-TEL-SOL-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/052-TEL-SOL-AV.02.JPG",
+    "image": "fotos/telefonica/052-TEL-SOL-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2246,7 +2246,7 @@ window.telefonicaData = [
     "ref": "052-TEL-SOL-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/052-TEL-SOL-AV.03.JPG",
+    "image": "fotos/telefonica/052-TEL-SOL-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2256,7 +2256,7 @@ window.telefonicaData = [
     "ref": "052-TEL-SOL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/052-TEL-SOL-AV.04.JPG",
+    "image": "fotos/telefonica/052-TEL-SOL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2266,7 +2266,7 @@ window.telefonicaData = [
     "ref": "052-TEL-SOL-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/052-TEL-SOL-AV.05.JPG",
+    "image": "fotos/telefonica/052-TEL-SOL-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -2276,7 +2276,7 @@ window.telefonicaData = [
     "ref": "053-TEL-MIL-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/053-TEL-MIL-AV.02.JPG",
+    "image": "fotos/telefonica/053-TEL-MIL-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2286,7 +2286,7 @@ window.telefonicaData = [
     "ref": "053-TEL-MIL-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/053-TEL-MIL-AV.03.JPG",
+    "image": "fotos/telefonica/053-TEL-MIL-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2296,7 +2296,7 @@ window.telefonicaData = [
     "ref": "053-TEL-MIL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/053-TEL-MIL-AV.04.JPG",
+    "image": "fotos/telefonica/053-TEL-MIL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2306,7 +2306,7 @@ window.telefonicaData = [
     "ref": "054-TEL-TER-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/054-TEL-TER-AV.01.JPG",
+    "image": "fotos/telefonica/054-TEL-TER-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2316,7 +2316,7 @@ window.telefonicaData = [
     "ref": "054-TEL-TER-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/054-TEL-TER-AV.04.JPG",
+    "image": "fotos/telefonica/054-TEL-TER-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2326,7 +2326,7 @@ window.telefonicaData = [
     "ref": "055-TEL-89F-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/055-TEL-89F-AV.02.JPG",
+    "image": "fotos/telefonica/055-TEL-89F-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2336,7 +2336,7 @@ window.telefonicaData = [
     "ref": "056-TEL-MON-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/056-TEL-MON-AV.01.JPG",
+    "image": "fotos/telefonica/056-TEL-MON-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2346,7 +2346,7 @@ window.telefonicaData = [
     "ref": "056-TEL-MON-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/056-TEL-MON-AV.02.JPG",
+    "image": "fotos/telefonica/056-TEL-MON-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2356,7 +2356,7 @@ window.telefonicaData = [
     "ref": "056-TEL-MON-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/056-TEL-MON-AV.03.JPG",
+    "image": "fotos/telefonica/056-TEL-MON-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2366,7 +2366,7 @@ window.telefonicaData = [
     "ref": "057-TEL-JUN-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/057-TEL-JUN-AV.02.JPG",
+    "image": "fotos/telefonica/057-TEL-JUN-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2376,7 +2376,7 @@ window.telefonicaData = [
     "ref": "057-TEL-JUN-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/057-TEL-JUN-AV.03.JPG",
+    "image": "fotos/telefonica/057-TEL-JUN-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2386,7 +2386,7 @@ window.telefonicaData = [
     "ref": "057-TEL-JUN-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/057-TEL-JUN-AV.04.JPG",
+    "image": "fotos/telefonica/057-TEL-JUN-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2396,7 +2396,7 @@ window.telefonicaData = [
     "ref": "058-TEL-EOL-AV.23",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/058-TEL-EOL-AV.23.JPG",
+    "image": "fotos/telefonica/058-TEL-EOL-AV.23.jpg",
     "type": "Avulso"
   },
   {
@@ -2406,7 +2406,7 @@ window.telefonicaData = [
     "ref": "059-TEL-NAT-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/059-TEL-NAT-AV.02.JPG",
+    "image": "fotos/telefonica/059-TEL-NAT-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2416,7 +2416,7 @@ window.telefonicaData = [
     "ref": "060-TEL-COM-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/060-TEL-COM-AV.02.JPG",
+    "image": "fotos/telefonica/060-TEL-COM-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2426,7 +2426,7 @@ window.telefonicaData = [
     "ref": "061-TEL-CRI-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/061-TEL-CRI-AV.01.JPG",
+    "image": "fotos/telefonica/061-TEL-CRI-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2436,7 +2436,7 @@ window.telefonicaData = [
     "ref": "061-TEL-CRI-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/061-TEL-CRI-AV.03.JPG",
+    "image": "fotos/telefonica/061-TEL-CRI-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2446,7 +2446,7 @@ window.telefonicaData = [
     "ref": "061-TEL-CRI-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/061-TEL-CRI-AV.04.JPG",
+    "image": "fotos/telefonica/061-TEL-CRI-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2456,7 +2456,7 @@ window.telefonicaData = [
     "ref": "062-TEL-VER-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/062-TEL-VER-AV.02.JPG",
+    "image": "fotos/telefonica/062-TEL-VER-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2466,7 +2466,7 @@ window.telefonicaData = [
     "ref": "062-TEL-VER-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/062-TEL-VER-AV.03.JPG",
+    "image": "fotos/telefonica/062-TEL-VER-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2476,7 +2476,7 @@ window.telefonicaData = [
     "ref": "062-TEL-VER-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/062-TEL-VER-AV.04.JPG",
+    "image": "fotos/telefonica/062-TEL-VER-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2486,7 +2486,7 @@ window.telefonicaData = [
     "ref": "062-TEL-VER-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/062-TEL-VER-AV.05.JPG",
+    "image": "fotos/telefonica/062-TEL-VER-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -2496,7 +2496,7 @@ window.telefonicaData = [
     "ref": "063-TEL-CAR-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/063-TEL-CAR-AV.01.JPG",
+    "image": "fotos/telefonica/063-TEL-CAR-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2516,7 +2516,7 @@ window.telefonicaData = [
     "ref": "064-TEL-DAT-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/064-TEL-DAT-AV.01.JPG",
+    "image": "fotos/telefonica/064-TEL-DAT-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2526,7 +2526,7 @@ window.telefonicaData = [
     "ref": "065-TEL-VIT-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/065-TEL-VIT-AV.01.JPG",
+    "image": "fotos/telefonica/065-TEL-VIT-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2536,7 +2536,7 @@ window.telefonicaData = [
     "ref": "065-TEL-VIT-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/065-TEL-VIT-AV.02.JPG",
+    "image": "fotos/telefonica/065-TEL-VIT-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2546,7 +2546,7 @@ window.telefonicaData = [
     "ref": "065-TEL-VIT-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/065-TEL-VIT-AV.05.JPG",
+    "image": "fotos/telefonica/065-TEL-VIT-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -2556,7 +2556,7 @@ window.telefonicaData = [
     "ref": "066-TEL-VOL-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/066-TEL-VOL-AV.01.JPG",
+    "image": "fotos/telefonica/066-TEL-VOL-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2566,7 +2566,7 @@ window.telefonicaData = [
     "ref": "066-TEL-VOL-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/066-TEL-VOL-AV.02.JPG",
+    "image": "fotos/telefonica/066-TEL-VOL-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2576,7 +2576,7 @@ window.telefonicaData = [
     "ref": "066-TEL-VOL-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/066-TEL-VOL-AV.03.JPG",
+    "image": "fotos/telefonica/066-TEL-VOL-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2586,7 +2586,7 @@ window.telefonicaData = [
     "ref": "066-TEL-VOL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/066-TEL-VOL-AV.04.JPG",
+    "image": "fotos/telefonica/066-TEL-VOL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2596,7 +2596,7 @@ window.telefonicaData = [
     "ref": "066-TEL-VOL-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/066-TEL-VOL-AV.05.JPG",
+    "image": "fotos/telefonica/066-TEL-VOL-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -2606,7 +2606,7 @@ window.telefonicaData = [
     "ref": "067-TEL-PRA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/067-TEL-PRA-AV.01.JPG",
+    "image": "fotos/telefonica/067-TEL-PRA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2616,7 +2616,7 @@ window.telefonicaData = [
     "ref": "067-TEL-PRA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/067-TEL-PRA-AV.02.JPG",
+    "image": "fotos/telefonica/067-TEL-PRA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2626,7 +2626,7 @@ window.telefonicaData = [
     "ref": "067-TEL-PRA-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/067-TEL-PRA-AV.03.JPG",
+    "image": "fotos/telefonica/067-TEL-PRA-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2636,7 +2636,7 @@ window.telefonicaData = [
     "ref": "067-TEL-PRA-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/067-TEL-PRA-AV.04.JPG",
+    "image": "fotos/telefonica/067-TEL-PRA-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2646,7 +2646,7 @@ window.telefonicaData = [
     "ref": "067-TEL-PRA-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/067-TEL-PRA-AV.05.JPG",
+    "image": "fotos/telefonica/067-TEL-PRA-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -2656,7 +2656,7 @@ window.telefonicaData = [
     "ref": "068-TEL-EST-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/068-TEL-EST-AV.02.JPG",
+    "image": "fotos/telefonica/068-TEL-EST-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2666,7 +2666,7 @@ window.telefonicaData = [
     "ref": "068-TEL-EST-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/068-TEL-EST-AV.03.JPG",
+    "image": "fotos/telefonica/068-TEL-EST-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2676,7 +2676,7 @@ window.telefonicaData = [
     "ref": "068-TEL-EST-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/068-TEL-EST-AV.04.JPG",
+    "image": "fotos/telefonica/068-TEL-EST-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2686,7 +2686,7 @@ window.telefonicaData = [
     "ref": "068-TEL-EST-AV.12",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/068-TEL-EST-AV.12.JPG",
+    "image": "fotos/telefonica/068-TEL-EST-AV.12.jpg",
     "type": "Avulso"
   },
   {
@@ -2696,7 +2696,7 @@ window.telefonicaData = [
     "ref": "068-TEL-EST-AV.20",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/068-TEL-EST-AV.20.JPG",
+    "image": "fotos/telefonica/068-TEL-EST-AV.20.jpg",
     "type": "Avulso"
   },
   {
@@ -2706,7 +2706,7 @@ window.telefonicaData = [
     "ref": "068-TEL-EST-AV.25",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/068-TEL-EST-AV.25.JPG",
+    "image": "fotos/telefonica/068-TEL-EST-AV.25.jpg",
     "type": "Avulso"
   },
   {
@@ -2716,7 +2716,7 @@ window.telefonicaData = [
     "ref": "068-TEL-EST-AV.27",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/068-TEL-EST-AV.27.JPG",
+    "image": "fotos/telefonica/068-TEL-EST-AV.27.jpg",
     "type": "Avulso"
   },
   {
@@ -2726,7 +2726,7 @@ window.telefonicaData = [
     "ref": "069-TEL-CAV-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/069-TEL-CAV-AV.01.JPG",
+    "image": "fotos/telefonica/069-TEL-CAV-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2736,7 +2736,7 @@ window.telefonicaData = [
     "ref": "069-TEL-CAV-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/069-TEL-CAV-AV.02.JPG",
+    "image": "fotos/telefonica/069-TEL-CAV-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2746,7 +2746,7 @@ window.telefonicaData = [
     "ref": "069-TEL-CAV-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/069-TEL-CAV-AV.03.JPG",
+    "image": "fotos/telefonica/069-TEL-CAV-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2756,7 +2756,7 @@ window.telefonicaData = [
     "ref": "069-TEL-CAV-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/069-TEL-CAV-AV.04.JPG",
+    "image": "fotos/telefonica/069-TEL-CAV-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2806,7 +2806,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.05.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -2816,7 +2816,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.08.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -2826,7 +2826,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.13",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.13.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.13.jpg",
     "type": "Avulso"
   },
   {
@@ -2836,7 +2836,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.16",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.16.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.16.jpg",
     "type": "Avulso"
   },
   {
@@ -2846,7 +2846,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.19",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.19.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.19.jpg",
     "type": "Avulso"
   },
   {
@@ -2856,7 +2856,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.21",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.21.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.21.jpg",
     "type": "Avulso"
   },
   {
@@ -2866,7 +2866,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.22",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.22.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.22.jpg",
     "type": "Avulso"
   },
   {
@@ -2876,7 +2876,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.23",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.23.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.23.jpg",
     "type": "Avulso"
   },
   {
@@ -2886,7 +2886,7 @@ window.telefonicaData = [
     "ref": "071-TEL-ANI-AV.25",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.25.JPG",
+    "image": "fotos/telefonica/071-TEL-ANI-AV.25.jpg",
     "type": "Avulso"
   },
   {
@@ -2896,7 +2896,7 @@ window.telefonicaData = [
     "ref": "072-TEL-SER-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/072-TEL-SER-AV.01.JPG",
+    "image": "fotos/telefonica/072-TEL-SER-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2906,7 +2906,7 @@ window.telefonicaData = [
     "ref": "072-TEL-SER-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/072-TEL-SER-AV.02.JPG",
+    "image": "fotos/telefonica/072-TEL-SER-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -2916,7 +2916,7 @@ window.telefonicaData = [
     "ref": "072-TEL-SER-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/072-TEL-SER-AV.03.JPG",
+    "image": "fotos/telefonica/072-TEL-SER-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2926,7 +2926,7 @@ window.telefonicaData = [
     "ref": "072-TEL-SER-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/072-TEL-SER-AV.04.JPG",
+    "image": "fotos/telefonica/072-TEL-SER-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -2936,7 +2936,7 @@ window.telefonicaData = [
     "ref": "073-TEL-ASE-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/073-TEL-ASE-AV.01.JPG",
+    "image": "fotos/telefonica/073-TEL-ASE-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2946,7 +2946,7 @@ window.telefonicaData = [
     "ref": "074-TEL-VOV-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/074-TEL-VOV-AV.01.JPG",
+    "image": "fotos/telefonica/074-TEL-VOV-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -2956,7 +2956,7 @@ window.telefonicaData = [
     "ref": "074-TEL-VOV-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/074-TEL-VOV-AV.03.JPG",
+    "image": "fotos/telefonica/074-TEL-VOV-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -2996,7 +2996,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.01.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -3006,7 +3006,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.1975",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.1975.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.1975.jpg",
     "type": "Avulso"
   },
   {
@@ -3016,7 +3016,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.1978",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.1978.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.1978.jpg",
     "type": "Avulso"
   },
   {
@@ -3026,7 +3026,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.1979",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.1979.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.1979.jpg",
     "type": "Avulso"
   },
   {
@@ -3036,7 +3036,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.1982",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.1982.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.1982.jpg",
     "type": "Avulso"
   },
   {
@@ -3046,7 +3046,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.1994",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.1994.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.1994.jpg",
     "type": "Avulso"
   },
   {
@@ -3056,7 +3056,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.1999",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.1999.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.1999.jpg",
     "type": "Avulso"
   },
   {
@@ -3066,7 +3066,7 @@ window.telefonicaData = [
     "ref": "075-TEL-SARP-AV.2000",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/075-TEL-SARP-AV.2000.JPG",
+    "image": "fotos/telefonica/075-TEL-SARP-AV.2000.jpg",
     "type": "Avulso"
   },
   {
@@ -3076,7 +3076,7 @@ window.telefonicaData = [
     "ref": "076-TEL-TEL-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/076-TEL-TEL-AV.01.JPG",
+    "image": "fotos/telefonica/076-TEL-TEL-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -3086,7 +3086,7 @@ window.telefonicaData = [
     "ref": "076-TEL-TEL-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/076-TEL-TEL-AV.03.JPG",
+    "image": "fotos/telefonica/076-TEL-TEL-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -3096,7 +3096,7 @@ window.telefonicaData = [
     "ref": "076-TEL-TEL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/076-TEL-TEL-AV.04.JPG",
+    "image": "fotos/telefonica/076-TEL-TEL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -3106,7 +3106,7 @@ window.telefonicaData = [
     "ref": "076-TEL-TEL-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/076-TEL-TEL-AV.05.JPG",
+    "image": "fotos/telefonica/076-TEL-TEL-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -3116,7 +3116,7 @@ window.telefonicaData = [
     "ref": "076-TEL-TEL-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/076-TEL-TEL-AV.06.JPG",
+    "image": "fotos/telefonica/076-TEL-TEL-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -3136,7 +3136,7 @@ window.telefonicaData = [
     "ref": "076-TEL-TEL-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/076-TEL-TEL-AV.09.JPG",
+    "image": "fotos/telefonica/076-TEL-TEL-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -3166,7 +3166,7 @@ window.telefonicaData = [
     "ref": "077-TEL-COM-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/077-TEL-COM-AV.01.JPG",
+    "image": "fotos/telefonica/077-TEL-COM-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -3176,7 +3176,7 @@ window.telefonicaData = [
     "ref": "077-TEL-COM-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/077-TEL-COM-AV.02.JPG",
+    "image": "fotos/telefonica/077-TEL-COM-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -3658,7 +3658,7 @@ window.telefonicaData = [
     "ref": "078-TEL-ART-AV.29.2-BELIN",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/078-TEL-ART-AV.29.2-BELIN.JPG",
+    "image": "fotos/telefonica/078-TEL-ART-AV.29.2-BELIN.jpg",
     "type": "Avulso"
   },
   {
@@ -3668,7 +3668,7 @@ window.telefonicaData = [
     "ref": "078-TEL-ART-AV.30-HIDEA",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/078-TEL-ART-AV.30-HIDEA.JPG",
+    "image": "fotos/telefonica/078-TEL-ART-AV.30-HIDEA.jpg",
     "type": "Avulso"
   },
   {
@@ -3688,7 +3688,7 @@ window.telefonicaData = [
     "ref": "079-TEL-POR-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/079-TEL-POR-AV.03.JPG",
+    "image": "fotos/telefonica/079-TEL-POR-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -3698,7 +3698,7 @@ window.telefonicaData = [
     "ref": "079-TEL-POR-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/079-TEL-POR-AV.04.JPG",
+    "image": "fotos/telefonica/079-TEL-POR-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -3708,7 +3708,7 @@ window.telefonicaData = [
     "ref": "079-TEL-POR-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/079-TEL-POR-AV.06.JPG",
+    "image": "fotos/telefonica/079-TEL-POR-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -3728,7 +3728,7 @@ window.telefonicaData = [
     "ref": "080-TEL-TPU-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/080-TEL-TPU-AV.01.JPG",
+    "image": "fotos/telefonica/080-TEL-TPU-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -3738,7 +3738,7 @@ window.telefonicaData = [
     "ref": "080-TEL-TPU-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/080-TEL-TPU-AV.02.JPG",
+    "image": "fotos/telefonica/080-TEL-TPU-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -3748,7 +3748,7 @@ window.telefonicaData = [
     "ref": "080-TEL-TPU-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/080-TEL-TPU-AV.03.JPG",
+    "image": "fotos/telefonica/080-TEL-TPU-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -3758,7 +3758,7 @@ window.telefonicaData = [
     "ref": "081-TEL-ENA-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/081-TEL-ENA-AV.10.JPG",
+    "image": "fotos/telefonica/081-TEL-ENA-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -3768,7 +3768,7 @@ window.telefonicaData = [
     "ref": "081-TEL-ENA-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/081-TEL-ENA-AV.09.JPG",
+    "image": "fotos/telefonica/081-TEL-ENA-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -3778,7 +3778,7 @@ window.telefonicaData = [
     "ref": "081-TEL-ENA-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/081-TEL-ENA-AV.08.JPG",
+    "image": "fotos/telefonica/081-TEL-ENA-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -3788,7 +3788,7 @@ window.telefonicaData = [
     "ref": "081-TEL-ENA-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/081-TEL-ENA-AV.06.JPG",
+    "image": "fotos/telefonica/081-TEL-ENA-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -3798,7 +3798,7 @@ window.telefonicaData = [
     "ref": "081-TEL-ENA-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/081-TEL-ENA-AV.05.JPG",
+    "image": "fotos/telefonica/081-TEL-ENA-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -3808,7 +3808,7 @@ window.telefonicaData = [
     "ref": "081-TEL-ENA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/081-TEL-ENA-AV.02.JPG",
+    "image": "fotos/telefonica/081-TEL-ENA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -3828,7 +3828,7 @@ window.telefonicaData = [
     "ref": "082-TEL-SPA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/082-TEL-SPA-AV.01.JPG",
+    "image": "fotos/telefonica/082-TEL-SPA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -3838,7 +3838,7 @@ window.telefonicaData = [
     "ref": "082-TEL-SPA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/082-TEL-SPA-AV.02.JPG",
+    "image": "fotos/telefonica/082-TEL-SPA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -3848,7 +3848,7 @@ window.telefonicaData = [
     "ref": "082-TEL-SPA-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/082-TEL-SPA-AV.03.JPG",
+    "image": "fotos/telefonica/082-TEL-SPA-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -3858,7 +3858,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.01.JPG",
+    "image": "fotos/telefonica/083-TEL-PAS-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -3868,7 +3868,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.02.JPG",
+    "image": "fotos/telefonica/083-TEL-PAS-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -3878,7 +3878,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.03.JPG",
+    "image": "fotos/telefonica/083-TEL-PAS-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -3888,7 +3888,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.06.JPG",
+    "image": "fotos/telefonica/083-TEL-PAS-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -3909,7 +3909,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.01.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -3919,7 +3919,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.02.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -3929,7 +3929,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.03.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -3939,7 +3939,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.04.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -3949,7 +3949,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.05.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -3959,7 +3959,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.06.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -3969,7 +3969,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.07.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -3979,7 +3979,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.08.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -3989,7 +3989,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/084-TEL-CAC-AV.09.JPG",
+    "image": "fotos/telefonica/084-TEL-CAC-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -4019,7 +4019,7 @@ window.telefonicaData = [
     "ref": "085-TEL-1SO-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/085-TEL-1SO-AV.03.JPG",
+    "image": "fotos/telefonica/085-TEL-1SO-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4029,7 +4029,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.01.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4039,7 +4039,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.02.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4049,7 +4049,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.05.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -4059,7 +4059,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.07.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -4069,7 +4069,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.09.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -4079,7 +4079,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.13",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.13.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.13.jpg",
     "type": "Avulso"
   },
   {
@@ -4089,7 +4089,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.14",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.14.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.14.jpg",
     "type": "Avulso"
   },
   {
@@ -4099,7 +4099,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.15",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.15.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.15.jpg",
     "type": "Avulso"
   },
   {
@@ -4109,7 +4109,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.16",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.16.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.16.jpg",
     "type": "Avulso"
   },
   {
@@ -4119,7 +4119,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.17",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.17.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.17.jpg",
     "type": "Avulso"
   },
   {
@@ -4129,7 +4129,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.18",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.18.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.18.jpg",
     "type": "Avulso"
   },
   {
@@ -4139,7 +4139,7 @@ window.telefonicaData = [
     "ref": "086-TEL-NES-AV.20",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.20.JPG",
+    "image": "fotos/telefonica/086-TEL-NES-AV.20.jpg",
     "type": "Avulso"
   },
   {
@@ -4169,7 +4169,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.01.JPG",
+    "image": "fotos/telefonica/088-TEL-PRI-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4179,7 +4179,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.03.JPG",
+    "image": "fotos/telefonica/088-TEL-PRI-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4189,7 +4189,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.05.JPG",
+    "image": "fotos/telefonica/088-TEL-PRI-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -4199,7 +4199,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.06.JPG",
+    "image": "fotos/telefonica/088-TEL-PRI-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -4209,7 +4209,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.07.JPG",
+    "image": "fotos/telefonica/088-TEL-PRI-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -4219,7 +4219,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.10.JPG",
+    "image": "fotos/telefonica/088-TEL-PRI-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -4239,7 +4239,7 @@ window.telefonicaData = [
     "ref": "089-TEL-ECO-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/089-TEL-ECO-AV.03.JPG",
+    "image": "fotos/telefonica/089-TEL-ECO-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4249,7 +4249,7 @@ window.telefonicaData = [
     "ref": "089-TEL-ECO-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/089-TEL-ECO-AV.04.JPG",
+    "image": "fotos/telefonica/089-TEL-ECO-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4269,7 +4269,7 @@ window.telefonicaData = [
     "ref": "091-TEL-1MA-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/091-TEL-1MA-AV.03.JPG",
+    "image": "fotos/telefonica/091-TEL-1MA-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4279,7 +4279,7 @@ window.telefonicaData = [
     "ref": "091-TEL-1MA-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/091-TEL-1MA-AV.05.JPG",
+    "image": "fotos/telefonica/091-TEL-1MA-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -4289,7 +4289,7 @@ window.telefonicaData = [
     "ref": "091-TEL-1MA-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/091-TEL-1MA-AV.04.JPG",
+    "image": "fotos/telefonica/091-TEL-1MA-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4299,7 +4299,7 @@ window.telefonicaData = [
     "ref": "091-TEL-1MA-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/091-TEL-1MA-AV.07.JPG",
+    "image": "fotos/telefonica/091-TEL-1MA-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -4309,7 +4309,7 @@ window.telefonicaData = [
     "ref": "092-TEL-PRA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/092-TEL-PRA-AV.01.JPG",
+    "image": "fotos/telefonica/092-TEL-PRA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4319,7 +4319,7 @@ window.telefonicaData = [
     "ref": "092-TEL-PRA-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/092-TEL-PRA-AV.02.JPG",
+    "image": "fotos/telefonica/092-TEL-PRA-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4329,7 +4329,7 @@ window.telefonicaData = [
     "ref": "093-TEL-SIN-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/093-TEL-SIN-AV.01.JPG",
+    "image": "fotos/telefonica/093-TEL-SIN-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4339,7 +4339,7 @@ window.telefonicaData = [
     "ref": "093-TEL-SIN-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/093-TEL-SIN-AV.02.JPG",
+    "image": "fotos/telefonica/093-TEL-SIN-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4349,7 +4349,7 @@ window.telefonicaData = [
     "ref": "093-TEL-SIN-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/093-TEL-SIN-AV.03.JPG",
+    "image": "fotos/telefonica/093-TEL-SIN-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4359,7 +4359,7 @@ window.telefonicaData = [
     "ref": "093-TEL-SIN-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/093-TEL-SIN-AV.04.JPG",
+    "image": "fotos/telefonica/093-TEL-SIN-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4369,7 +4369,7 @@ window.telefonicaData = [
     "ref": "094-TEL-NAM-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/094-TEL-NAM-AV.01.JPG",
+    "image": "fotos/telefonica/094-TEL-NAM-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4379,7 +4379,7 @@ window.telefonicaData = [
     "ref": "094-TEL-NAM-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/094-TEL-NAM-AV.09.JPG",
+    "image": "fotos/telefonica/094-TEL-NAM-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -4389,7 +4389,7 @@ window.telefonicaData = [
     "ref": "094-TEL-NAM-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/094-TEL-NAM-AV.10.JPG",
+    "image": "fotos/telefonica/094-TEL-NAM-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -4399,7 +4399,7 @@ window.telefonicaData = [
     "ref": "095-TEL-VES-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/095-TEL-VES-AV.02.JPG",
+    "image": "fotos/telefonica/095-TEL-VES-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4409,7 +4409,7 @@ window.telefonicaData = [
     "ref": "095-TEL-VES-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/095-TEL-VES-AV.03.JPG",
+    "image": "fotos/telefonica/095-TEL-VES-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4419,7 +4419,7 @@ window.telefonicaData = [
     "ref": "095-TEL-VES-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/095-TEL-VES-AV.04.JPG",
+    "image": "fotos/telefonica/095-TEL-VES-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4429,7 +4429,7 @@ window.telefonicaData = [
     "ref": "095-TEL-VES-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/095-TEL-VES-AV.05.JPG",
+    "image": "fotos/telefonica/095-TEL-VES-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -4449,7 +4449,7 @@ window.telefonicaData = [
     "ref": "096-TEL-ALC-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/096-TEL-ALC-AV.03.JPG",
+    "image": "fotos/telefonica/096-TEL-ALC-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4459,7 +4459,7 @@ window.telefonicaData = [
     "ref": "097-TEL-P04-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/097-TEL-P04-AV.01.JPG",
+    "image": "fotos/telefonica/097-TEL-P04-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4469,7 +4469,7 @@ window.telefonicaData = [
     "ref": "097-TEL-P04-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/097-TEL-P04-AV.02.JPG",
+    "image": "fotos/telefonica/097-TEL-P04-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4479,7 +4479,7 @@ window.telefonicaData = [
     "ref": "097-TEL-P04-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/097-TEL-P04-AV.05.JPG",
+    "image": "fotos/telefonica/097-TEL-P04-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -4489,7 +4489,7 @@ window.telefonicaData = [
     "ref": "097-TEL-P04-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/097-TEL-P04-AV.06.JPG",
+    "image": "fotos/telefonica/097-TEL-P04-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -4499,7 +4499,7 @@ window.telefonicaData = [
     "ref": "098-TEL-RAP-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/098-TEL-RAP-AV.01.JPG",
+    "image": "fotos/telefonica/098-TEL-RAP-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4509,7 +4509,7 @@ window.telefonicaData = [
     "ref": "098-TEL-RAP-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/098-TEL-RAP-AV.02.JPG",
+    "image": "fotos/telefonica/098-TEL-RAP-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4519,7 +4519,7 @@ window.telefonicaData = [
     "ref": "098-TEL-RAP-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/098-TEL-RAP-AV.03.JPG",
+    "image": "fotos/telefonica/098-TEL-RAP-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4529,7 +4529,7 @@ window.telefonicaData = [
     "ref": "098-TEL-RAP-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/098-TEL-RAP-AV.04.JPG",
+    "image": "fotos/telefonica/098-TEL-RAP-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4549,7 +4549,7 @@ window.telefonicaData = [
     "ref": "100-TEL-F1-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/100-TEL-F1-AV.02.JPG",
+    "image": "fotos/telefonica/100-TEL-F1-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4559,7 +4559,7 @@ window.telefonicaData = [
     "ref": "101-TEL-APL-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/101-TEL-APL-AV.03.JPG",
+    "image": "fotos/telefonica/101-TEL-APL-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4569,7 +4569,7 @@ window.telefonicaData = [
     "ref": "101-TEL-APL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/101-TEL-APL-AV.04.JPG",
+    "image": "fotos/telefonica/101-TEL-APL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4579,7 +4579,7 @@ window.telefonicaData = [
     "ref": "101-TEL-APL-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/101-TEL-APL-AV.10.JPG",
+    "image": "fotos/telefonica/101-TEL-APL-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -4589,7 +4589,7 @@ window.telefonicaData = [
     "ref": "102-TEL-SAC-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/102-TEL-SAC-AV.01.JPG",
+    "image": "fotos/telefonica/102-TEL-SAC-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4599,7 +4599,7 @@ window.telefonicaData = [
     "ref": "102-TEL-SAC-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/102-TEL-SAC-AV.02.JPG",
+    "image": "fotos/telefonica/102-TEL-SAC-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4609,7 +4609,7 @@ window.telefonicaData = [
     "ref": "102-TEL-SAC-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/102-TEL-SAC-AV.03.JPG",
+    "image": "fotos/telefonica/102-TEL-SAC-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4619,7 +4619,7 @@ window.telefonicaData = [
     "ref": "103-TEL-EMP-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/103-TEL-EMP-AV.01.JPG",
+    "image": "fotos/telefonica/103-TEL-EMP-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4629,7 +4629,7 @@ window.telefonicaData = [
     "ref": "103-TEL-EMP-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/103-TEL-EMP-AV.02.JPG",
+    "image": "fotos/telefonica/103-TEL-EMP-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4639,7 +4639,7 @@ window.telefonicaData = [
     "ref": "103-TEL-EMP-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/103-TEL-EMP-AV.03.JPG",
+    "image": "fotos/telefonica/103-TEL-EMP-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4649,7 +4649,7 @@ window.telefonicaData = [
     "ref": "103-TEL-EMP-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/103-TEL-EMP-AV.04.JPG",
+    "image": "fotos/telefonica/103-TEL-EMP-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4659,7 +4659,7 @@ window.telefonicaData = [
     "ref": "104-TEL-PAI-AV.39",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/104-TEL-PAI-AV.39.JPG",
+    "image": "fotos/telefonica/104-TEL-PAI-AV.39.jpg",
     "type": "Avulso"
   },
   {
@@ -4669,7 +4669,7 @@ window.telefonicaData = [
     "ref": "104-TEL-PAI-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/104-TEL-PAI-AV.06.JPG",
+    "image": "fotos/telefonica/104-TEL-PAI-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -4679,7 +4679,7 @@ window.telefonicaData = [
     "ref": "104-TEL-PAI-AV.14",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/104-TEL-PAI-AV.14.JPG",
+    "image": "fotos/telefonica/104-TEL-PAI-AV.14.jpg",
     "type": "Avulso"
   },
   {
@@ -4689,7 +4689,7 @@ window.telefonicaData = [
     "ref": "104-TEL-PAI-AV.16",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/104-TEL-PAI-AV.16.JPG",
+    "image": "fotos/telefonica/104-TEL-PAI-AV.16.jpg",
     "type": "Avulso"
   },
   {
@@ -4699,7 +4699,7 @@ window.telefonicaData = [
     "ref": "104-TEL-PAI-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/104-TEL-PAI-AV.05.JPG",
+    "image": "fotos/telefonica/104-TEL-PAI-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -4709,7 +4709,7 @@ window.telefonicaData = [
     "ref": "104-TEL-PAI-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/104-TEL-PAI-AV.02.JPG",
+    "image": "fotos/telefonica/104-TEL-PAI-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4729,7 +4729,7 @@ window.telefonicaData = [
     "ref": "106-TEL-VER-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/106-TEL-VER-AV.04.JPG",
+    "image": "fotos/telefonica/106-TEL-VER-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4739,7 +4739,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.10",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.10.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.10.jpg",
     "type": "Avulso"
   },
   {
@@ -4749,7 +4749,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.09.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -4759,7 +4759,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.08.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -4769,7 +4769,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.07.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -4779,7 +4779,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.05.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -4789,7 +4789,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.04.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -4799,7 +4799,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.03.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -4809,7 +4809,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.02.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -4819,7 +4819,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/107-TEL-PRO-AV.01.JPG",
+    "image": "fotos/telefonica/107-TEL-PRO-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -4839,7 +4839,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.02-Aleg",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.02-Aleg.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.02-Aleg.jpg",
     "type": "Avulso"
   },
   {
@@ -4849,7 +4849,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.03-Reen",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Reen.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Reen.jpg",
     "type": "Avulso"
   },
   {
@@ -4869,7 +4869,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.05-Deby",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.05-Deby.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.05-Deby.jpg",
     "type": "Avulso"
   },
   {
@@ -4879,7 +4879,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.06-Prof",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.06-Prof.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.06-Prof.jpg",
     "type": "Avulso"
   },
   {
@@ -4889,7 +4889,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.06;1-Prof",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.06;1-Prof.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.06;1-Prof.jpg",
     "type": "Avulso"
   },
   {
@@ -4899,7 +4899,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.07-Leis",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.07-Leis.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.07-Leis.jpg",
     "type": "Avulso"
   },
   {
@@ -4909,7 +4909,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.08-Envia",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Envia.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Envia.jpg",
     "type": "Avulso"
   },
   {
@@ -4919,7 +4919,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.09-Talent",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.09-Talent.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.09-Talent.jpg",
     "type": "Avulso"
   },
   {
@@ -4929,7 +4929,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.11-Vingad",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.11-Vingad.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.11-Vingad.jpg",
     "type": "Avulso"
   },
   {
@@ -4939,7 +4939,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.12-Ricos",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.12-Ricos.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.12-Ricos.jpg",
     "type": "Avulso"
   },
   {
@@ -4949,7 +4949,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.13-Duende",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.13-Duende.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.13-Duende.jpg",
     "type": "Avulso"
   },
   {
@@ -4969,7 +4969,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.08-Sam",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Sam.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Sam.jpg",
     "type": "Avulso"
   },
   {
@@ -4979,7 +4979,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.10-Frodo",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.10-Frodo.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.10-Frodo.jpg",
     "type": "Avulso"
   },
   {
@@ -4989,7 +4989,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.01-Capa",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.01-Capa.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01-Capa.jpg",
     "type": "Avulso"
   },
   {
@@ -4999,7 +4999,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.02-Pipi",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.02-Pipi.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.02-Pipi.jpg",
     "type": "Avulso"
   },
   {
@@ -5009,7 +5009,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.03-Gadalf",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Gadalf.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Gadalf.jpg",
     "type": "Avulso"
   },
   {
@@ -5019,7 +5019,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.04-Aragorn",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04-Aragorn.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04-Aragorn.jpg",
     "type": "Avulso"
   },
   {
@@ -5029,7 +5029,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.05 -Arwen",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.05 -Arwen.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.05 -Arwen.jpg",
     "type": "Avulso"
   },
   {
@@ -5039,7 +5039,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.06-Boromir",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.06-Boromir.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.06-Boromir.jpg",
     "type": "Avulso"
   },
   {
@@ -5049,7 +5049,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.07-Capa",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.07-Capa.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.07-Capa.jpg",
     "type": "Avulso"
   },
   {
@@ -5059,7 +5059,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.08-Capa",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Capa.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Capa.jpg",
     "type": "Avulso"
   },
   {
@@ -5069,7 +5069,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.02-Bat",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.02-Bat.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.02-Bat.jpg",
     "type": "Avulso"
   },
   {
@@ -5079,7 +5079,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.03-Bat",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Bat.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Bat.jpg",
     "type": "Avulso"
   },
   {
@@ -5089,7 +5089,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.08-Bat",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Bat.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Bat.jpg",
     "type": "Avulso"
   },
   {
@@ -5099,7 +5099,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.09-Alien",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.09-Alien.JPG",
+    "image": "fotos/telefonica/108-TEL-FIL-AV.09-Alien.jpg",
     "type": "Avulso"
   },
   {
@@ -5109,7 +5109,7 @@ window.telefonicaData = [
     "ref": "109-TEL-CUR-AV.02-Curios",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/109-TEL-CUR-AV.02-Curios.JPG",
+    "image": "fotos/telefonica/109-TEL-CUR-AV.02-Curios.jpg",
     "type": "Avulso"
   },
   {
@@ -5119,7 +5119,7 @@ window.telefonicaData = [
     "ref": "109-TEL-CUR-AV.03-Curios",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/109-TEL-CUR-AV.03-Curios.JPG",
+    "image": "fotos/telefonica/109-TEL-CUR-AV.03-Curios.jpg",
     "type": "Avulso"
   },
   {
@@ -5129,7 +5129,7 @@ window.telefonicaData = [
     "ref": "109-TEL-CUR-AV.04-Curios",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/109-TEL-CUR-AV.04-Curios.JPG",
+    "image": "fotos/telefonica/109-TEL-CUR-AV.04-Curios.jpg",
     "type": "Avulso"
   },
   {
@@ -5139,7 +5139,7 @@ window.telefonicaData = [
     "ref": "100-TEL-OLI-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/100-TEL-OLI-AV.04.JPG",
+    "image": "fotos/telefonica/100-TEL-OLI-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -5149,7 +5149,7 @@ window.telefonicaData = [
     "ref": "111-TEL-FZE-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/111-TEL-FZE-AV.02.JPG",
+    "image": "fotos/telefonica/111-TEL-FZE-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -5159,7 +5159,7 @@ window.telefonicaData = [
     "ref": "114-TEL-VES-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/114-TEL-VES-AV.04.JPG",
+    "image": "fotos/telefonica/114-TEL-VES-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -5169,7 +5169,7 @@ window.telefonicaData = [
     "ref": "115-TEL-POL-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/115-TEL-POL-AV.01.JPG",
+    "image": "fotos/telefonica/115-TEL-POL-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5179,7 +5179,7 @@ window.telefonicaData = [
     "ref": "116-TEL-N2000-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/116-TEL-N2000-AV.03.JPG",
+    "image": "fotos/telefonica/116-TEL-N2000-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -5189,7 +5189,7 @@ window.telefonicaData = [
     "ref": "117-TEL-SRA-AV.07",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/117-TEL-SRA-AV.07.JPG",
+    "image": "fotos/telefonica/117-TEL-SRA-AV.07.jpg",
     "type": "Avulso"
   },
   {
@@ -5199,7 +5199,7 @@ window.telefonicaData = [
     "ref": "118-TEL-CIR-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/118-TEL-CIR-AV.04.JPG",
+    "image": "fotos/telefonica/118-TEL-CIR-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -5209,7 +5209,7 @@ window.telefonicaData = [
     "ref": "119-TEL-HAL-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/119-TEL-HAL-AV.04.JPG",
+    "image": "fotos/telefonica/119-TEL-HAL-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -5219,7 +5219,7 @@ window.telefonicaData = [
     "ref": "120-TEL-RAD-AV.08",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/120-TEL-RAD-AV.08.JPG",
+    "image": "fotos/telefonica/120-TEL-RAD-AV.08.jpg",
     "type": "Avulso"
   },
   {
@@ -5229,7 +5229,7 @@ window.telefonicaData = [
     "ref": "121-TEL-ESP-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/121-TEL-ESP-AV.01.JPG",
+    "image": "fotos/telefonica/121-TEL-ESP-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5239,7 +5239,7 @@ window.telefonicaData = [
     "ref": "122-TEL-FUN-AV.01",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/122-TEL-FUN-AV.01.JPG",
+    "image": "fotos/telefonica/122-TEL-FUN-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5260,7 +5260,7 @@ window.telefonicaData = [
     "ref": "123-TEL-DET-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/123-TEL-DET-AV.01.JPG",
+    "image": "fotos/telefonica/123-TEL-DET-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5280,7 +5280,7 @@ window.telefonicaData = [
     "ref": "125-TEL-PAI-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/125-TEL-PAI-AV.02.JPG",
+    "image": "fotos/telefonica/125-TEL-PAI-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -5290,7 +5290,7 @@ window.telefonicaData = [
     "ref": "125-TEL-PAI-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/125-TEL-PAI-AV.04.JPG",
+    "image": "fotos/telefonica/125-TEL-PAI-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -5300,7 +5300,7 @@ window.telefonicaData = [
     "ref": "125-TEL-PAI-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/125-TEL-PAI-AV.06.JPG",
+    "image": "fotos/telefonica/125-TEL-PAI-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -5310,7 +5310,7 @@ window.telefonicaData = [
     "ref": "126-TEL-ORE-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/126-TEL-ORE-AV.02.JPG",
+    "image": "fotos/telefonica/126-TEL-ORE-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -5320,7 +5320,7 @@ window.telefonicaData = [
     "ref": "126-TEL-ORE-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/126-TEL-ORE-AV.06.JPG",
+    "image": "fotos/telefonica/126-TEL-ORE-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -5330,7 +5330,7 @@ window.telefonicaData = [
     "ref": "127-TEL-OPE-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/127-TEL-OPE-AV.01.JPG",
+    "image": "fotos/telefonica/127-TEL-OPE-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5340,7 +5340,7 @@ window.telefonicaData = [
     "ref": "128-TEL-MID-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/128-TEL-MID-AV.01.JPG",
+    "image": "fotos/telefonica/128-TEL-MID-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5350,7 +5350,7 @@ window.telefonicaData = [
     "ref": "129-TEL-LEF-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/129-TEL-LEF-AV.04.JPG",
+    "image": "fotos/telefonica/129-TEL-LEF-AV.04.jpg",
     "type": "Avulso"
   },
   {
@@ -5360,7 +5360,7 @@ window.telefonicaData = [
     "ref": "130-TEL-T15-AV.05",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/130-TEL-T15-AV.05.JPG",
+    "image": "fotos/telefonica/130-TEL-T15-AV.05.jpg",
     "type": "Avulso"
   },
   {
@@ -5370,7 +5370,7 @@ window.telefonicaData = [
     "ref": "130-TEL-T15-AV.06",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/130-TEL-T15-AV.06.JPG",
+    "image": "fotos/telefonica/130-TEL-T15-AV.06.jpg",
     "type": "Avulso"
   },
   {
@@ -5380,7 +5380,7 @@ window.telefonicaData = [
     "ref": "130A-TEL-T15-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/130A-TEL-T15-AV.02.JPG",
+    "image": "fotos/telefonica/130A-TEL-T15-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -5390,7 +5390,7 @@ window.telefonicaData = [
     "ref": "131-TEL-GUI-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/131-TEL-GUI-AV.02.JPG",
+    "image": "fotos/telefonica/131-TEL-GUI-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -5400,7 +5400,7 @@ window.telefonicaData = [
     "ref": "132-TEL-S15-AV.09",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/132-TEL-S15-AV.09.JPG",
+    "image": "fotos/telefonica/132-TEL-S15-AV.09.jpg",
     "type": "Avulso"
   },
   {
@@ -5420,7 +5420,7 @@ window.telefonicaData = [
     "ref": "134-TEL-PLA-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/134-TEL-PLA-AV.01.JPG",
+    "image": "fotos/telefonica/134-TEL-PLA-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5430,7 +5430,7 @@ window.telefonicaData = [
     "ref": "135-TEL-HOR-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/135-TEL-HOR-AV.01.JPG",
+    "image": "fotos/telefonica/135-TEL-HOR-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5440,7 +5440,7 @@ window.telefonicaData = [
     "ref": "136-TEL-COP-AV.01",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/136-TEL-COP-AV.01.JPG",
+    "image": "fotos/telefonica/136-TEL-COP-AV.01.jpg",
     "type": "Avulso"
   },
   {
@@ -5450,7 +5450,7 @@ window.telefonicaData = [
     "ref": "136-TEL-COP-AV.02",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/136-TEL-COP-AV.02.JPG",
+    "image": "fotos/telefonica/136-TEL-COP-AV.02.jpg",
     "type": "Avulso"
   },
   {
@@ -5460,7 +5460,7 @@ window.telefonicaData = [
     "ref": "136-TEL-COP-AV.03",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/136-TEL-COP-AV.03.JPG",
+    "image": "fotos/telefonica/136-TEL-COP-AV.03.jpg",
     "type": "Avulso"
   },
   {
@@ -5470,7 +5470,7 @@ window.telefonicaData = [
     "ref": "136-TEL-COP-AV.04",
     "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/136-TEL-COP-AV.04.JPG",
+    "image": "fotos/telefonica/136-TEL-COP-AV.04.jpg",
     "type": "Avulso"
   }
 ];

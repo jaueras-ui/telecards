@@ -116,7 +116,7 @@ window.brasiltelecomData = [
     "ref": "001-BT-TEL-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/001-BT-TEL-AV10.JPG",
+    "image": "fotos/brasil_telecom/001-BT-TEL-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -136,7 +136,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV01.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -146,7 +146,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV03.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -156,7 +156,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV04.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -166,7 +166,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV05",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV05.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV05.jpg",
     "type": "Avulso"
   },
   {
@@ -176,7 +176,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV07",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV07.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV07.jpg",
     "type": "Avulso"
   },
   {
@@ -186,7 +186,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV08.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -196,7 +196,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV10.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -206,7 +206,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-AV11",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/002-BT-ANV-AV11.JPG",
+    "image": "fotos/brasil_telecom/002-BT-ANV-AV11.jpg",
     "type": "Avulso"
   },
   {
@@ -216,7 +216,7 @@ window.brasiltelecomData = [
     "ref": "003-BT-MTA-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/003-BT-MTA-AV02.JPG",
+    "image": "fotos/brasil_telecom/003-BT-MTA-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -226,7 +226,7 @@ window.brasiltelecomData = [
     "ref": "003-BT-MTA-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/003-BT-MTA-AV03.JPG",
+    "image": "fotos/brasil_telecom/003-BT-MTA-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -236,7 +236,7 @@ window.brasiltelecomData = [
     "ref": "003-BT-MTA-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/003-BT-MTA-AV04.JPG",
+    "image": "fotos/brasil_telecom/003-BT-MTA-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -246,7 +246,7 @@ window.brasiltelecomData = [
     "ref": "003-BT-MTA-AV05",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/003-BT-MTA-AV05.JPG",
+    "image": "fotos/brasil_telecom/003-BT-MTA-AV05.jpg",
     "type": "Avulso"
   },
   {
@@ -266,7 +266,7 @@ window.brasiltelecomData = [
     "ref": "004-BT-COP-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/004-BT-COP-AV01.JPG",
+    "image": "fotos/brasil_telecom/004-BT-COP-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -276,7 +276,7 @@ window.brasiltelecomData = [
     "ref": "004-BT-COP-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/004-BT-COP-AV08.JPG",
+    "image": "fotos/brasil_telecom/004-BT-COP-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -286,7 +286,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV01.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -296,7 +296,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV02.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -306,7 +306,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV03.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -316,7 +316,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV05",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV05.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV05.jpg",
     "type": "Avulso"
   },
   {
@@ -326,7 +326,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV06",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV06.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV06.jpg",
     "type": "Avulso"
   },
   {
@@ -336,7 +336,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV07",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV07.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV07.jpg",
     "type": "Avulso"
   },
   {
@@ -346,7 +346,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV08.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -356,7 +356,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV09",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV09.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV09.jpg",
     "type": "Avulso"
   },
   {
@@ -366,7 +366,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV10.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -376,7 +376,7 @@ window.brasiltelecomData = [
     "ref": "005-BT-CTI-AV11",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/005-BT-CTI-AV11.JPG",
+    "image": "fotos/brasil_telecom/005-BT-CTI-AV11.jpg",
     "type": "Avulso"
   },
   {
@@ -396,7 +396,7 @@ window.brasiltelecomData = [
     "ref": "006-BT-FER-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/006-BT-FER-AV01.JPG",
+    "image": "fotos/brasil_telecom/006-BT-FER-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -406,7 +406,7 @@ window.brasiltelecomData = [
     "ref": "006-BT-FER-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/006-BT-FER-AV02.JPG",
+    "image": "fotos/brasil_telecom/006-BT-FER-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -416,7 +416,7 @@ window.brasiltelecomData = [
     "ref": "006-BT-FER-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/006-BT-FER-AV03.JPG",
+    "image": "fotos/brasil_telecom/006-BT-FER-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -436,7 +436,7 @@ window.brasiltelecomData = [
     "ref": "007-BT-TEC-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/007-BT-TEC-AV01.JPG",
+    "image": "fotos/brasil_telecom/007-BT-TEC-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -446,7 +446,7 @@ window.brasiltelecomData = [
     "ref": "007-BT-TEC-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/007-BT-TEC-AV08.JPG",
+    "image": "fotos/brasil_telecom/007-BT-TEC-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -456,7 +456,7 @@ window.brasiltelecomData = [
     "ref": "007-BT-TEC-AV09",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/007-BT-TEC-AV09.JPG",
+    "image": "fotos/brasil_telecom/007-BT-TEC-AV09.jpg",
     "type": "Avulso"
   },
   {
@@ -466,7 +466,7 @@ window.brasiltelecomData = [
     "ref": "008-BT-COM-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/008-BT-COM-AV01.JPG",
+    "image": "fotos/brasil_telecom/008-BT-COM-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -476,7 +476,7 @@ window.brasiltelecomData = [
     "ref": "008-BT-COM-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/008-BT-COM-AV02.JPG",
+    "image": "fotos/brasil_telecom/008-BT-COM-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -486,7 +486,7 @@ window.brasiltelecomData = [
     "ref": "008-BT-COM-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/008-BT-COM-AV04.JPG",
+    "image": "fotos/brasil_telecom/008-BT-COM-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -506,7 +506,7 @@ window.brasiltelecomData = [
     "ref": "009-BT-INV-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/009-BT-INV-AV01.JPG",
+    "image": "fotos/brasil_telecom/009-BT-INV-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -516,7 +516,7 @@ window.brasiltelecomData = [
     "ref": "009-BT-INV-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/009-BT-INV-AV02.JPG",
+    "image": "fotos/brasil_telecom/009-BT-INV-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -526,7 +526,7 @@ window.brasiltelecomData = [
     "ref": "009-BT-INV-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/009-BT-INV-AV03.JPG",
+    "image": "fotos/brasil_telecom/009-BT-INV-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -546,7 +546,7 @@ window.brasiltelecomData = [
     "ref": "010-BT-OUT-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/010-BT-OUT-AV02.JPG",
+    "image": "fotos/brasil_telecom/010-BT-OUT-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -556,7 +556,7 @@ window.brasiltelecomData = [
     "ref": "010-BT-OUT-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/010-BT-OUT-AV03.JPG",
+    "image": "fotos/brasil_telecom/010-BT-OUT-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -566,7 +566,7 @@ window.brasiltelecomData = [
     "ref": "010-BT-OUT-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/010-BT-OUT-AV04.JPG",
+    "image": "fotos/brasil_telecom/010-BT-OUT-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -586,7 +586,7 @@ window.brasiltelecomData = [
     "ref": "012-BT-FNO-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/012-BT-FNO-AV02.JPG",
+    "image": "fotos/brasil_telecom/012-BT-FNO-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -596,7 +596,7 @@ window.brasiltelecomData = [
     "ref": "012-BT-FNO-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/012-BT-FNO-AV03.JPG",
+    "image": "fotos/brasil_telecom/012-BT-FNO-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -606,7 +606,7 @@ window.brasiltelecomData = [
     "ref": "012-BT-FNO-AV09",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/012-BT-FNO-AV09.JPG",
+    "image": "fotos/brasil_telecom/012-BT-FNO-AV09.jpg",
     "type": "Avulso"
   },
   {
@@ -616,7 +616,7 @@ window.brasiltelecomData = [
     "ref": "012-BT-FNO-AV06",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/012-BT-FNO-AV06.JPG",
+    "image": "fotos/brasil_telecom/012-BT-FNO-AV06.jpg",
     "type": "Avulso"
   },
   {
@@ -626,7 +626,7 @@ window.brasiltelecomData = [
     "ref": "013-BT-CRI-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/013-BT-CRI-AV02.JPG",
+    "image": "fotos/brasil_telecom/013-BT-CRI-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -636,7 +636,7 @@ window.brasiltelecomData = [
     "ref": "013-BT-CRI-AV09",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/013-BT-CRI-AV09.JPG",
+    "image": "fotos/brasil_telecom/013-BT-CRI-AV09.jpg",
     "type": "Avulso"
   },
   {
@@ -646,7 +646,7 @@ window.brasiltelecomData = [
     "ref": "013-BT-CRI-AV11",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/013-BT-CRI-AV11.JPG",
+    "image": "fotos/brasil_telecom/013-BT-CRI-AV11.jpg",
     "type": "Avulso"
   },
   {
@@ -666,7 +666,7 @@ window.brasiltelecomData = [
     "ref": "014-BT-SIG-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/014-BT-SIG-AV02.JPG",
+    "image": "fotos/brasil_telecom/014-BT-SIG-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -676,7 +676,7 @@ window.brasiltelecomData = [
     "ref": "014-BT-SIG-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/014-BT-SIG-AV04.JPG",
+    "image": "fotos/brasil_telecom/014-BT-SIG-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -686,7 +686,7 @@ window.brasiltelecomData = [
     "ref": "014-BT-SIG-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/014-BT-SIG-AV08.JPG",
+    "image": "fotos/brasil_telecom/014-BT-SIG-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -696,7 +696,7 @@ window.brasiltelecomData = [
     "ref": "014-BT-SIG-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/014-BT-SIG-AV10.JPG",
+    "image": "fotos/brasil_telecom/014-BT-SIG-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -706,7 +706,7 @@ window.brasiltelecomData = [
     "ref": "014-BT-SIG-AV12",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/014-BT-SIG-AV12.JPG",
+    "image": "fotos/brasil_telecom/014-BT-SIG-AV12.jpg",
     "type": "Avulso"
   },
   {
@@ -716,7 +716,7 @@ window.brasiltelecomData = [
     "ref": "015-BT-INS-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/015-BT-INS-AV01.JPG",
+    "image": "fotos/brasil_telecom/015-BT-INS-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -726,7 +726,7 @@ window.brasiltelecomData = [
     "ref": "015-BT-INS-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/015-BT-INS-AV02.JPG",
+    "image": "fotos/brasil_telecom/015-BT-INS-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -736,7 +736,7 @@ window.brasiltelecomData = [
     "ref": "015-BT-INS-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/015-BT-INS-AV04.JPG",
+    "image": "fotos/brasil_telecom/015-BT-INS-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -746,7 +746,7 @@ window.brasiltelecomData = [
     "ref": "015-BT-INS-AV07",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/015-BT-INS-AV07.JPG",
+    "image": "fotos/brasil_telecom/015-BT-INS-AV07.jpg",
     "type": "Avulso"
   },
   {
@@ -756,7 +756,7 @@ window.brasiltelecomData = [
     "ref": "015-BT-INS-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/015-BT-INS-AV08.JPG",
+    "image": "fotos/brasil_telecom/015-BT-INS-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -766,7 +766,7 @@ window.brasiltelecomData = [
     "ref": "016-BT-SIT-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/016-BT-SIT-AV02.JPG",
+    "image": "fotos/brasil_telecom/016-BT-SIT-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -776,7 +776,7 @@ window.brasiltelecomData = [
     "ref": "016-BT-SIT-AV05",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/016-BT-SIT-AV05.JPG",
+    "image": "fotos/brasil_telecom/016-BT-SIT-AV05.jpg",
     "type": "Avulso"
   },
   {
@@ -786,7 +786,7 @@ window.brasiltelecomData = [
     "ref": "016-BT-SIT-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/016-BT-SIT-AV08.JPG",
+    "image": "fotos/brasil_telecom/016-BT-SIT-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -796,7 +796,7 @@ window.brasiltelecomData = [
     "ref": "017-BT-SUP-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/017-BT-SUP-AV02.JPG",
+    "image": "fotos/brasil_telecom/017-BT-SUP-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -806,7 +806,7 @@ window.brasiltelecomData = [
     "ref": "017-BT-SUP-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/017-BT-SUP-AV04.JPG",
+    "image": "fotos/brasil_telecom/017-BT-SUP-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -816,7 +816,7 @@ window.brasiltelecomData = [
     "ref": "017-BT-SUP-AV06",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/017-BT-SUP-AV06.JPG",
+    "image": "fotos/brasil_telecom/017-BT-SUP-AV06.jpg",
     "type": "Avulso"
   },
   {
@@ -826,7 +826,7 @@ window.brasiltelecomData = [
     "ref": "017-BT-SUP-AV07",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/017-BT-SUP-AV07.JPG",
+    "image": "fotos/brasil_telecom/017-BT-SUP-AV07.jpg",
     "type": "Avulso"
   },
   {
@@ -836,7 +836,7 @@ window.brasiltelecomData = [
     "ref": "018-BT-ATL-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/018-BT-ATL-AV01.JPG",
+    "image": "fotos/brasil_telecom/018-BT-ATL-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -846,7 +846,7 @@ window.brasiltelecomData = [
     "ref": "018-BT-ATL-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/018-BT-ATL-AV02.JPG",
+    "image": "fotos/brasil_telecom/018-BT-ATL-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -856,7 +856,7 @@ window.brasiltelecomData = [
     "ref": "018-BT-ATL-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/018-BT-ATL-AV03.JPG",
+    "image": "fotos/brasil_telecom/018-BT-ATL-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -866,7 +866,7 @@ window.brasiltelecomData = [
     "ref": "018-BT-ATL-AV06",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/018-BT-ATL-AV06.JPG",
+    "image": "fotos/brasil_telecom/018-BT-ATL-AV06.jpg",
     "type": "Avulso"
   },
   {
@@ -876,7 +876,7 @@ window.brasiltelecomData = [
     "ref": "018-BT-ATL-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/018-BT-ATL-AV10.JPG",
+    "image": "fotos/brasil_telecom/018-BT-ATL-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -886,7 +886,7 @@ window.brasiltelecomData = [
     "ref": "018-BT-ATL-AV11",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/018-BT-ATL-AV11.JPG",
+    "image": "fotos/brasil_telecom/018-BT-ATL-AV11.jpg",
     "type": "Avulso"
   },
   {
@@ -906,7 +906,7 @@ window.brasiltelecomData = [
     "ref": "019-BT-IRO-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/019-BT-IRO-AV01.JPG",
+    "image": "fotos/brasil_telecom/019-BT-IRO-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -916,7 +916,7 @@ window.brasiltelecomData = [
     "ref": "019-BT-IRO-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/019-BT-IRO-AV02.JPG",
+    "image": "fotos/brasil_telecom/019-BT-IRO-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -926,7 +926,7 @@ window.brasiltelecomData = [
     "ref": "019-BT-IRO-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/019-BT-IRO-AV04.JPG",
+    "image": "fotos/brasil_telecom/019-BT-IRO-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -936,7 +936,7 @@ window.brasiltelecomData = [
     "ref": "020-BT-PAI-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/020-BT-PAI-AV01.JPG",
+    "image": "fotos/brasil_telecom/020-BT-PAI-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -946,7 +946,7 @@ window.brasiltelecomData = [
     "ref": "020-BT-PAI-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/020-BT-PAI-AV02.JPG",
+    "image": "fotos/brasil_telecom/020-BT-PAI-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -956,7 +956,7 @@ window.brasiltelecomData = [
     "ref": "020-BT-PAI-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/020-BT-PAI-AV04.JPG",
+    "image": "fotos/brasil_telecom/020-BT-PAI-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -966,7 +966,7 @@ window.brasiltelecomData = [
     "ref": "021-BT-BRO-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/021-BT-BRO-AV04.JPG",
+    "image": "fotos/brasil_telecom/021-BT-BRO-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -976,7 +976,7 @@ window.brasiltelecomData = [
     "ref": "021-BT-BRO-AV05",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/021-BT-BRO-AV05.JPG",
+    "image": "fotos/brasil_telecom/021-BT-BRO-AV05.jpg",
     "type": "Avulso"
   },
   {
@@ -986,7 +986,7 @@ window.brasiltelecomData = [
     "ref": "021-BT-BRO-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/021-BT-BRO-AV08.JPG",
+    "image": "fotos/brasil_telecom/021-BT-BRO-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -996,7 +996,7 @@ window.brasiltelecomData = [
     "ref": "022-BT-EST-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/022-BT-EST-AV03.JPG",
+    "image": "fotos/brasil_telecom/022-BT-EST-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1006,7 +1006,7 @@ window.brasiltelecomData = [
     "ref": "023-BT-POS-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/023-BT-POS-AV04.JPG",
+    "image": "fotos/brasil_telecom/023-BT-POS-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -1016,7 +1016,7 @@ window.brasiltelecomData = [
     "ref": "024-BT-SER-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/024-BT-SER-AV01.JPG",
+    "image": "fotos/brasil_telecom/024-BT-SER-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1036,7 +1036,7 @@ window.brasiltelecomData = [
     "ref": "025-BT-AVI-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/025-BT-AVI-AV01.JPG",
+    "image": "fotos/brasil_telecom/025-BT-AVI-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1046,7 +1046,7 @@ window.brasiltelecomData = [
     "ref": "025-BT-AVI-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/025-BT-AVI-AV02.JPG",
+    "image": "fotos/brasil_telecom/025-BT-AVI-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1056,7 +1056,7 @@ window.brasiltelecomData = [
     "ref": "025-BT-AVI-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/025-BT-AVI-AV03.JPG",
+    "image": "fotos/brasil_telecom/025-BT-AVI-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1066,7 +1066,7 @@ window.brasiltelecomData = [
     "ref": "026-BT-COR-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/026-BT-COR-AV02.JPG",
+    "image": "fotos/brasil_telecom/026-BT-COR-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1076,7 +1076,7 @@ window.brasiltelecomData = [
     "ref": "026-BT-COR-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/026-BT-COR-AV03.JPG",
+    "image": "fotos/brasil_telecom/026-BT-COR-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1086,7 +1086,7 @@ window.brasiltelecomData = [
     "ref": "027-BT-LUA-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/027-BT-LUA-AV03.JPG",
+    "image": "fotos/brasil_telecom/027-BT-LUA-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1096,7 +1096,7 @@ window.brasiltelecomData = [
     "ref": "027-BT-LUA-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/027-BT-LUA-AV04.JPG",
+    "image": "fotos/brasil_telecom/027-BT-LUA-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -1106,7 +1106,7 @@ window.brasiltelecomData = [
     "ref": "028-BT-SER-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/028-BT-SER-AV01.JPG",
+    "image": "fotos/brasil_telecom/028-BT-SER-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1116,7 +1116,7 @@ window.brasiltelecomData = [
     "ref": "028-BT-SER-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/028-BT-SER-AV02.JPG",
+    "image": "fotos/brasil_telecom/028-BT-SER-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1126,7 +1126,7 @@ window.brasiltelecomData = [
     "ref": "029-BT-ACRO-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/029-BT-ACRO-AV02.JPG",
+    "image": "fotos/brasil_telecom/029-BT-ACRO-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1136,7 +1136,7 @@ window.brasiltelecomData = [
     "ref": "029-BT-ACRO-AV12",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/029-BT-ACRO-AV12.JPG",
+    "image": "fotos/brasil_telecom/029-BT-ACRO-AV12.jpg",
     "type": "Avulso"
   },
   {
@@ -1146,7 +1146,7 @@ window.brasiltelecomData = [
     "ref": "029-BT-ACRO-AV15",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/029-BT-ACRO-AV15.JPG",
+    "image": "fotos/brasil_telecom/029-BT-ACRO-AV15.jpg",
     "type": "Avulso"
   },
   {
@@ -1156,7 +1156,7 @@ window.brasiltelecomData = [
     "ref": "030-BT-ACRO-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/030-BT-ACRO-AV02.JPG",
+    "image": "fotos/brasil_telecom/030-BT-ACRO-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1166,7 +1166,7 @@ window.brasiltelecomData = [
     "ref": "031-BT-SOR-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/031-BT-SOR-AV01.JPG",
+    "image": "fotos/brasil_telecom/031-BT-SOR-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1176,7 +1176,7 @@ window.brasiltelecomData = [
     "ref": "031-BT-SOR-AV06",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/031-BT-SOR-AV06.JPG",
+    "image": "fotos/brasil_telecom/031-BT-SOR-AV06.jpg",
     "type": "Avulso"
   },
   {
@@ -1186,7 +1186,7 @@ window.brasiltelecomData = [
     "ref": "032-BT-FES-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/032-BT-FES-AV04.JPG",
+    "image": "fotos/brasil_telecom/032-BT-FES-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -1196,7 +1196,7 @@ window.brasiltelecomData = [
     "ref": "033-BT-BAC-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/033-BT-BAC-AV02.JPG",
+    "image": "fotos/brasil_telecom/033-BT-BAC-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1206,7 +1206,7 @@ window.brasiltelecomData = [
     "ref": "034-BT-CAS-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/034-BT-CAS-AV03.JPG",
+    "image": "fotos/brasil_telecom/034-BT-CAS-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1216,7 +1216,7 @@ window.brasiltelecomData = [
     "ref": "035-BT-IBE-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/035-BT-IBE-AV02.JPG",
+    "image": "fotos/brasil_telecom/035-BT-IBE-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1226,7 +1226,7 @@ window.brasiltelecomData = [
     "ref": "036-BT-NAM-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/036-BT-NAM-AV02.JPG",
+    "image": "fotos/brasil_telecom/036-BT-NAM-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1236,7 +1236,7 @@ window.brasiltelecomData = [
     "ref": "037-BT-COR-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/037-BT-COR-AV03.JPG",
+    "image": "fotos/brasil_telecom/037-BT-COR-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1256,7 +1256,7 @@ window.brasiltelecomData = [
     "ref": "039-BT-AUL-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/039-BT-AUL-AV02.JPG",
+    "image": "fotos/brasil_telecom/039-BT-AUL-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1266,7 +1266,7 @@ window.brasiltelecomData = [
     "ref": "039-BT-AUL-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/039-BT-AUL-AV03.JPG",
+    "image": "fotos/brasil_telecom/039-BT-AUL-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1306,7 +1306,7 @@ window.brasiltelecomData = [
     "ref": "041-BT-VER-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/041-BT-VER-AV04.JPG",
+    "image": "fotos/brasil_telecom/041-BT-VER-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -1336,7 +1336,7 @@ window.brasiltelecomData = [
     "ref": "043-BT-COM-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/043-BT-COM-AV01.JPG",
+    "image": "fotos/brasil_telecom/043-BT-COM-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1356,7 +1356,7 @@ window.brasiltelecomData = [
     "ref": "044-BT-INC-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/044-BT-INC-AV01.JPG",
+    "image": "fotos/brasil_telecom/044-BT-INC-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1366,7 +1366,7 @@ window.brasiltelecomData = [
     "ref": "045-BT-INC-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/045-BT-INC-AV02.JPG",
+    "image": "fotos/brasil_telecom/045-BT-INC-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1376,7 +1376,7 @@ window.brasiltelecomData = [
     "ref": "046-BT-SEL-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/046-BT-SEL-AV02.JPG",
+    "image": "fotos/brasil_telecom/046-BT-SEL-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1386,7 +1386,7 @@ window.brasiltelecomData = [
     "ref": "047-BT-TUP-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/047-BT-TUP-AV03.JPG",
+    "image": "fotos/brasil_telecom/047-BT-TUP-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1396,7 +1396,7 @@ window.brasiltelecomData = [
     "ref": "048-BT-PAI-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/048-BT-PAI-AV01.JPG",
+    "image": "fotos/brasil_telecom/048-BT-PAI-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1406,7 +1406,7 @@ window.brasiltelecomData = [
     "ref": "048-BT-PAI-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/048-BT-PAI-AV02.JPG",
+    "image": "fotos/brasil_telecom/048-BT-PAI-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1416,7 +1416,7 @@ window.brasiltelecomData = [
     "ref": "048-BT-PAI-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/048-BT-PAI-AV03.JPG",
+    "image": "fotos/brasil_telecom/048-BT-PAI-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1436,7 +1436,7 @@ window.brasiltelecomData = [
     "ref": "050-BT-P&R-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/050-BT-P&R-AV02.JPG",
+    "image": "fotos/brasil_telecom/050-BT-P&R-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1446,7 +1446,7 @@ window.brasiltelecomData = [
     "ref": "051-BT-PHQ-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/051-BT-PHQ-AV10.JPG",
+    "image": "fotos/brasil_telecom/051-BT-PHQ-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -1456,7 +1456,7 @@ window.brasiltelecomData = [
     "ref": "052-BT-PAS-AV07",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/052-BT-PAS-AV07.JPG",
+    "image": "fotos/brasil_telecom/052-BT-PAS-AV07.jpg",
     "type": "Avulso"
   },
   {
@@ -1466,7 +1466,7 @@ window.brasiltelecomData = [
     "ref": "052-BT-PAS-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/052-BT-PAS-AV10.JPG",
+    "image": "fotos/brasil_telecom/052-BT-PAS-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -1476,7 +1476,7 @@ window.brasiltelecomData = [
     "ref": "053-BT-CCE-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/053-BT-CCE-AV02.JPG",
+    "image": "fotos/brasil_telecom/053-BT-CCE-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1486,7 +1486,7 @@ window.brasiltelecomData = [
     "ref": "054-BT-LIG-AV03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/054-BT-LIG-AV03.JPG",
+    "image": "fotos/brasil_telecom/054-BT-LIG-AV03.jpg",
     "type": "Avulso"
   },
   {
@@ -1496,7 +1496,7 @@ window.brasiltelecomData = [
     "ref": "055-BT-ARV-AV07",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/055-BT-ARV-AV07.JPG",
+    "image": "fotos/brasil_telecom/055-BT-ARV-AV07.jpg",
     "type": "Avulso"
   },
   {
@@ -1506,7 +1506,7 @@ window.brasiltelecomData = [
     "ref": "055-BT-ARV-AV10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/055-BT-ARV-AV10.JPG",
+    "image": "fotos/brasil_telecom/055-BT-ARV-AV10.jpg",
     "type": "Avulso"
   },
   {
@@ -1516,7 +1516,7 @@ window.brasiltelecomData = [
     "ref": "056-BT-JUN-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/056-BT-JUN-AV04.JPG",
+    "image": "fotos/brasil_telecom/056-BT-JUN-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -1526,7 +1526,7 @@ window.brasiltelecomData = [
     "ref": "056-BT-JUN-AV06",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/056-BT-JUN-AV06.JPG",
+    "image": "fotos/brasil_telecom/056-BT-JUN-AV06.jpg",
     "type": "Avulso"
   },
   {
@@ -1536,7 +1536,7 @@ window.brasiltelecomData = [
     "ref": "056-BT-JUN-AV08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/056-BT-JUN-AV08.JPG",
+    "image": "fotos/brasil_telecom/056-BT-JUN-AV08.jpg",
     "type": "Avulso"
   },
   {
@@ -1546,7 +1546,7 @@ window.brasiltelecomData = [
     "ref": "056-BT-JUN-AV09",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/056-BT-JUN-AV09.JPG",
+    "image": "fotos/brasil_telecom/056-BT-JUN-AV09.jpg",
     "type": "Avulso"
   },
   {
@@ -1556,7 +1556,7 @@ window.brasiltelecomData = [
     "ref": "057-BT-COR-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/057-BT-COR-AV01.JPG",
+    "image": "fotos/brasil_telecom/057-BT-COR-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1566,7 +1566,7 @@ window.brasiltelecomData = [
     "ref": "059-BT-SCA-AV05",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/059-BT-SCA-AV05.JPG",
+    "image": "fotos/brasil_telecom/059-BT-SCA-AV05.jpg",
     "type": "Avulso"
   },
   {
@@ -1576,7 +1576,7 @@ window.brasiltelecomData = [
     "ref": "060-BT-MAE-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/060-BT-MAE-AV01.JPG",
+    "image": "fotos/brasil_telecom/060-BT-MAE-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1586,7 +1586,7 @@ window.brasiltelecomData = [
     "ref": "060-BT-MAE-AV04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/060-BT-MAE-AV04.JPG",
+    "image": "fotos/brasil_telecom/060-BT-MAE-AV04.jpg",
     "type": "Avulso"
   },
   {
@@ -1596,7 +1596,7 @@ window.brasiltelecomData = [
     "ref": "061-BT-PAS-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/061-BT-PAS-AV02.JPG",
+    "image": "fotos/brasil_telecom/061-BT-PAS-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -1616,7 +1616,7 @@ window.brasiltelecomData = [
     "ref": "062-BT-TIA-AV01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/062-BT-TIA-AV01.JPG",
+    "image": "fotos/brasil_telecom/062-BT-TIA-AV01.jpg",
     "type": "Avulso"
   },
   {
@@ -1626,7 +1626,7 @@ window.brasiltelecomData = [
     "ref": "062-BT-TIA-AV02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/062-BT-TIA-AV02.JPG",
+    "image": "fotos/brasil_telecom/062-BT-TIA-AV02.jpg",
     "type": "Avulso"
   },
   {
@@ -2236,7 +2236,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV60A",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV60A.JPG",
+    "image": "fotos/brasil_telecom/1000-BT-PRO-AV60A.jpg",
     "type": "Avulso"
   },
   {
