@@ -62,9 +62,9 @@
     display: flex !important; align-items: center !important; justify-content: center !important; font-size: 11px !important; font-weight: 900 !important;
   }
 
-  .card-stack-front { transform: rotate(4deg) translate(15px, -10px); z-index: 5; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+  .card-stack-visitor { transform: rotate(4deg) translate(15px, -10px); z-index: 5; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
   .card-stack-back { transform: rotate(-6deg) translateY(10px); z-index: 2; opacity: 0.85; transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
-  body.card-flipped .card-stack-front { transform: rotate(8deg) translate(15px, 10px) scale(0.95); opacity: 0.35; z-index: 1; pointer-events: none; filter: blur(1px); }
+  body.card-flipped .card-stack-visitor { transform: rotate(8deg) translate(15px, 10px) scale(0.95); opacity: 0.35; z-index: 1; pointer-events: none; filter: blur(1px); }
   body.card-flipped .card-stack-back { transform: rotate(-2deg) translate(5px, -15px) scale(1.03); z-index: 10; opacity: 1; filter: drop-shadow(0 20px 30px rgba(0, 242, 254, 0.25)); pointer-events: auto; }
 
   .visitor-card-green {
@@ -109,23 +109,24 @@
   </style>
      
   <!-- SCRIPTS DAS OPERADORAS -->
-  <script src="sercomtel.js" onerror="console.log('sercomtel.js não encontrado')"></script>
-  <script src="brasiltelecom.js" onerror="console.log('brasiltelecom.js não encontrado')"></script>
-  <script src="telefonica.js" onerror="console.log('telefonica.js não encontrado')"></script>
-  <script src="telebras.js" onerror="console.log('telebras.js não encontrado')"></script>
-  <script src="crt.js" onerror="console.log('crt.js não encontrado')"></script>
-  <script src="oi.js" onerror="console.log('oi.js não encontrado')"></script>
-  <script src="telemar.js" onerror="console.log('telemar.js não encontrado')"></script>
-  <script src="ceterp.js" onerror="console.log('ceterp.js não encontrado')"></script>
-  <script src="ctbc.js" onerror="console.log('ctbc.js não encontrado')"></script>
-  <script src="telepar.js" onerror="console.log('telepar.js não encontrado')"></script>
-  <script src="telesc.js" onerror="console.log('telesc.js não encontrado')"></script>
-  <script src="telemig.js" onerror="console.log('telemig.js não encontrado')"></script>
-  <script src="telegoias.js" onerror="console.log('telegoias.js não encontrado')"></script>
-  <script src="telerj.js" onerror="console.log('telerj.js não encontrado')"></script>
-  <script src="teleamapa.js" onerror="console.log('teleamapa.js não encontrado')"></script>
-  <script src="outras.js" onerror="console.log('outras.js não encontrado')"></script>
-</head>
+  <script src="sercomtel.js"></script>
+  <script src="telefonica.js"></script>
+  <script src="telebras.js"></script>
+  <script src="brasiltelecom.js"></script>
+  <script src="embratel.js"></script>
+  <script src="crt.js"></script>
+  <script src="oi.js"></script>
+  <script src="telemar.js"></script>
+  <script src="ceterp.js"></script>
+  <script src="ctbc.js"></script>
+  <script src="telepar.js"></script>
+  <script src="telesc.js"></script>
+  <script src="telemig.js"></script>
+  <script src="telegoias.js"></script>
+  <script src="telerj.js"></script>
+  <script src="teleamapa.js"></script>
+  <script src="outras.js"></script>
+
 <body class="min-h-screen flex flex-col">
 
   <button id="btnVoltarTopo" onclick="voltarAoTopo()" title="Voltar ao topo">
@@ -153,6 +154,11 @@
           <span>Meu Álbum</span>
           <span id="cart-counter" class="absolute -top-2 -right-2 bg-brand-accent text-white font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center">0</span>
         </button>
+
+        <button id="exit-bastidores-btn" onclick="exitBastidoresMode()" class="hidden px-3.5 py-2.5 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-400/40 rounded-xl font-bold text-xs transition-all items-center gap-2 shadow">
+          <i class="fa-solid fa-lock"></i>
+          <span>Sair dos Bastidores</span>
+        </button>
       </div>
     </div>
   </header>
@@ -173,18 +179,18 @@
       </div>
 
       <div class="relative flex justify-center items-center py-8">
-        <div class="relative w-80 h-52 sm:w-96 sm:h-60 cursor-pointer" onclick="toggleHeroCardFlip()" title="Clique para alternar o cartão">
-          <!-- Segundo Cartão (Mensagem Fraterna) -->
+        <div class="relative w-80 h-52 sm:w-96 sm:h-60 cursor-pointer" onclick="toggleCardFlip()" title="Clique para alternar o cartão">
+          <!-- Segundo Cartão (Mensagem Fraterna - Duplo clique em Paz.e.Bem abre acesso dos bastidores) -->
           <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-stone-900 to-amber-950 rounded-2xl p-5 shadow-2xl card-stack-back border border-amber-500/30 flex flex-col justify-between">
             <div class="flex justify-between items-center">
-              <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider">Paz.e.Bem</span>
+              <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">Paz.e.Bem</span>
               <span class="text-[10px] bg-amber-500/20 px-2.5 py-1 rounded-full text-amber-300 font-extrabold uppercase">JAUERAS</span>
             </div>
             <div class="my-auto flex items-center justify-between px-2">
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50">
                 <img src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover" onerror="this.src='minha_foto.png'">
               </div>
-              <span class="text-xl font-black text-amber-300">◇ Paz.e.Bem ◇</span>
+              <span class="text-xl font-black text-amber-300 select-none" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50">
                 <img src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'">
               </div>
@@ -195,7 +201,7 @@
           </div>
           
           <!-- Primeiro Cartão (Visitante) -->
-          <div class="absolute inset-0 rounded-2xl p-5 card-stack-front visitor-card-green flex flex-col justify-between overflow-hidden">
+          <div class="absolute inset-0 rounded-2xl p-5 card-stack-visitor visitor-card-green flex flex-col justify-between overflow-hidden">
             <div class="visitor-card-inner-frame"></div>
             <div class="flex justify-between items-center relative z-10">
               <span class="font-black text-white text-base uppercase">TELECARTOFILIA</span>
@@ -205,7 +211,7 @@
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50">
                 <img src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'">
               </div>
-              <span class="text-xl font-black text-amber-200">◇ Paz.e.Bem ◇</span>
+              <span class="text-xl font-black text-amber-200 select-none" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50">
                 <img src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover" onerror="this.src='minha_foto.png'">
               </div>
@@ -253,6 +259,44 @@
 
   <!-- Main Catálogo -->
   <main id="catalogo" class="max-w-7xl mx-auto px-4 py-6 flex-grow w-full">
+    
+    <!-- PAINEL DE BASTIDORES (OCULTO ATÉ AUTENTICAÇÃO VIA DUPLO CLIQUE EM PAZ.E.BEM) -->
+    <div id="admin-panel" class="hidden mb-8 space-y-6">
+      <div class="p-6 bg-brand-card rounded-2xl border border-brand-cyan/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 shadow-xl">
+        <div class="flex items-center gap-3">
+          <span class="w-3 h-3 bg-brand-cyan rounded-full animate-pulse flex-shrink-0"></span>
+          <span class="text-sm font-bold text-brand-cyan uppercase tracking-wider">Modo Bastidores (Gerenciamento)</span>
+        </div>
+        
+        <div class="flex flex-wrap gap-2 w-full sm:w-auto">
+          <button onclick="filterMissingImages()" class="flex-1 sm:flex-none px-4 py-3 bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-triangle-exclamation"></i> Sem Foto (<span id="missing-photo-count">0</span>)
+          </button>
+          <button onclick="openLinkerModal()" class="flex-1 sm:flex-none px-4 py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-list-check"></i> Vinculador Rápido
+          </button>
+          <button onclick="openExportModal()" class="flex-1 sm:flex-none px-4 py-3 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-download"></i> Baixar JS
+          </button>
+          <button onclick="openModal()" class="flex-1 sm:flex-none px-4 py-3 bg-brand-accent hover:bg-rose-600 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+            <i class="fa-solid fa-plus"></i> Novo Cartão
+          </button>
+        </div>
+      </div>
+
+      <!-- SEÇÃO DE CARTÕES VENDIDOS -->
+      <div class="p-6 bg-brand-card/70 rounded-2xl border border-emerald-500/30 shadow-xl space-y-4">
+        <div class="flex items-center justify-between border-b border-brand-border pb-3">
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-handshake text-emerald-400"></i>
+            <h3 class="text-sm font-bold text-white uppercase tracking-wider">Histórico de Cartões Vendidos</h3>
+          </div>
+          <span id="sold-counter-badge" class="text-xs font-bold bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-full border border-emerald-500/30">0 vendidos</span>
+        </div>
+        <div id="sold-list-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 max-h-60 overflow-y-auto pr-1"></div>
+      </div>
+    </div>
+
     <div class="space-y-4 mb-8">
       <div id="operator-container" class="border-b border-brand-border pb-4 hidden">
         <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3">Filtrar por Operadora</h3>
@@ -265,13 +309,34 @@
         <button onclick="filterType('Completa')" id="btn-type-Completa" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Séries Completas</button>
         <button onclick="filterType('Lote')" id="btn-type-Lote" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Lotes</button>
         <button onclick="filterType('Avulso')" id="btn-type-Avulso" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Avulsos</button>
+        <button onclick="filterType('SemFoto')" id="btn-type-SemFoto" class="hidden px-4 py-2 rounded-xl text-xs font-bold bg-amber-950/60 text-amber-300 border border-amber-500/40">Sem Foto</button>
       </div>
     </div>
 
     <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
   </main>
 
-  <!-- MODAL MEU ÁLBUM -->
+  <!-- MODAL DE SENHA DOS BASTIDORES -->
+  <div id="bastidores-auth-modal" class="fixed inset-0 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-brand-card p-6 rounded-3xl max-w-sm w-full space-y-4 border border-amber-400/40 shadow-2xl">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 class="text-sm font-bold text-amber-300 uppercase tracking-wider">Acesso Restrito</h3>
+        <button onclick="closeBastidoresPasswordModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <form onsubmit="verifyBastidoresPassword(event)" class="space-y-4">
+        <div>
+          <label class="text-[11px] font-bold text-slate-400 block mb-1">Senha de Acesso</label>
+          <input type="password" id="bastidores-password-input" required autocomplete="current-password" class="w-full px-3 py-2.5 bg-brand-dark border border-brand-border rounded-xl text-white text-sm outline-none focus:border-amber-400">
+        </div>
+        <p id="bastidores-auth-error" class="text-xs text-rose-400 font-semibold hidden">Senha incorreta. Tente novamente.</p>
+        <button type="submit" class="w-full py-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-xl text-xs transition-all shadow">
+          Entrar
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAIS COMPLETOS -->
   <div id="cart-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
     <div class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl flex flex-col">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
@@ -296,13 +361,257 @@
     </div>
   </div>
 
+  <!-- MODAL EXPORTAR JS -->
+  <div id="export-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-brand-card p-6 rounded-3xl max-w-md w-full space-y-4 border border-brand-border shadow-2xl text-xs flex flex-col">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 class="text-base font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-download text-indigo-400"></i> Baixar Arquivos JS
+        </h3>
+        <button onclick="closeExportModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+
+      <div class="space-y-2">
+        <label class="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Buscar Operadora (Digite para filtrar)</label>
+        <input type="text" id="export-search-input" oninput="filterExportList()" onkeydown="handleExportSearchKey(event)" placeholder="Ex: CTBC, Sercomtel, Oi..." class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white placeholder-slate-500 text-xs outline-none focus:border-indigo-400">
+        <div class="flex justify-between text-[11px] font-bold">
+          <button type="button" onclick="toggleAllExportCheckboxes(true)" class="text-indigo-400 hover:text-indigo-300">Marcar Visíveis</button>
+          <button type="button" onclick="toggleAllExportCheckboxes(false)" class="text-slate-400 hover:text-slate-200">Desmarcar Todos</button>
+        </div>
+      </div>
+
+      <div id="export-checkboxes-container" class="grid grid-cols-2 gap-2 max-h-60 overflow-y-auto pr-1"></div>
+      <p id="export-empty-msg" class="text-center text-slate-500 text-xs italic hidden">Nenhuma operadora encontrada.</p>
+
+      <div class="pt-2 border-t border-brand-border flex gap-2">
+        <button type="button" onclick="closeExportModal()" class="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-xl">Cancelar</button>
+        <button type="button" onclick="downloadSelectedJS()" class="flex-1 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl shadow">Baixar Selecionados</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL NOVO / EDITAR CARTÃO -->
+  <div id="admin-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl text-xs">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 id="modal-title" class="text-base font-bold text-white">Novo Cartão</h3>
+        <button onclick="closeModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <form onsubmit="saveCard(event)" class="space-y-3">
+        <input type="hidden" id="f-id">
+        <div>
+          <label class="text-[11px] font-bold text-slate-400 block mb-1">Título / Descrição</label>
+          <input type="text" id="f-title" required class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-[11px] font-bold text-slate-400 block mb-1">Série</label>
+            <input type="text" id="f-serie" class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+          </div>
+          <div>
+            <label class="text-[11px] font-bold text-slate-400 block mb-1">Referência / Código</label>
+            <input type="text" id="f-ref" class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="text-[11px] font-bold text-slate-400 block mb-1">Operadora</label>
+            <select id="f-operator" class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan"></select>
+          </div>
+          <div>
+            <label class="text-[11px] font-bold text-slate-400 block mb-1">Preço (R$)</label>
+            <input type="number" step="0.01" id="f-price" required class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+          </div>
+        </div>
+        <div>
+          <label class="text-[11px] font-bold text-slate-400 block mb-1">Caminho da Imagem</label>
+          <input type="text" id="f-image" class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan mb-2">
+          <label class="inline-flex items-center gap-2 px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl cursor-pointer font-bold">
+            <i class="fa-solid fa-folder-open text-brand-cyan"></i> Escolher Arquivo JPG
+            <input type="file" accept="image/*" onchange="handleSingleCardFile(event)" class="hidden">
+          </label>
+        </div>
+        <div class="pt-2 flex gap-2">
+          <button type="button" onclick="closeModal()" class="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-xl">Cancelar</button>
+          <button type="submit" class="flex-1 py-2.5 bg-brand-accent hover:bg-rose-600 text-white font-bold rounded-xl shadow">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL VINCULADOR RÁPIDO -->
+  <div id="linker-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-brand-card p-6 rounded-3xl max-w-3xl w-full space-y-4 border border-brand-border shadow-2xl text-xs flex flex-col max-h-[90vh]">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 class="text-base font-bold text-white flex items-center gap-2">
+          <i class="fa-solid fa-list-check text-emerald-400"></i> Vinculador Rápido de Fotos
+        </h3>
+        <button onclick="closeLinkerModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center bg-brand-dark p-3.5 rounded-2xl border border-brand-border">
+        <div class="space-y-2">
+          <label class="text-[10px] font-bold text-slate-400 uppercase block">1. Operadora</label>
+          <select id="linker-op-select" onchange="updateLinkerCardsList()" class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-xl text-white font-bold outline-none focus:border-emerald-400"></select>
+          <label class="inline-flex items-center gap-2 px-3 py-2 bg-emerald-700 hover:bg-emerald-600 text-white rounded-xl cursor-pointer font-bold w-full justify-center shadow">
+            <i class="fa-solid fa-images"></i> Selecionar Fotos
+            <input type="file" id="linker-file-input" multiple accept="image/*" onchange="handleLinkerFiles(event)" class="hidden">
+          </label>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col items-center justify-center bg-brand-card p-3 rounded-xl border border-brand-border min-h-[120px]">
+          <div id="linker-preview-container" class="h-24 flex items-center justify-center w-full mb-2">
+            <span class="text-slate-500 italic text-[11px]">Nenhuma foto pendente na fila.</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <button type="button" onclick="linkerPrevPhoto()" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-white rounded-lg font-bold"><i class="fa-solid fa-chevron-left"></i></button>
+            <span id="linker-preview-counter" class="text-[11px] font-bold text-emerald-300">0 pendentes</span>
+            <button type="button" onclick="linkerNextPhoto()" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-white rounded-lg font-bold"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-2 items-center justify-between">
+        <input type="text" id="linker-search-input" oninput="renderLinkerCardsItems()" placeholder="Filtrar cartões por nome ou código..." class="flex-grow w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white placeholder-slate-500 outline-none focus:border-emerald-400">
+        <label class="flex items-center gap-2 text-slate-300 font-bold whitespace-nowrap cursor-pointer">
+          <input type="checkbox" id="linker-only-missing" onchange="renderLinkerCardsItems()" class="accent-emerald-500"> Só sem foto
+        </label>
+        <span id="linker-cards-count-badge" class="px-2.5 py-1 bg-slate-800 text-slate-300 rounded-full font-bold whitespace-nowrap">0 cartões</span>
+      </div>
+
+      <div id="linker-cards-scroll-container" class="overflow-y-auto space-y-2 flex-grow pr-1"></div>
+    </div>
+  </div>
+
   <script>
+    /* =========================================================================
+       CONFIGURAÇÃO DE SENHA DOS BASTIDORES (SHA-256)
+       Senha inicial padrão: pazebem
+       Hash SHA-256 correspondente: 61b6ed40b1ba476e60f324ddc55865b0dd533afa1d9208615f525808f8010946
+       Para trocar a senha depois, gere o SHA-256 da sua nova senha e substitua o valor abaixo.
+       ========================================================================= */
+    const BASTIDORES_PASSWORD_HASH = "61b6ed40b1ba476e60f324ddc55865b0dd533afa1d9208615f525808f8010946";
+    const BASTIDORES_SESSION_KEY = "tc_bastidores_unlocked_v1";
+
+    async function sha256Hex(message) {
+      if (window.crypto && window.crypto.subtle) {
+        const msgBuffer = new TextEncoder().encode(message);
+        const hashBuffer = await window.crypto.subtle.digest('SHA-256', msgBuffer);
+        return Array.from(new Uint8Array(hashBuffer)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+      function rightRotate(value, amount) {
+        return (value >>> amount) | (value << (32 - amount));
+      }
+      let result = '';
+      const hash = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+      const k = [
+        0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+        0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+        0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+        0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+        0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+        0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+        0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+        0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+      ];
+      const utf8Bytes = new TextEncoder().encode(message);
+      const bitLen = utf8Bytes.length * 8;
+      const padded = new Uint8Array(((utf8Bytes.length + 8) >> 6) + 1 << 6);
+      padded.set(utf8Bytes);
+      padded[utf8Bytes.length] = 0x80;
+      const view = new DataView(padded.buffer);
+      view.setUint32(padded.length - 4, bitLen >>> 0, false);
+
+      for (let i = 0; i < padded.length; i += 64) {
+        const w = new Array(64);
+        for (let t = 0; t < 16; t++) w[t] = view.getUint32(i + t * 4, false);
+        for (let t = 16; t < 64; t++) {
+          const s0 = rightRotate(w[t - 15], 7) ^ rightRotate(w[t - 15], 18) ^ (w[t - 15] >>> 3);
+          const s1 = rightRotate(w[t - 2], 17) ^ rightRotate(w[t - 2], 19) ^ (w[t - 2] >>> 10);
+          w[t] = (w[t - 16] + s0 + w[t - 7] + s1) >>> 0;
+        }
+        let [a, b, c, d, e, f, g, h] = hash;
+        for (let t = 0; t < 64; t++) {
+          const S1 = rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25);
+          const ch = (e & f) ^ ((~e) & g);
+          const temp1 = (h + S1 + ch + k[t] + w[t]) >>> 0;
+          const S0 = rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22);
+          const maj = (a & b) ^ (a & c) ^ (b & c);
+          const temp2 = (S0 + maj) >>> 0;
+          h = g; g = f; f = e; e = (d + temp1) >>> 0;
+          d = c; c = b; b = a; a = (temp1 + temp2) >>> 0;
+        }
+        hash = [
+          (hash[0] + a) >>> 0, (hash[1] + b) >>> 0, (hash[2] + c) >>> 0, (hash[3] + d) >>> 0,
+          (hash[4] + e) >>> 0, (hash[5] + f) >>> 0, (hash[6] + g) >>> 0, (hash[7] + h) >>> 0
+        ];
+      }
+      for (let i = 0; i < 8; i++) {
+        result += hash[i].toString(16).padStart(8, '0');
+      }
+      return result;
+    }
+
+    function openBastidoresPasswordModal() {
+      if (sessionStorage.getItem(BASTIDORES_SESSION_KEY) === "1") {
+        setViewMode(!isAdminMode ? 'admin' : 'visitor');
+        return;
+      }
+      const errEl = document.getElementById('bastidores-auth-error');
+      const inp = document.getElementById('bastidores-password-input');
+      if (errEl) errEl.classList.add('hidden');
+      if (inp) inp.value = '';
+      const m = document.getElementById('bastidores-auth-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      setTimeout(() => inp && inp.focus(), 50);
+    }
+
+    function closeBastidoresPasswordModal() {
+      const m = document.getElementById('bastidores-auth-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    async function verifyBastidoresPassword(event) {
+      event.preventDefault();
+      const inp = document.getElementById('bastidores-password-input');
+      const errEl = document.getElementById('bastidores-auth-error');
+      const typed = (inp ? inp.value : '').trim();
+      const digest = await sha256Hex(typed);
+
+      if (digest === BASTIDORES_PASSWORD_HASH) {
+        sessionStorage.setItem(BASTIDORES_SESSION_KEY, "1");
+        closeBastidoresPasswordModal();
+        setViewMode('admin');
+      } else {
+        if (errEl) errEl.classList.remove('hidden');
+      }
+    }
+
+    function exitBastidoresMode() {
+      sessionStorage.removeItem(BASTIDORES_SESSION_KEY);
+      setViewMode('visitor');
+    }
+
+    function toggleCardFlip() {
+      document.body.classList.toggle('card-flipped');
+    }
+
     const DEFAULT_OPS = ["Sercomtel", "Telefonica", "Telebrás", "Brasil Telecom", "Embratel", "CRT", "Oi", "Telemar", "Ceterp", "CTBC", "Telepar", "Telesc", "Telemig", "Telegoias", "Telerj", "Claro", "TIM", "Teleamapa", "Outras"];
     let externalCards = [];
     let cart = JSON.parse(localStorage.getItem('tc_cart_items')) || [];
+    let soldCards = JSON.parse(localStorage.getItem('tc_sold_cards')) || [];
+    let hiddenCards = JSON.parse(localStorage.getItem('tc_hidden_cards')) || [];
+    let localEdits = JSON.parse(localStorage.getItem('tc_card_edits')) || {};
+    let customCards = JSON.parse(localStorage.getItem('tc_custom_items')) || [];
 
     let selectedOp = 'Todos';
     let selectedType = 'Todos';
+    let isAdminMode = false;
+
+    let linkerFiles = [];
+    let linkerCurrentIndex = 0;
 
     function normalizeText(t) {
       return (t || '').toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
@@ -373,18 +682,71 @@
 
     let uniqueMap = new Map();
     externalCards.forEach(c => uniqueMap.set(c.id, c));
-    let cards = Array.from(uniqueMap.values());
+    externalCards = Array.from(uniqueMap.values());
+
+    externalCards = externalCards.filter(c => !hiddenCards.includes(c.id));
+    externalCards.forEach(card => {
+      let edit = localEdits[card.id];
+      if (edit) {
+        card.operator = edit.operator || card.operator;
+        card.price = edit.price !== undefined ? edit.price : card.price;
+        card.title = edit.title || card.title;
+        card.serie = edit.serie !== undefined ? edit.serie : card.serie;
+        card.ref = edit.ref !== undefined ? edit.ref : card.ref;
+        card.image = edit.image || card.image;
+        card.type = classifyCardType(card.title);
+      }
+    });
+
+    customCards = customCards.filter(c => !hiddenCards.includes(c.id));
+    let cards = [...customCards, ...externalCards];
 
     window.onload = () => {
       renderFilters();
       renderCatalog();
+      renderSoldList();
       updateCartUI();
+      populateOperatorSelect();
+      updateMissingPhotoCount();
     };
 
     function voltarAoTopo() { window.scrollTo({ top: 0, behavior: "smooth" }); }
 
-    function toggleHeroCardFlip() {
-      document.body.classList.toggle('card-flipped');
+    function updateMissingPhotoCount() {
+      const count = cards.filter(c => !c.image || c.image.trim() === '' || c.imageHasError).length;
+      const badge = document.getElementById('missing-photo-count');
+      if (badge) badge.innerText = count;
+      const btnSemFoto = document.getElementById('btn-type-SemFoto');
+      if (btnSemFoto) {
+        if (count > 0 && isAdminMode) btnSemFoto.classList.remove('hidden');
+        else btnSemFoto.classList.add('hidden');
+      }
+    }
+
+    function filterMissingImages() {
+      filterType('SemFoto');
+    }
+
+    function setViewMode(mode) {
+      if (mode === 'admin' && sessionStorage.getItem(BASTIDORES_SESSION_KEY) !== "1") {
+        openBastidoresPasswordModal();
+        return;
+      }
+      isAdminMode = mode === 'admin';
+      if (!isAdminMode && selectedType === 'SemFoto') selectedType = 'Todos';
+
+      document.getElementById('admin-panel').classList.toggle('hidden', !isAdminMode);
+      document.getElementById('cart-btn').style.display = isAdminMode ? 'none' : 'flex';
+      const exitBtn = document.getElementById('exit-bastidores-btn');
+      if (exitBtn) {
+        exitBtn.classList.toggle('hidden', !isAdminMode);
+        exitBtn.classList.toggle('flex', isAdminMode);
+      }
+      
+      updateMissingPhotoCount();
+      filterType(selectedType);
+      renderCatalog();
+      renderSoldList();
     }
 
     function renderFilters() {
@@ -402,9 +764,9 @@
     
     function filterType(type) {
       selectedType = type;
-      ['Todos', 'Completa', 'Lote', 'Avulso'].forEach(t => {
+      ['Todos', 'Completa', 'Lote', 'Avulso', 'SemFoto'].forEach(t => {
         const btn = document.getElementById(`btn-type-${t}`);
-        if(btn) {
+        if(btn && t !== 'SemFoto') {
           btn.className = (t === type) ? 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-accent text-white shadow' : 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border';
         }
       });
@@ -424,6 +786,7 @@
       if (card) card.imageHasError = true;
       imgEl.onerror = null;
       imgEl.src = 'https://via.placeholder.com/300?text=Sem+Foto';
+      updateMissingPhotoCount();
     };
 
     function renderCatalog() {
@@ -433,7 +796,12 @@
 
       let items = cards.filter(c => {
         let matchOp = (selectedOp === 'Todos' || matchOperator(c.operator, selectedOp));
-        let matchType = (selectedType === 'Todos' || c.type === selectedType);
+        let matchType = true;
+        if (selectedType === 'SemFoto') {
+          matchType = (!c.image || c.image.trim() === '' || c.imageHasError);
+        } else if (selectedType !== 'Todos') {
+          matchType = (c.type === selectedType);
+        }
         let matchQuery = !query || normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query);
         return matchOp && matchType && matchQuery;
       });
@@ -455,7 +823,25 @@
 
       grid.innerHTML = items.map(c => {
         const inCart = cart.includes(c.id);
+        const isSold = soldCards.includes(c.id);
         const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
+
+        let actionButtons = '';
+        if (isAdminMode) {
+          actionButtons = `
+            <div class="grid grid-cols-3 gap-1.5 mt-3">
+              <button onclick="openEditModal('${c.id}')" class="py-2 bg-slate-800 hover:bg-slate-700 text-brand-cyan rounded-lg text-[11px] font-bold border border-brand-border">Editar</button>
+              <button onclick="toggleSold('${c.id}')" class="py-2 ${isSold ? 'bg-emerald-700 text-white' : 'bg-emerald-950/70 hover:bg-emerald-900 text-emerald-300'} rounded-lg text-[11px] font-bold border border-emerald-500/30">${isSold ? 'Vendido' : 'Vender'}</button>
+              <button onclick="deleteCard('${c.id}')" class="py-2 bg-rose-950/70 hover:bg-rose-900 text-rose-300 rounded-lg text-[11px] font-bold border border-rose-500/30">Excluir</button>
+            </div>
+          `;
+        } else {
+          actionButtons = `
+            <button onclick="toggleCart('${c.id}')" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">
+              ${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}
+            </button>
+          `;
+        }
 
         return `
           <div class="catalog-card-container">
@@ -473,9 +859,7 @@
                   <div class="card-price-text">R$ ${c.price.toFixed(2)}</div>
                 </div>
               </div>
-              <button onclick="toggleCart('${c.id}')" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">
-                ${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}
-              </button>
+              ${actionButtons}
             </div>
           </div>
         `;
@@ -542,6 +926,404 @@
       });
       text += `\n*Total:* R$ ${total.toFixed(2)}`;
       window.open(`https://api.whatsapp.com/send?phone=5519991203110&text=${encodeURIComponent(text)}`, '_blank');
+    }
+
+    function renderSoldList() {
+      const container = document.getElementById('sold-list-container');
+      const badge = document.getElementById('sold-counter-badge');
+      if (!container || !badge) return;
+      const items = cards.filter(c => soldCards.includes(c.id));
+      badge.innerText = `${items.length} vendidos`;
+      if (items.length === 0) {
+        container.innerHTML = `<div class="col-span-full text-xs text-slate-500 italic py-4 text-center">Nenhum cartão marcado como vendido.</div>`;
+        return;
+      }
+      container.innerHTML = items.map(c => `
+        <div class="bg-brand-dark p-3 rounded-xl border border-emerald-500/20 flex items-center justify-between gap-2">
+          <div class="truncate">
+            <div class="text-xs font-bold text-white truncate">${c.title}</div>
+            <div class="text-[10px] text-emerald-400">${c.operator} &bull; R$ ${c.price.toFixed(2)}</div>
+          </div>
+          <button onclick="toggleSold('${c.id}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold">Restaurar</button>
+        </div>
+      `).join('');
+    }
+
+    function toggleSold(id) {
+      if (soldCards.includes(id)) soldCards = soldCards.filter(i => i !== id);
+      else soldCards.push(id);
+      localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
+      renderSoldList();
+      renderCatalog();
+    }
+
+    function deleteCard(id) {
+      if (!confirm('Deseja realmente remover este cartão da visualização?')) return;
+      if (!hiddenCards.includes(id)) hiddenCards.push(id);
+      localStorage.setItem('tc_hidden_cards', JSON.stringify(hiddenCards));
+      customCards = customCards.filter(c => c.id !== id);
+      localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+      cards = cards.filter(c => c.id !== id);
+      renderCatalog();
+      renderSoldList();
+      updateMissingPhotoCount();
+    }
+
+    function populateOperatorSelect() {
+      const select = document.getElementById('f-operator');
+      const linkerSelect = document.getElementById('linker-op-select');
+      const opts = DEFAULT_OPS.map(op => `<option value="${op}">${op}</option>`).join('');
+      if (select) select.innerHTML = opts;
+      if (linkerSelect) linkerSelect.innerHTML = opts;
+    }
+
+    function openModal() {
+      document.getElementById('modal-title').innerText = 'Novo Cartão';
+      document.getElementById('f-id').value = '';
+      document.getElementById('f-title').value = '';
+      document.getElementById('f-serie').value = '';
+      document.getElementById('f-ref').value = '';
+      document.getElementById('f-price').value = '2.00';
+      document.getElementById('f-image').value = '';
+      populateOperatorSelect();
+      const m = document.getElementById('admin-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function openEditModal(id) {
+      const c = cards.find(item => item.id === id);
+      if (!c) return;
+      populateOperatorSelect();
+      document.getElementById('modal-title').innerText = 'Editar Cartão';
+      document.getElementById('f-id').value = c.id;
+      document.getElementById('f-title').value = c.title;
+      document.getElementById('f-serie').value = c.serie || '';
+      document.getElementById('f-ref').value = c.ref || '';
+      document.getElementById('f-operator').value = c.operator;
+      document.getElementById('f-price').value = c.price;
+      document.getElementById('f-image').value = c.image || '';
+      const m = document.getElementById('admin-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeModal() {
+      const m = document.getElementById('admin-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function handleSingleCardFile(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const op = document.getElementById('f-operator').value || 'Outras';
+      let opFolder = normalizeText(op).replace(/\s+/g, '_');
+      if (opFolder.includes('brasil')) opFolder = 'brasil_telecom';
+      document.getElementById('f-image').value = `fotos/${opFolder}/${file.name}`;
+    }
+
+    function saveCard(event) {
+      event.preventDefault();
+      const id = document.getElementById('f-id').value;
+      const title = document.getElementById('f-title').value.trim();
+      const serie = document.getElementById('f-serie').value.trim();
+      const ref = document.getElementById('f-ref').value.trim();
+      const operator = document.getElementById('f-operator').value;
+      const price = parseFloat(document.getElementById('f-price').value) || 2.00;
+      const image = document.getElementById('f-image').value.trim();
+
+      if (id) {
+        const target = cards.find(c => c.id === id);
+        if (target) {
+          target.title = title; target.serie = serie; target.ref = ref;
+          target.operator = operator; target.price = price; target.image = image;
+          target.imageHasError = false;
+          target.type = classifyCardType(title);
+        }
+        if (externalCards.some(c => c.id === id)) {
+          localEdits[id] = { title, serie, ref, operator, price, image };
+          localStorage.setItem('tc_card_edits', JSON.stringify(localEdits));
+        } else {
+          const idx = customCards.findIndex(c => c.id === id);
+          if (idx !== -1) {
+            customCards[idx] = { ...customCards[idx], title, serie, ref, operator, price, image, type: classifyCardType(title) };
+            localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+          }
+        }
+      } else {
+        const newId = 'custom-' + Date.now();
+        const newCard = { id: newId, title, serie, ref, operator, price, image, type: classifyCardType(title) };
+        customCards.unshift(newCard);
+        cards.unshift(newCard);
+        localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+      }
+
+      closeModal();
+      renderCatalog();
+      updateMissingPhotoCount();
+    }
+
+    // EXPORTAR JS
+    function openExportModal() {
+      const container = document.getElementById('export-checkboxes-container');
+      const searchInp = document.getElementById('export-search-input');
+      if (searchInp) searchInp.value = '';
+      container.innerHTML = DEFAULT_OPS.map(op => `
+        <label class="export-op-item flex items-center gap-2 p-2.5 bg-brand-dark rounded-xl border border-brand-border cursor-pointer hover:border-indigo-500/50">
+          <input type="checkbox" class="export-op-chk accent-indigo-500" value="${op}">
+          <span class="text-xs font-bold text-white">${op}</span>
+        </label>
+      `).join('');
+      const m = document.getElementById('export-modal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function filterExportList() {
+      const q = normalizeText(document.getElementById('export-search-input').value);
+      let visibleCount = 0;
+      document.querySelectorAll('.export-op-item').forEach(el => {
+        const txt = normalizeText(el.innerText);
+        const match = !q || txt.includes(q);
+        el.style.display = match ? 'flex' : 'none';
+        if (match) visibleCount++;
+      });
+      const emptyMsg = document.getElementById('export-empty-msg');
+      if (emptyMsg) emptyMsg.classList.toggle('hidden', visibleCount > 0);
+    }
+
+    function handleExportSearchKey(e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        downloadSelectedJS();
+      }
+    }
+
+    function toggleAllExportCheckboxes(checked) {
+      document.querySelectorAll('.export-op-item').forEach(el => {
+        if (el.style.display !== 'none') {
+          const chk = el.querySelector('.export-op-chk');
+          if (chk) chk.checked = checked;
+        }
+      });
+    }
+
+    function closeExportModal() {
+      const m = document.getElementById('export-modal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    function downloadSingleJS(opName) {
+      const slug = normalizeText(opName).replace(/[^a-z0-9]/g, '');
+      const varName = `${slug}Data`;
+      const opItems = cards.filter(c => matchOperator(c.operator, opName) && !soldCards.includes(c.id)).map(c => ({
+        id: c.id,
+        title: c.title,
+        serie: c.serie || '',
+        ref: c.ref || '',
+        operator: c.operator,
+        price: c.price,
+        image: c.image || ''
+      }));
+      const content = `window.${varName} = ${JSON.stringify(opItems, null, 2)};\n`;
+      const blob = new Blob([content], { type: 'application/javascript;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `${slug}.js`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function downloadSelectedJS() {
+      const checkboxes = document.querySelectorAll('.export-op-chk:checked');
+      if (checkboxes.length > 0) {
+        checkboxes.forEach(chk => downloadSingleJS(chk.value));
+        closeExportModal();
+        return;
+      }
+
+      const visibleItems = Array.from(document.querySelectorAll('.export-op-item')).filter(el => el.style.display !== 'none');
+      if (visibleItems.length === 1) {
+        const chk = visibleItems[0].querySelector('.export-op-chk');
+        if (chk) {
+          downloadSingleJS(chk.value);
+          closeExportModal();
+          return;
+        }
+      }
+
+      alert('Marque pelo menos uma operadora ou digite o nome exato dela (ex: CTBC) para baixar.');
+    }
+
+    // VINCULADOR RÁPIDO
+    function openLinkerModal() {
+      populateOperatorSelect();
+      if (selectedOp !== 'Todos') {
+        const opSelect = document.getElementById('linker-op-select');
+        const matchingOption = Array.from(opSelect.options).find(opt => matchOperator(opt.value, selectedOp));
+        if (matchingOption) opSelect.value = matchingOption.value;
+      }
+      linkerFiles = [];
+      linkerCurrentIndex = 0;
+      const fileInput = document.getElementById('linker-file-input');
+      if (fileInput) fileInput.value = '';
+      updateLinkerPreview();
+      updateLinkerCardsList();
+      document.getElementById('linker-modal').classList.remove('hidden');
+      document.getElementById('linker-modal').classList.add('flex');
+    }
+
+    function closeLinkerModal() {
+      document.getElementById('linker-modal').classList.add('hidden');
+      document.getElementById('linker-modal').classList.remove('flex');
+      renderCatalog();
+    }
+
+    function handleLinkerFiles(event) {
+      const files = Array.from(event.target.files || []);
+      if (files.length === 0) return;
+
+      linkerFiles = files.map(file => {
+        const lastDot = file.name.lastIndexOf('.');
+        const baseName = lastDot > 0 ? file.name.substring(0, lastDot) : file.name;
+        return {
+          name: file.name,
+          baseName: baseName.toLowerCase(),
+          url: URL.createObjectURL(file)
+        };
+      });
+
+      linkerCurrentIndex = 0;
+      event.target.value = '';
+      updateLinkerPreview();
+    }
+
+    function updateLinkerPreview() {
+      const container = document.getElementById('linker-preview-container');
+      const counter = document.getElementById('linker-preview-counter');
+      if (linkerFiles.length === 0) {
+        container.innerHTML = `<span class="text-slate-500 italic text-[11px]">Nenhuma foto pendente na fila.</span>`;
+        counter.innerText = `0 pendentes`;
+        return;
+      }
+      if (linkerCurrentIndex >= linkerFiles.length) {
+        linkerCurrentIndex = linkerFiles.length - 1;
+      }
+      const current = linkerFiles[linkerCurrentIndex];
+      container.innerHTML = `<img src="${current.url}" class="max-h-full max-w-full object-contain rounded">`;
+      counter.innerText = `Foto ${linkerCurrentIndex + 1} de ${linkerFiles.length}: ${current.name}`;
+    }
+
+    function linkerPrevPhoto() {
+      if (linkerFiles.length === 0) return;
+      linkerCurrentIndex = (linkerCurrentIndex - 1 + linkerFiles.length) % linkerFiles.length;
+      updateLinkerPreview();
+    }
+
+    function linkerNextPhoto() {
+      if (linkerFiles.length === 0) return;
+      linkerCurrentIndex = (linkerCurrentIndex + 1) % linkerFiles.length;
+      updateLinkerPreview();
+    }
+
+    function updateLinkerCardsList() {
+      renderLinkerCardsItems();
+    }
+
+    function renderLinkerCardsItems() {
+      const opSelect = document.getElementById('linker-op-select');
+      const searchInput = document.getElementById('linker-search-input');
+      const onlyMissingChk = document.getElementById('linker-only-missing');
+      const container = document.getElementById('linker-cards-scroll-container');
+      const countBadge = document.getElementById('linker-cards-count-badge');
+
+      if (!opSelect || !container) return;
+      const opName = opSelect.value;
+      const query = normalizeText(searchInput ? searchInput.value : '');
+      const onlyMissing = onlyMissingChk ? onlyMissingChk.checked : false;
+
+      let opCards = cards.filter(c => matchOperator(c.operator, opName));
+      if (onlyMissing) {
+        opCards = opCards.filter(c => !c.image || c.image.trim() === '' || c.imageHasError);
+      }
+      if (query) {
+        opCards = opCards.filter(c => normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query));
+      }
+
+      countBadge.innerText = `${opCards.length} cartões`;
+
+      if (opCards.length === 0) {
+        container.innerHTML = `<div class="text-center py-12 text-slate-500 italic text-xs">Nenhum cartão encontrado com esses filtros.</div>`;
+        return;
+      }
+
+      container.innerHTML = opCards.map(c => {
+        const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
+        let opFolder = normalizeText(c.operator).replace(/\s+/g, '_');
+        if (opFolder.includes('brasil')) opFolder = 'brasil_telecom';
+        const suggestedPath = `fotos/${opFolder}/${c.ref || 'foto'}.JPG`;
+
+        return `
+          <div class="bg-brand-card p-3 rounded-xl border border-brand-border flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 overflow-hidden">
+              <div class="w-12 h-12 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">
+                ${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}
+              </div>
+              <div class="truncate">
+                <h5 class="text-white text-xs font-bold truncate">${c.title}</h5>
+                <p class="text-[10px] text-brand-cyan font-mono">${c.ref || 'S/Ref'} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p>
+              </div>
+            </div>
+            <button type="button" onclick="bindLinkerPhotoToCard('${c.id}', '${suggestedPath}')" class="px-3 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs whitespace-nowrap shadow flex items-center gap-1.5 flex-shrink-0">
+              <i class="fa-solid fa-link text-[10px]"></i> Vincular JPG
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function bindLinkerPhotoToCard(cardId, defaultPath) {
+      let finalPath = defaultPath;
+
+      if (linkerFiles.length > 0) {
+        const currentFile = linkerFiles[linkerCurrentIndex];
+        const opSelect = document.getElementById('linker-op-select');
+        let opFolder = normalizeText(opSelect.value).replace(/\s+/g, '_');
+        if (opFolder.includes('brasil')) opFolder = 'brasil_telecom';
+        finalPath = `fotos/${opFolder}/${currentFile.name}`;
+      }
+
+      const c = cards.find(item => item.id === cardId);
+      if (c) {
+        c.image = finalPath;
+        c.imageHasError = false;
+
+        if (externalCards.some(item => item.id === cardId)) {
+          if (!localEdits[cardId]) localEdits[cardId] = { operator: c.operator, price: c.price, title: c.title, serie: c.serie, ref: c.ref };
+          localEdits[cardId].image = finalPath;
+          localStorage.setItem('tc_card_edits', JSON.stringify(localEdits));
+        } else {
+          let idx = customCards.findIndex(item => item.id === cardId);
+          if (idx !== -1) {
+            customCards[idx].image = finalPath;
+            localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+          }
+        }
+      }
+
+      if (linkerFiles.length > 0) {
+        linkerFiles.splice(linkerCurrentIndex, 1);
+        if (linkerCurrentIndex >= linkerFiles.length && linkerFiles.length > 0) {
+          linkerCurrentIndex = linkerFiles.length - 1;
+        }
+      }
+
+      updateLinkerPreview();
+      renderLinkerCardsItems();
+      renderCatalog();
     }
   </script>
 </body>
