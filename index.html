@@ -305,7 +305,7 @@
     let selectedType = 'Todos';
 
     function normalizeText(t) {
-      return (t || '').toString().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
+      return (t || '').toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
     }
 
     function matchOperator(op1, op2) {
@@ -535,9 +535,7 @@
       const cartItems = cards.filter(c => cart.includes(c.id));
       if (cartItems.length === 0) return;
       let total = 0;
-      let text = "Olá! Gostaria de verificar a disponibilidade e consultar os seguintes cartões:
-
-";
+      let text = "Olá! Gostaria de verificar a disponibilidade e consultar os seguintes cartões:\n\n";
       cartItems.forEach(c => {
         total += c.price;
         text += `• ${c.title} (${c.operator}) - R$ ${c.price.toFixed(2)}\n`;
