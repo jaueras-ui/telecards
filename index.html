@@ -108,12 +108,12 @@
   .card-price-text { font-size: 15px; font-weight: 900; color: #ff0055; white-space: nowrap; flex-shrink: 0; }
   </style>
      
-  <!-- SCRIPTS DAS OPERADORAS -->
+  <!-- SCRIPTS DAS OPERADORAS (comente ou remova linhas que não existam na sua pasta) -->
   <script src="sercomtel.js"></script>
   <script src="telefonica.js"></script>
   <script src="telebras.js"></script>
   <script src="brasiltelecom.js"></script>
-  <script src="embratel.js"></script>
+  <!-- <script src="embratel.js"></script> -->
   <script src="crt.js"></script>
   <script src="oi.js"></script>
   <script src="telemar.js"></script>
@@ -125,7 +125,8 @@
   <script src="telegoias.js"></script>
   <script src="telerj.js"></script>
   <script src="teleamapa.js"></script>
-  <script src="outras.js"></script>
+  <!-- <script src="outras.js"></script> -->
+</head>
 
 <body class="min-h-screen flex flex-col">
 
@@ -143,7 +144,7 @@
           <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-brand-accent shadow-lg bg-brand-card flex items-center justify-center">
             <img src="logo.jpg" alt="Logo Paz.e.Bem" class="w-full h-full object-cover" onerror="this.src='logo.png'">
           </div>
-          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full"></span>
+          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();"></span>
         </div>
         <span class="text-2xl font-black tracking-tight text-white leading-none">Tele<span class="text-brand-accent">Cards</span></span>
       </div>
@@ -163,13 +164,10 @@
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero Section (quadro vermelho removido) -->
   <section class="relative py-12 border-b border-brand-border overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
       <div class="space-y-6">
-        <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-brand-accent/10 border border-brand-accent/30 rounded-full text-brand-accent font-bold text-xs uppercase">
-          ⟡ PAZ.E.BEM &bull; TELECARTOFILIA
-        </div>
         <h1 class="text-4xl sm:text-6xl font-black text-white leading-tight">
           Cartões que guardam <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent via-pink-500 to-yellow-400">memórias.</span>
         </h1>
@@ -180,7 +178,7 @@
 
       <div class="relative flex justify-center items-center py-8">
         <div class="relative w-80 h-52 sm:w-96 sm:h-60 cursor-pointer" onclick="toggleCardFlip()" title="Clique para alternar o cartão">
-          <!-- Segundo Cartão (Mensagem Fraterna - Duplo clique em Paz.e.Bem abre acesso dos bastidores) -->
+          <!-- Segundo Cartão -->
           <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-stone-900 to-amber-950 rounded-2xl p-5 shadow-2xl card-stack-back border border-amber-500/30 flex flex-col justify-between">
             <div class="flex justify-between items-center">
               <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">Paz.e.Bem</span>
@@ -260,7 +258,7 @@
   <!-- Main Catálogo -->
   <main id="catalogo" class="max-w-7xl mx-auto px-4 py-6 flex-grow w-full">
     
-    <!-- PAINEL DE BASTIDORES (OCULTO ATÉ AUTENTICAÇÃO VIA DUPLO CLIQUE EM PAZ.E.BEM) -->
+    <!-- PAINEL DE BASTIDORES -->
     <div id="admin-panel" class="hidden mb-8 space-y-6">
       <div class="p-6 bg-brand-card rounded-2xl border border-brand-cyan/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 shadow-xl">
         <div class="flex items-center gap-3">
@@ -484,12 +482,6 @@
   </div>
 
   <script>
-    /* =========================================================================
-       CONFIGURAÇÃO DE SENHA DOS BASTIDORES (SHA-256)
-       Senha inicial padrão: pazebem
-       Hash SHA-256 correspondente: 61b6ed40b1ba476e60f324ddc55865b0dd533afa1d9208615f525808f8010946
-       Para trocar a senha depois, gere o SHA-256 da sua nova senha e substitua o valor abaixo.
-       ========================================================================= */
     const BASTIDORES_PASSWORD_HASH = "61b6ed40b1ba476e60f324ddc55865b0dd533afa1d9208615f525808f8010946";
     const BASTIDORES_SESSION_KEY = "tc_bastidores_unlocked_v1";
 
@@ -593,6 +585,13 @@
       sessionStorage.removeItem(BASTIDORES_SESSION_KEY);
       setViewMode('visitor');
     }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.ctrlKey && e.altKey && (e.key === 'b' || e.key === 'B')) {
+        e.preventDefault();
+        openBastidoresPasswordModal();
+      }
+    });
 
     function toggleCardFlip() {
       document.body.classList.toggle('card-flipped');
