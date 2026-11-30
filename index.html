@@ -351,6 +351,15 @@
     const BASTIDORES_PASSWORD_HASH = "61b6ed40b1ba476e60f324ddc55865b0dd533afa1d9208615f525808f8010946";
     const BASTIDORES_SESSION_KEY = "tc_bastidores_unlocked_v1";
 
+    function safeJsonParse(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
     async function sha256Hex(message) {
       if (window.crypto && window.crypto.subtle) {
         const msgBuffer = new TextEncoder().encode(message);
@@ -474,13 +483,13 @@
 
     const DEFAULT_OPS = ["Sercomtel", "Telefonica", "Telebrás", "Brasil Telecom", "Embratel", "CRT", "Oi", "Telemar", "Ceterp", "CTBC", "Telepar", "Telesc", "Telemig", "Telegoias", "Telerj", "Claro", "TIM", "Teleamapa", "Outras"];
     let externalCards = [];
-    let cart = JSON.parse(localStorage.getItem('tc_cart_items') || '[]');
-    let soldCards = JSON.parse(localStorage.getItem('tc_sold_cards') || '[]');
-    let soldRecords = JSON.parse(localStorage.getItem('tc_sold_records') || '[]');
-    let purchaseIntentions = JSON.parse(localStorage.getItem('tc_purchase_intentions') || '[]');
-    let hiddenCards = JSON.parse(localStorage.getItem('tc_hidden_cards') || '[]');
-    let localEdits = JSON.parse(localStorage.getItem('tc_card_edits') || '{}');
-    let customCards = JSON.parse(localStorage.getItem('tc_custom_items') || '[]');
+    let cart = safeJsonParse('tc_cart_items', []);
+    let soldCards = safeJsonParse('tc_sold_cards', []);
+    let soldRecords = safeJsonParse('tc_sold_records', []);
+    let purchaseIntentions = safeJsonParse('tc_purchase_intentions', []);
+    let hiddenCards = safeJsonParse('tc_hidden_cards', []);
+    let localEdits = safeJsonParse('tc_card_edits', {});
+    let customCards = safeJsonParse('tc_custom_items', []);
     let selectedOp = 'Todos';
     let selectedType = 'Todos';
     let isAdminMode = false;
@@ -489,6 +498,7 @@
 
     function normalizeText(t) { return (t || '').toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
     function compactText(t) { return normalizeText(t).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+    function escapeHtmlAttr(str) { return (str || '').toString().replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
     function matchOperator(op1, op2) { return normalizeText(op1) === normalizeText(op2); }
     function classifyCardType(title) {
       const t = normalizeText(title);
@@ -514,23 +524,17 @@
       });
     }
 
-    try { parseExternal(window.sercomtelData, "Sercomtel"); } catch(e){}
-    try { parseExternal(window.telefonicaData, "Telefonica"); } catch(e){}
-    try { parseExternal(window.telebrasData, "Telebrás"); } catch(e){}
-    try { parseExternal(window.embratelData, "Embratel"); } catch(e){}
-    try { parseExternal(window.brasiltelecomData, "Brasil Telecom"); } catch(e){}
-    try { parseExternal(window.crtData, "CRT"); } catch(e){}
-    try { parseExternal(window.oiData, "Oi"); } catch(e){}
-    try { parseExternal(window.telemarData, "Telemar"); } catch(e){}
-    try { parseExternal(window.ceterpData, "Ceterp"); } catch(e){}
-    try { parseExternal(window.ctbcData, "CTBC"); } catch(e){}
-    try { parseExternal(window.teleparData, "Telepar"); } catch(e){}
-    try { parseExternal(window.telescData, "Telesc"); } catch(e){}
-    try { parseExternal(window.telemigData, "Telemig"); } catch(e){}
-    try { parseExternal(window.telegoiasData, "Telegoias"); } catch(e){}
-    try { parseExternal(window.telerjData, "Telerj"); } catch(e){}
-    try { parseExternal(window.teleamapaData, "Teleamapa"); } catch(e){}
-    try { parseExternal(window.outrasData, "Outras"); } catch(e){}
+    const externalSources = [
+      ['sercomtelData', 'Sercomtel'], ['telefonicaData', 'Telefonica'], ['telebrasData', 'Telebrás'],
+      ['embratelData', 'Embratel'], ['brasiltelecomData', 'Brasil Telecom'], ['crtData', 'CRT'],
+      ['oiData', 'Oi'], ['telemarData', 'Telemar'], ['ceterpData', 'Ceterp'], ['ctbcData', 'CTBC'],
+      ['teleparData', 'Telepar'], ['telescData', 'Telesc'], ['telemigData', 'Telemig'],
+      ['telegoiasData', 'Telegoias'], ['telerjData', 'Telerj'], ['teleamapaData', 'Teleamapa'],
+      ['outrasData', 'Outras']
+    ];
+    externalSources.forEach(([prop, opName]) => {
+      try { parseExternal(window[prop], opName); } catch (e) {}
+    });
 
     let uniqueMap = new Map();
     externalCards.forEach(c => uniqueMap.set(c.id, c));
@@ -647,19 +651,38 @@
         let statusBanner = '';
         if (isAdminMode && hasIntention) {
           const summaryLabels = cardIntentions.map(i => `${i.buyer}${Array.isArray(i.entries) && i.entries.length > 1 ? ` (${i.entries.length})` : ''}`).join(', ');
-          statusBanner = `<div class="mb-1.5 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold truncate">Intenção: ${summaryLabels}</div>`;
+          statusBanner = `<div class="mb-1.5 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold truncate">Intenção: ${escapeHtmlAttr(summaryLabels)}</div>`;
         } else if (!isAdminMode && hasIntention) {
           statusBanner = `<div class="mb-1.5 px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-400/45 text-amber-200 text-[10px] font-semibold">Em consulta — possível indisponibilidade</div>`;
         }
         const actionButtons = isAdminMode ? `
           <div class="admin-icon-strip">
-            <button type="button" onclick="openEditModal('${c.id}')" class="admin-icon-action text-brand-cyan/80 hover:text-brand-cyan" title="Editar">${ICON_EDIT_SVG}</button>
-            <button type="button" onclick="toggleSold('${c.id}')" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Vendido' : 'Marcar como vendido'}">${ICON_HAND_SVG}</button>
-            <button type="button" onclick="deleteCard('${c.id}')" class="admin-icon-action text-rose-400/75 hover:text-rose-300" title="Excluir">${ICON_TRASH_SVG}</button>
-          </div>` : `<button type="button" onclick="toggleCart('${c.id}')" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}</button>`;
-        return `<div id="card-el-${c.id}" class="catalog-card-container ${(!isAdminMode && hasIntention) ? 'border-amber-400/50' : ''}">${statusBanner}<div class="catalog-card-image cursor-pointer" onclick="openZoomModal('${c.image}', '${c.title}')">${hasPhoto ? `<img src="${c.image}" class="main-card-img" onerror="window.handleImageError(this, '${c.id}')">` : `<div class="flex flex-col items-center justify-center text-amber-500/60"><i class="fa-solid fa-image text-2xl"></i><span class="text-[10px]">Sem Foto</span></div>`}<div class="card-logo-center"><img src="logo.jpg" onerror="this.src='logo.png'"></div><div class="card-brand-vertical">Jaueras</div></div><div class="space-y-1"><div class="card-ref-text"># ${c.ref || 'S/Ref'}</div><div class="card-serie-text">${c.serie || c.operator}</div><div class="card-footer-info"><div class="card-title-row"><div class="card-title-text">${c.title}</div><div class="card-price-text">R$ ${c.price.toFixed(2)}</div></div></div>${actionButtons}</div></div>`;
+            <button type="button" data-action="edit" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action text-brand-cyan/80 hover:text-brand-cyan" title="Editar">${ICON_EDIT_SVG}</button>
+            <button type="button" data-action="sold" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Vendido' : 'Marcar como vendido'}">${ICON_HAND_SVG}</button>
+            <button type="button" data-action="delete" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action text-rose-400/75 hover:text-rose-300" title="Excluir">${ICON_TRASH_SVG}</button>
+          </div>` : `<button type="button" data-action="cart" data-card-id="${escapeHtmlAttr(c.id)}" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}</button>`;
+        return `<div id="card-el-${escapeHtmlAttr(c.id)}" class="catalog-card-container ${(!isAdminMode && hasIntention) ? 'border-amber-400/50' : ''}">${statusBanner}<div class="catalog-card-image cursor-pointer" data-action="zoom" data-img="${escapeHtmlAttr(c.image || '')}" data-title="${escapeHtmlAttr(c.title)}">${hasPhoto ? `<img src="${escapeHtmlAttr(c.image)}" class="main-card-img" onerror="window.handleImageError(this, '${escapeHtmlAttr(c.id)}')">` : `<div class="flex flex-col items-center justify-center text-amber-500/60"><i class="fa-solid fa-image text-2xl"></i><span class="text-[10px]">Sem Foto</span></div>`}<div class="card-logo-center"><img src="logo.jpg" onerror="this.src='logo.png'"></div><div class="card-brand-vertical">Jaueras</div></div><div class="space-y-1"><div class="card-ref-text"># ${escapeHtmlAttr(c.ref || 'S/Ref')}</div><div class="card-serie-text">${escapeHtmlAttr(c.serie || c.operator)}</div><div class="card-footer-info"><div class="card-title-row"><div class="card-title-text">${escapeHtmlAttr(c.title)}</div><div class="card-price-text">R$ ${c.price.toFixed(2)}</div></div></div>${actionButtons}</div></div>`;
       }).join('');
     }
+
+    document.addEventListener('click', function (e) {
+      const target = e.target.closest('[data-action]');
+      if (!target) return;
+      const action = target.getAttribute('data-action');
+      if (action === 'cart') {
+        toggleCart(target.getAttribute('data-card-id'));
+      } else if (action === 'edit') {
+        openEditModal(target.getAttribute('data-card-id'));
+      } else if (action === 'sold') {
+        toggleSold(target.getAttribute('data-card-id'));
+      } else if (action === 'delete') {
+        deleteCard(target.getAttribute('data-card-id'));
+      } else if (action === 'zoom') {
+        openZoomModal(target.getAttribute('data-img'), target.getAttribute('data-title'));
+      } else if (action === 'jump-intention') {
+        jumpToCardFromIntention(target.getAttribute('data-card-id') || null, target.getAttribute('data-label') || '');
+      }
+    });
 
     function updateCartUI() { document.getElementById('cart-counter').innerText = cart.length; }
     function toggleCartModal(open) {
@@ -671,11 +694,18 @@
         const cartItems = cards.filter(c => cart.includes(c.id));
         let total = 0;
         if (cartItems.length === 0) { listContainer.innerHTML = `<div class="text-center py-12 text-slate-500 text-xs italic">Seu álbum está vazio.</div>`; totalPriceEl.innerText = 'R$ 0,00'; return; }
-        listContainer.innerHTML = cartItems.map(c => { total += c.price; return `<div class="bg-brand-dark p-3 rounded-xl border border-brand-border flex items-center justify-between gap-3"><div class="truncate"><h5 class="text-white text-xs font-bold truncate">${c.title}</h5><p class="text-[10px] text-brand-accent font-semibold">R$ ${c.price.toFixed(2)} &bull; ${c.operator}</p></div><button type="button" onclick="toggleCart('${c.id}'); toggleCartModal(true);" class="text-slate-500 hover:text-red-400 p-2"><i class="fa-solid fa-trash text-xs"></i></button></div>`; }).join('');
+        listContainer.innerHTML = cartItems.map(c => { total += c.price; return `<div class="bg-brand-dark p-3 rounded-xl border border-brand-border flex items-center justify-between gap-3"><div class="truncate"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-accent font-semibold">R$ ${c.price.toFixed(2)} &bull; ${escapeHtmlAttr(c.operator)}</p></div><button type="button" data-action="cart" data-card-id="${escapeHtmlAttr(c.id)}" class="text-slate-500 hover:text-red-400 p-2"><i class="fa-solid fa-trash text-xs"></i></button></div>`; }).join('');
         totalPriceEl.innerText = `R$ ${total.toFixed(2)}`;
       }
     }
-    function toggleCart(id) { if (!cart.includes(id)) cart.push(id); else cart = cart.filter(i => i !== id); localStorage.setItem('tc_cart_items', JSON.stringify(cart)); updateCartUI(); renderCatalog(); }
+    function toggleCart(id) {
+      if (!cart.includes(id)) cart.push(id); else cart = cart.filter(i => i !== id);
+      localStorage.setItem('tc_cart_items', JSON.stringify(cart));
+      updateCartUI();
+      renderCatalog();
+      const cartModal = document.getElementById('cart-modal');
+      if (cartModal && !cartModal.classList.contains('hidden')) toggleCartModal(true);
+    }
 
     function buyerGroupKey(name) { const digits = (name || '').replace(/\D+/g, ''); return digits.length >= 8 ? digits.slice(-11) : normalizeText(name); }
     function appendIntentionForBuyer(buyer, dateStr, newItems) {
@@ -864,8 +894,8 @@
       if (purchaseIntentions.length === 0) { container.innerHTML = `<div class="text-xs text-slate-500 italic py-6 text-center">Nenhuma intenção de compra registrada ainda.</div>`; return; }
       container.innerHTML = purchaseIntentions.map(intent => {
         const entries = Array.isArray(intent.entries) && intent.entries.length > 0 ? intent.entries : [{ entryId: 'single-' + intent.id, date: intent.date, items: intent.items || [] }];
-        const entriesHtml = entries.map(en => `<div class="bg-brand-card/80 p-2.5 rounded-lg border border-brand-border/80 space-y-1.5"><div class="text-[10px] font-bold text-amber-300/90 uppercase">Data: ${en.date}</div><div class="flex flex-wrap gap-1.5">${(en.items || []).map(it => `<button type="button" onclick="jumpToCardFromIntention(${it.cardId ? `'${it.cardId}'` : 'null'}, '${(it.label || '').replace(/'/g, "\\'")}')" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-500/15 hover:bg-amber-500/30 text-amber-200 border border-amber-400/30 text-[11px] font-semibold cursor-pointer">${it.label}</button>`).join(' ')}</div></div>`).join('');
-        return `<div class="bg-brand-dark p-3.5 rounded-xl border border-amber-400/25 space-y-2.5 text-xs"><div class="flex items-center justify-between gap-2 text-slate-200"><div><span class="font-bold text-amber-300">Intenção de compra:</span> <span class="font-extrabold text-white">${intent.buyer}</span></div><span class="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-200 border border-amber-400/30">${entries.length} ${entries.length === 1 ? 'pedido' : 'pedidos'}</span></div><div class="space-y-2">${entriesHtml}</div><div class="flex items-center justify-end gap-2 pt-1 border-t border-brand-border/60"><button type="button" onclick="confirmIntentionAsSale('${intent.id}')" class="px-2.5 py-1 bg-emerald-700 hover:bg-emerald-600 text-white rounded-lg text-[10px] font-bold">Marcar Vendido</button><button type="button" onclick="removeIntention('${intent.id}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold">Excluir</button></div></div>`;
+        const entriesHtml = entries.map(en => `<div class="bg-brand-card/80 p-2.5 rounded-lg border border-brand-border/80 space-y-1.5"><div class="text-[10px] font-bold text-amber-300/90 uppercase">Data: ${escapeHtmlAttr(en.date)}</div><div class="flex flex-wrap gap-1.5">${(en.items || []).map(it => `<button type="button" data-action="jump-intention" data-card-id="${escapeHtmlAttr(it.cardId || '')}" data-label="${escapeHtmlAttr(it.label || '')}" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-500/15 hover:bg-amber-500/30 text-amber-200 border border-amber-400/30 text-[11px] font-semibold cursor-pointer">${escapeHtmlAttr(it.label)}</button>`).join(' ')}</div></div>`).join('');
+        return `<div class="bg-brand-dark p-3.5 rounded-xl border border-amber-400/25 space-y-2.5 text-xs"><div class="flex items-center justify-between gap-2 text-slate-200"><div><span class="font-bold text-amber-300">Intenção de compra:</span> <span class="font-extrabold text-white">${escapeHtmlAttr(intent.buyer)}</span></div><span class="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-200 border border-amber-400/30">${entries.length} ${entries.length === 1 ? 'pedido' : 'pedidos'}</span></div><div class="space-y-2">${entriesHtml}</div><div class="flex items-center justify-end gap-2 pt-1 border-t border-brand-border/60"><button type="button" onclick="confirmIntentionAsSale('${escapeHtmlAttr(intent.id)}')" class="px-2.5 py-1 bg-emerald-700 hover:bg-emerald-600 text-white rounded-lg text-[10px] font-bold">Marcar Vendido</button><button type="button" onclick="removeIntention('${escapeHtmlAttr(intent.id)}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold">Excluir</button></div></div>`;
       }).join('');
     }
 
@@ -876,11 +906,11 @@
       badge.innerText = `${soldCards.length} ${soldCards.length === 1 ? 'vendido' : 'vendidos'}`;
       if (soldRecords.length === 0 && soldHistoryIds.length === 0) { container.innerHTML = `<div class="text-xs text-slate-500 italic py-6 text-center">Nenhum cartão marcado como vendido.</div>`; return; }
 
-      const recordsHtml = soldRecords.map(rec => `<div class="bg-brand-dark p-3.5 rounded-xl border border-emerald-500/25 flex items-start justify-between gap-3 text-xs"><div class="space-y-1"><p class="text-slate-200"><strong class="text-emerald-300">${rec.buyer}</strong> comprou os cartões <strong class="text-white">${(rec.cardNames || []).join(', ')}</strong> em <strong class="text-emerald-200">${rec.date}</strong>.</p></div><button type="button" onclick="restoreSaleRecord('${rec.id}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold flex-shrink-0">Restaurar</button></div>`).join('');
+      const recordsHtml = soldRecords.map(rec => `<div class="bg-brand-dark p-3.5 rounded-xl border border-emerald-500/25 flex items-start justify-between gap-3 text-xs"><div class="space-y-1"><p class="text-slate-200"><strong class="text-emerald-300">${escapeHtmlAttr(rec.buyer)}</strong> comprou os cartões <strong class="text-white">${escapeHtmlAttr((rec.cardNames || []).join(', '))}</strong> em <strong class="text-emerald-200">${escapeHtmlAttr(rec.date)}</strong>.</p></div><button type="button" onclick="restoreSaleRecord('${escapeHtmlAttr(rec.id)}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold flex-shrink-0">Restaurar</button></div>`).join('');
 
       const copyCheckboxesHtml = soldHistoryIds.map(cardId => {
         const isAvailableForVisitors = !soldCards.includes(cardId);
-        return `<label class="bg-brand-dark/90 px-3 py-2 rounded-xl border border-brand-border flex items-center justify-between gap-2 text-xs cursor-pointer select-none"><span class="text-slate-200 font-semibold truncate">${getCardLabel(cardId)}</span><span class="inline-flex items-center gap-1.5 text-[10px] font-bold ${isAvailableForVisitors ? 'text-emerald-300' : 'text-amber-300'} whitespace-nowrap"><input type="checkbox" ${isAvailableForVisitors ? 'checked' : ''} onchange="if(this.checked){returnCopyToVisitors('${cardId}');}else{toggleSold('${cardId}');}" class="accent-emerald-500"><span>Voltar uma cópia para visitantes</span></span></label>`;
+        return `<label class="bg-brand-dark/90 px-3 py-2 rounded-xl border border-brand-border flex items-center justify-between gap-2 text-xs cursor-pointer select-none"><span class="text-slate-200 font-semibold truncate">${escapeHtmlAttr(getCardLabel(cardId))}</span><span class="inline-flex items-center gap-1.5 text-[10px] font-bold ${isAvailableForVisitors ? 'text-emerald-300' : 'text-amber-300'} whitespace-nowrap"><input type="checkbox" ${isAvailableForVisitors ? 'checked' : ''} onchange="if(this.checked){returnCopyToVisitors('${escapeHtmlAttr(cardId)}');}else{toggleSold('${escapeHtmlAttr(cardId)}');}" class="accent-emerald-500"><span>Voltar uma cópia para visitantes</span></span></label>`;
       }).join('');
 
       container.innerHTML = `${recordsHtml}${copyCheckboxesHtml ? `<div class="pt-2 border-t border-brand-border/70 space-y-2"><div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Nova remessa / Segunda via</div>${copyCheckboxesHtml}</div>` : ''}`;
@@ -1043,7 +1073,7 @@
         const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
         let opFolder = normalizeText(c.operator).replace(/\s+/g, '_'); if (opFolder.includes('brasil')) opFolder = 'brasil_telecom';
         const suggestedPath = `fotos/${opFolder}/${c.ref || 'foto'}.JPG`;
-        return `<div class="bg-brand-card p-3 rounded-xl border border-brand-border flex items-center justify-between gap-3"><div class="flex items-center gap-3 overflow-hidden"><div class="w-12 h-12 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate"><h5 class="text-white text-xs font-bold truncate">${c.title}</h5><p class="text-[10px] text-brand-cyan font-mono">${c.ref || 'S/Ref'} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><button type="button" onclick="bindLinkerPhotoToCard('${c.id}', '${suggestedPath}')" class="px-3 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs whitespace-nowrap shadow flex items-center gap-1.5 flex-shrink-0"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div>`;
+        return `<div class="bg-brand-card p-3 rounded-xl border border-brand-border flex items-center justify-between gap-3"><div class="flex items-center gap-3 overflow-hidden"><div class="w-12 h-12 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-3 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs whitespace-nowrap shadow flex items-center gap-1.5 flex-shrink-0"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div>`;
       }).join('');
     }
     function bindLinkerPhotoToCard(cardId, defaultPath) {
