@@ -924,6 +924,18 @@
         const isSold = soldCards.includes(c.id);
         const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
 
+        const cardIntentions = purchaseIntentions.filter(intent =>
+          intent.items.some(it => it.cardId === c.id)
+        );
+        const hasIntention = cardIntentions.length > 0;
+
+        let statusBanner = '';
+        if (isAdminMode && hasIntention) {
+          statusBanner = `<div class="mb-1.5 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold flex items-center gap-1.5 truncate" title="Intenção de compra: ${cardIntentions.map(i => i.buyer).join(', ')}"><i class="fa-brands fa-whatsapp text-xs flex-shrink-0"></i><span class="truncate">Intenção: ${cardIntentions.map(i => i.buyer).join(', ')}</span></div>`;
+        } else if (!isAdminMode && hasIntention) {
+          statusBanner = `<div class="mb-1.5 px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-400/35 text-amber-200 text-[10px] font-semibold flex items-center gap-1.5" title="Outro colecionador já consultou este cartão; sujeito à confirmação de disponibilidade."><i class="fa-regular fa-clock text-amber-300 text-[10px] flex-shrink-0"></i><span>Em consulta por outro colecionador</span></div>`;
+        }
+
         let actionButtons = '';
         if (isAdminMode) {
           actionButtons = `
@@ -941,15 +953,10 @@
           `;
         }
 
-        const cardIntentions = purchaseIntentions.filter(intent =>
-          intent.items.some(it => it.cardId === c.id)
-        );
-        const intentionBadge = (isAdminMode && cardIntentions.length > 0)
-          ? `<div class="mb-1.5 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold flex items-center gap-1.5 truncate" title="Intenção de compra: ${cardIntentions.map(i => i.buyer).join(', ')}"><i class="fa-brands fa-whatsapp text-xs flex-shrink-0"></i><span class="truncate">Intenção: ${cardIntentions.map(i => i.buyer).join(', ')}</span></div>`
-          : '';
+        const visitorBorderClass = (!isAdminMode && hasIntention) ? 'border-amber-400/45' : '';
 
         return `
-          <div id="card-el-${c.id}" class="catalog-card-container">${intentionBadge}
+          <div id="card-el-${c.id}" class="catalog-card-container ${visitorBorderClass}">${statusBanner}
             <div class="catalog-card-image cursor-pointer" onclick="openZoomModal('${c.image}', '${c.title}')">
               ${hasPhoto ? `<img src="${c.image}" class="main-card-img" onerror="window.handleImageError(this, '${c.id}')">` : `<div class="flex flex-col items-center justify-center text-amber-500/60"><i class="fa-solid fa-image text-2xl"></i><span class="text-[10px]">Sem Foto</span></div>`}
               <div class="card-logo-center"><img src="logo.jpg" onerror="this.src='logo.png'"></div>
@@ -1110,7 +1117,13 @@
       const lines = (rawText || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
       const parsed = [];
       for (let line of lines) {
-        if (/^ol[aá]!|^gostaria de verificar|^total:/i.test(line)) continue;
+        if (
+          /^ol[aá]!|^gostaria de verificar|^total:/i.test(line) ||
+          /^\[\d{1,2}:\d{2}/.test(line) ||
+          /gostaria de verificar a disponibilidade/i.test(line)
+        ) {
+          continue;
+        }
         let clean = line.replace(/^[•\-*\s]+/, '').trim();
         if (!clean) continue;
 
