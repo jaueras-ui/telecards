@@ -79,7 +79,7 @@
       <div class="flex items-center gap-3.5">
         <div class="relative flex-shrink-0">
           <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-brand-accent shadow-lg bg-brand-card flex items-center justify-center"><img src="logo.jpg" alt="Logo Paz.e.Bem" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
-          <span id="bastidores-dot-trigger" class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer" onclick="handleBastidoresTap(event);" title="Acesso aos Bastidores"></span>
+          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();"></span>
         </div>
         <span class="text-2xl font-black tracking-tight text-white leading-none">Tele<span class="text-brand-accent">Cards</span></span>
       </div>
@@ -105,12 +105,12 @@
         <div class="relative w-80 h-52 sm:w-96 sm:h-60 cursor-pointer" onclick="toggleCardFlip()" title="Clique para alternar o cartão">
           <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-stone-900 to-amber-950 rounded-2xl p-5 shadow-2xl card-stack-back border border-amber-500/30 flex flex-col justify-between">
             <div class="flex justify-between items-center">
-              <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none" onclick="handleBastidoresTap(event);">Paz.e.Bem</span>
+              <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">Paz.e.Bem</span>
               <span class="text-[10px] bg-amber-500/20 px-2.5 py-1 rounded-full text-amber-300 font-extrabold uppercase">JAUERAS</span>
             </div>
             <div class="my-auto flex items-center justify-between px-2">
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50"><img src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover" onerror="this.src='minha_foto.png'"></div>
-              <span class="text-xl font-black text-amber-300 select-none" onclick="handleBastidoresTap(event);" title="Acesso aos Bastidores">◇ Paz.e.Bem ◇</span>
+              <span class="text-xl font-black text-amber-300 select-none" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50"><img src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
             </div>
             <div class="flex justify-center items-center border-t border-amber-500/20 pt-2.5"><span class="text-xs font-bold text-amber-100 tracking-wide">Boas compras e um abraço fraterno!</span></div>
@@ -123,7 +123,7 @@
             </div>
             <div class="my-auto flex items-center justify-between px-2 relative z-10">
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50"><img src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
-              <span class="text-xl font-black text-amber-200 select-none" onclick="handleBastidoresTap(event);" title="Acesso aos Bastidores">◇ Paz.e.Bem ◇</span>
+              <span class="text-xl font-black text-amber-200 select-none" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50"><img src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover" onerror="this.src='minha_foto.png'"></div>
             </div>
             <div class="flex justify-between items-end border-t border-amber-300/40 pt-2.5 relative z-10">
@@ -410,9 +410,17 @@
       return result;
     }
 
+    let lastBastidoresTapTime = 0;
+
     function handleBastidoresTap(event) {
       if (event) event.stopPropagation();
-      openBastidoresPasswordModal();
+      const now = Date.now();
+      if (now - lastBastidoresTapTime < 550) {
+        lastBastidoresTapTime = 0;
+        openBastidoresPasswordModal();
+      } else {
+        lastBastidoresTapTime = now;
+      }
     }
 
     function openBastidoresPasswordModal() {
@@ -480,6 +488,7 @@
     let linkerCurrentIndex = 0;
 
     function normalizeText(t) { return (t || '').toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
+    function compactText(t) { return normalizeText(t).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
     function matchOperator(op1, op2) { return normalizeText(op1) === normalizeText(op2); }
     function classifyCardType(title) {
       const t = normalizeText(title);
@@ -600,23 +609,17 @@
       return c ? `${c.title} (${c.operator})` : cardId;
     }
 
-    function markCardAsAvailable(cardId) {
-      soldCards = soldCards.filter(id => id !== cardId);
-      soldRecords = soldRecords
-        .map(rec => {
-          const ids = Array.isArray(rec.cardIds) ? rec.cardIds : [];
-          const names = Array.isArray(rec.cardNames) ? rec.cardNames : [];
-          const keepIds = ids.filter(cid => cid !== cardId);
-          const targetLabel = normalizeText(getCardLabel(cardId));
-          const keepNames = ids.length > 0
-            ? names.filter((_, idx) => ids[idx] !== cardId)
-            : names.filter(nm => normalizeText(nm) !== targetLabel);
-          return { ...rec, cardIds: keepIds, cardNames: keepNames };
-        })
-        .filter(rec => (rec.cardIds && rec.cardIds.length > 0) || (rec.cardNames && rec.cardNames.length > 0));
+    function getSoldHistoryIds() {
+      const ids = new Set(soldCards);
+      soldRecords.forEach(rec => {
+        (rec.cardIds || []).forEach(id => { if (id) ids.add(id); });
+      });
+      return Array.from(ids);
+    }
 
+    function returnCopyToVisitors(cardId) {
+      soldCards = soldCards.filter(id => id !== cardId);
       localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
-      localStorage.setItem('tc_sold_records', JSON.stringify(soldRecords));
       renderSoldList();
       renderCatalog();
     }
@@ -626,6 +629,7 @@
       const query = normalizeText(document.getElementById('global-search-input').value);
       const sortOrder = document.getElementById('sort-order-select').value;
       let items = cards.filter(c => {
+        if (!isAdminMode && soldCards.includes(c.id)) return false;
         let matchOp = (selectedOp === 'Todos' || matchOperator(c.operator, selectedOp));
         let matchType = selectedType === 'SemFoto' ? (!c.image || c.image.trim() === '' || c.imageHasError) : (selectedType === 'Todos' || c.type === selectedType);
         let matchQuery = !query || normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query) || normalizeText(c.operator).includes(query);
@@ -648,10 +652,9 @@
           statusBanner = `<div class="mb-1.5 px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-400/45 text-amber-200 text-[10px] font-semibold">Em consulta — possível indisponibilidade</div>`;
         }
         const actionButtons = isAdminMode ? `
-          <label class="mt-2 px-2.5 py-1.5 rounded-lg bg-brand-dark/90 border border-brand-border/80 flex items-center gap-2 text-[10px] text-slate-300 cursor-pointer select-none"><input type="checkbox" ${!isSold ? 'checked' : ''} onchange="if(this.checked){markCardAsAvailable('${c.id}');}else{toggleSold('${c.id}');}" class="accent-emerald-500"><span>Novo exemplar disponível</span></label>
           <div class="admin-icon-strip">
             <button type="button" onclick="openEditModal('${c.id}')" class="admin-icon-action text-brand-cyan/80 hover:text-brand-cyan" title="Editar">${ICON_EDIT_SVG}</button>
-            <button type="button" onclick="toggleSold('${c.id}')" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Voltar para disponível' : 'Marcar como vendido'}">${ICON_HAND_SVG}</button>
+            <button type="button" onclick="toggleSold('${c.id}')" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Vendido' : 'Marcar como vendido'}">${ICON_HAND_SVG}</button>
             <button type="button" onclick="deleteCard('${c.id}')" class="admin-icon-action text-rose-400/75 hover:text-rose-300" title="Excluir">${ICON_TRASH_SVG}</button>
           </div>` : `<button type="button" onclick="toggleCart('${c.id}')" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}</button>`;
         return `<div id="card-el-${c.id}" class="catalog-card-container ${(!isAdminMode && hasIntention) ? 'border-amber-400/50' : ''}">${statusBanner}<div class="catalog-card-image cursor-pointer" onclick="openZoomModal('${c.image}', '${c.title}')">${hasPhoto ? `<img src="${c.image}" class="main-card-img" onerror="window.handleImageError(this, '${c.id}')">` : `<div class="flex flex-col items-center justify-center text-amber-500/60"><i class="fa-solid fa-image text-2xl"></i><span class="text-[10px]">Sem Foto</span></div>`}<div class="card-logo-center"><img src="logo.jpg" onerror="this.src='logo.png'"></div><div class="card-brand-vertical">Jaueras</div></div><div class="space-y-1"><div class="card-ref-text"># ${c.ref || 'S/Ref'}</div><div class="card-serie-text">${c.serie || c.operator}</div><div class="card-footer-info"><div class="card-title-row"><div class="card-title-text">${c.title}</div><div class="card-price-text">R$ ${c.price.toFixed(2)}</div></div></div>${actionButtons}</div></div>`;
@@ -730,19 +733,81 @@
       return isoOrStr;
     }
 
+    function findBestCardMatch(titlePart, opPart) {
+      const normTitle = normalizeText(titlePart);
+      const compTitle = compactText(titlePart);
+      const normOp = normalizeText(opPart);
+      if (!compTitle) return null;
+
+      const candidates = cards.filter(c => !normOp || matchOperator(c.operator, opPart));
+      const pool = candidates.length > 0 ? candidates : cards;
+
+      let best = null;
+      let bestScore = 0;
+
+      pool.forEach(c => {
+        const tNorm = normalizeText(c.title);
+        const tComp = compactText(c.title);
+        const refNorm = normalizeText(c.ref);
+        const refComp = compactText(c.ref);
+        const serieComp = compactText(c.serie);
+        const opComp = compactText(c.operator);
+
+        let score = 0;
+        if (tNorm === normTitle || tComp === compTitle) score += 100;
+        else if (refComp && (refComp === compTitle || compTitle.split(' ').includes(refComp))) score += 90;
+        else if (compTitle.length >= 3 && (tComp.includes(compTitle) || compTitle.includes(tComp))) score += 70;
+
+        const queryTokens = compTitle.split(' ').filter(tok => tok.length >= 2);
+        if (queryTokens.length > 0) {
+          const blob = `${tComp} ${refComp} ${serieComp} ${opComp}`;
+          const matchedTokens = queryTokens.filter(tok => blob.includes(tok));
+          if (matchedTokens.length === queryTokens.length) score += 45;
+          else score += matchedTokens.length * 12;
+        }
+
+        if (normOp && matchOperator(c.operator, opPart)) score += 15;
+        if (score > bestScore) { bestScore = score; best = c; }
+      });
+
+      return bestScore >= 20 ? best : null;
+    }
+
     function parseIntentionText(rawText) {
-      return (rawText || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean).filter(line => !/^ol[aá]!|^gostaria de verificar|^total:/i.test(line) && !/^\[\d{1,2}:\d{2}/.test(line)).map(line => {
-        let clean = line.replace(/^[•\-*\s]+/, '').replace(/\s*-\s*R\$\s*[\d.,]+\s*$/i, '').trim();
-        let titlePart = clean, opPart = '';
-        const opMatch = clean.match(/\(([^()]+)\)\s*$/);
-        if (opMatch) { opPart = opMatch[1].trim(); titlePart = clean.slice(0, opMatch.index).trim(); }
-        const normTitle = normalizeText(titlePart), normOp = normalizeText(opPart);
-        const found = cards.find(c => {
-          const cardBlob = normalizeText(Object.values(c).filter(v => typeof v === 'string').join(' '));
-          return (normalizeText(c.title) === normTitle || normalizeText(c.title).includes(normTitle) || (normTitle.length > 3 && cardBlob.includes(normTitle))) && (!normOp || matchOperator(c.operator, opPart));
+      const lines = (rawText || '')
+        .split(/\r?\n/)
+        .map(l => l.trim())
+        .filter(Boolean)
+        .filter(line => !/^ol[aá]!|^gostaria de verificar|^total:/i.test(line) && !/^\[\d{1,2}:\d{2}/.test(line));
+
+      const parsed = [];
+      lines.forEach(line => {
+        const segments = line.split(/\s*[;|]\s*/).map(s => s.trim()).filter(Boolean);
+        segments.forEach(seg => {
+          let clean = seg
+            .replace(/^[•\-*>\d.)]+\s*/, '')
+            .replace(/\s*-\s*R\$\s*[\d.,]+\s*$/i, '')
+            .replace(/\s*R\$\s*[\d.,]+\s*$/i, '')
+            .trim();
+          if (!clean) return;
+
+          let titlePart = clean;
+          let opPart = '';
+          const opMatch = clean.match(/\(([^()]+)\)\s*$/);
+          if (opMatch) {
+            opPart = opMatch[1].trim();
+            titlePart = clean.slice(0, opMatch.index).trim();
+          }
+
+          const found = findBestCardMatch(titlePart, opPart);
+          parsed.push({
+            label: opPart ? `${titlePart} (${opPart})` : (found ? `${found.title} (${found.operator})` : titlePart),
+            cardId: found ? found.id : null
+          });
         });
-        return { label: opPart ? `${titlePart} (${opPart})` : titlePart, cardId: found ? found.id : null };
-      }).filter(x => x.label);
+      });
+
+      return parsed.filter(x => x.label);
     }
 
     function addPurchaseIntention(event) {
@@ -761,7 +826,10 @@
 
     function jumpToCardFromIntention(cardId, fallbackLabel) {
       let targetCard = cardId ? cards.find(c => c.id === cardId) : null;
-      if (!targetCard && fallbackLabel) { const q = normalizeText(fallbackLabel.replace(/\([^()]+\)/g, '').trim()); targetCard = cards.find(c => normalizeText(c.title).includes(q)); }
+      if (!targetCard && fallbackLabel) {
+        const cleanLabel = fallbackLabel.replace(/\([^()]+\)/g, '').trim();
+        targetCard = findBestCardMatch(cleanLabel, '');
+      }
       document.getElementById('global-search-input').value = '';
       selectedOp = 'Todos'; selectedType = 'Todos'; renderFilters(); filterType('Todos'); renderCatalog();
       if (!targetCard) return;
@@ -804,9 +872,18 @@
     function renderSoldList() {
       const container = document.getElementById('sold-list-container');
       const badge = document.getElementById('sold-counter-badge');
+      const soldHistoryIds = getSoldHistoryIds();
       badge.innerText = `${soldCards.length} ${soldCards.length === 1 ? 'vendido' : 'vendidos'}`;
-      if (soldRecords.length === 0 && soldCards.length === 0) { container.innerHTML = `<div class="text-xs text-slate-500 italic py-6 text-center">Nenhum cartão marcado como vendido.</div>`; return; }
-      container.innerHTML = soldRecords.map(rec => `<div class="bg-brand-dark p-3.5 rounded-xl border border-emerald-500/25 flex items-start justify-between gap-3 text-xs"><div class="space-y-1"><p class="text-slate-200"><strong class="text-emerald-300">${rec.buyer}</strong> comprou os cartões <strong class="text-white">${(rec.cardNames || []).join(', ')}</strong> em <strong class="text-emerald-200">${rec.date}</strong>.</p></div><button type="button" onclick="restoreSaleRecord('${rec.id}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold flex-shrink-0">Restaurar</button></div>`).join('');
+      if (soldRecords.length === 0 && soldHistoryIds.length === 0) { container.innerHTML = `<div class="text-xs text-slate-500 italic py-6 text-center">Nenhum cartão marcado como vendido.</div>`; return; }
+
+      const recordsHtml = soldRecords.map(rec => `<div class="bg-brand-dark p-3.5 rounded-xl border border-emerald-500/25 flex items-start justify-between gap-3 text-xs"><div class="space-y-1"><p class="text-slate-200"><strong class="text-emerald-300">${rec.buyer}</strong> comprou os cartões <strong class="text-white">${(rec.cardNames || []).join(', ')}</strong> em <strong class="text-emerald-200">${rec.date}</strong>.</p></div><button type="button" onclick="restoreSaleRecord('${rec.id}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold flex-shrink-0">Restaurar</button></div>`).join('');
+
+      const copyCheckboxesHtml = soldHistoryIds.map(cardId => {
+        const isAvailableForVisitors = !soldCards.includes(cardId);
+        return `<label class="bg-brand-dark/90 px-3 py-2 rounded-xl border border-brand-border flex items-center justify-between gap-2 text-xs cursor-pointer select-none"><span class="text-slate-200 font-semibold truncate">${getCardLabel(cardId)}</span><span class="inline-flex items-center gap-1.5 text-[10px] font-bold ${isAvailableForVisitors ? 'text-emerald-300' : 'text-amber-300'} whitespace-nowrap"><input type="checkbox" ${isAvailableForVisitors ? 'checked' : ''} onchange="if(this.checked){returnCopyToVisitors('${cardId}');}else{toggleSold('${cardId}');}" class="accent-emerald-500"><span>Voltar uma cópia para visitantes</span></span></label>`;
+      }).join('');
+
+      container.innerHTML = `${recordsHtml}${copyCheckboxesHtml ? `<div class="pt-2 border-t border-brand-border/70 space-y-2"><div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Nova remessa / Segunda via</div>${copyCheckboxesHtml}</div>` : ''}`;
     }
 
     function restoreSaleRecord(recordId) {
@@ -829,7 +906,7 @@
 
     function toggleSold(id) {
       if (soldCards.includes(id)) {
-        markCardAsAvailable(id);
+        returnCopyToVisitors(id);
         return;
       }
       const saleDate = new Date().toLocaleDateString('pt-BR');
