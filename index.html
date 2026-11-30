@@ -57,7 +57,7 @@
   .btn-avatar-wrapper { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center; }
   .btn-avatar-img { width: 100%; height: 100%; object-fit: cover; }
   .btn-arrow-badge {
-    position: absolute !important; top: -2px !important; right: -2px !important; width: 24px !important; height: 24px !important;
+    position: absolute !important; top: -2px !important; right: -2px !important; width: 24px !important; height: 24px;
     background-color: #25d366 !important; color: #ffffff !important; border: 2.5px solid #0a0a0f !important; border-radius: 50% !important;
     display: flex !important; align-items: center !important; justify-content: center !important; font-size: 11px !important; font-weight: 900 !important;
   }
@@ -1019,55 +1019,13 @@
       }
     }
 
-    function syncVisitorSignaledIntention(cardId, added) {
-      const card = cards.find(c => c.id === cardId);
-      if (!card) return;
-      const todayStr = new Date().toLocaleDateString('pt-BR');
-      const label = `${card.title} (${card.operator})`;
-
-      let activeIdx = purchaseIntentions.findIndex(
-        intent => intent.fromVisitorSignal === true && intent.date === todayStr
-      );
-
-      if (added) {
-        if (activeIdx === -1) {
-          purchaseIntentions.unshift({
-            id: 'intent-visitante-' + Date.now(),
-            buyer: 'Visitante (Sinalizado)',
-            date: todayStr,
-            fromVisitorSignal: true,
-            items: [{ label, cardId: card.id }]
-          });
-        } else {
-          const exists = purchaseIntentions[activeIdx].items.some(it => it.cardId === card.id);
-          if (!exists) {
-            purchaseIntentions[activeIdx].items.push({ label, cardId: card.id });
-          }
-        }
-      } else if (activeIdx !== -1) {
-        purchaseIntentions[activeIdx].items = purchaseIntentions[activeIdx].items.filter(it => it.cardId !== card.id);
-        if (purchaseIntentions[activeIdx].items.length === 0) {
-          purchaseIntentions.splice(activeIdx, 1);
-        }
-      }
-
-      localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
-      renderIntentionsList();
-    }
-
     function toggleCart(id) {
-      let added = false;
       if (!cart.includes(id)) {
         cart.push(id);
-        added = true;
       } else {
         cart = cart.filter(i => i !== id);
-        added = false;
       }
       localStorage.setItem('tc_cart_items', JSON.stringify(cart));
-      if (!isAdminMode) {
-        syncVisitorSignaledIntention(id, added);
-      }
       updateCartUI();
       renderCatalog();
     }
@@ -1086,12 +1044,12 @@
       const contactInp = document.getElementById('visitor-contact-input');
       const visitorLabel = (contactInp && contactInp.value.trim()) ? contactInp.value.trim() : 'Visitante (WhatsApp)';
       const todayStr = new Date().toLocaleDateString('pt-BR');
-      purchaseIntentions = purchaseIntentions.filter(i => !(i.fromVisitorSignal && i.date === todayStr));
+
       purchaseIntentions.unshift({
         id: 'intent-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
         buyer: visitorLabel,
         date: todayStr,
-        fromVisitorSignal: false,
+        fromVisitorCheckout: true,
         items: cartItems.map(c => ({
           label: `${c.title} (${c.operator})`,
           cardId: c.id
