@@ -56,7 +56,6 @@
   <script src="telefonica.js"></script>
   <script src="telebras.js"></script>
   <script src="brasiltelecom.js"></script>
-  <!-- <script src="embratel.js"></script> -->
   <script src="crt.js"></script>
   <script src="oi.js"></script>
   <script src="telemar.js"></script>
@@ -68,7 +67,6 @@
   <script src="telegoias.js"></script>
   <script src="telerj.js"></script>
   <script src="teleamapa.js"></script>
-  <!-- <script src="outras.js"></script> -->
 </head>
 <body class="min-h-screen flex flex-col">
   <button id="btnVoltarTopo" type="button" onclick="voltarAoTopo()" title="Voltar ao topo">
@@ -81,7 +79,7 @@
       <div class="flex items-center gap-3.5">
         <div class="relative flex-shrink-0">
           <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-brand-accent shadow-lg bg-brand-card flex items-center justify-center"><img src="logo.jpg" alt="Logo Paz.e.Bem" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
-          <span class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();"></span>
+          <span id="bastidores-dot-trigger" class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();" title="Acesso aos Bastidores"></span>
         </div>
         <span class="text-2xl font-black tracking-tight text-white leading-none">Tele<span class="text-brand-accent">Cards</span></span>
       </div>
