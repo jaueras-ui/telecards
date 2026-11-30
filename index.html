@@ -1,4 +1,3 @@
-<!-- teste-paz-e-bem-30-11-2026 -->
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
@@ -158,7 +157,7 @@
 
 <body class="min-h-screen flex flex-col">
 
-  <button id="btnVoltarTopo" onclick="voltarAoTopo()" title="Voltar ao topo">
+  <button id="btnVoltarTopo" type="button" onclick="voltarAoTopo()" title="Voltar ao topo">
     <div class="btn-avatar-wrapper">
       <img src="eu_baixinho.jpg" alt="Voltar ao Topo" class="btn-avatar-img" onerror="this.src='minha_foto.jpg'">
     </div>
@@ -178,13 +177,13 @@
       </div>
       
       <div class="flex items-center gap-3">
-        <button id="cart-btn" onclick="toggleCartModal(true)" class="relative px-4 py-2.5 bg-brand-card hover:bg-brand-border text-white border border-brand-border rounded-xl font-bold text-xs transition-all flex items-center gap-2 shadow">
+        <button id="cart-btn" type="button" onclick="toggleCartModal(true)" class="relative px-4 py-2.5 bg-brand-card hover:bg-brand-border text-white border border-brand-border rounded-xl font-bold text-xs transition-all flex items-center gap-2 shadow">
           <i class="fa-solid fa-book-open text-brand-accent"></i>
           <span>Meu Álbum</span>
           <span id="cart-counter" class="absolute -top-2 -right-2 bg-brand-accent text-white font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center">0</span>
         </button>
 
-        <button id="exit-bastidores-btn" onclick="exitBastidoresMode()" class="hidden px-3.5 py-2.5 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-400/40 rounded-xl font-bold text-xs transition-all items-center gap-2 shadow">
+        <button id="exit-bastidores-btn" type="button" onclick="exitBastidoresMode()" class="hidden px-3.5 py-2.5 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-400/40 rounded-xl font-bold text-xs transition-all items-center gap-2 shadow">
           <i class="fa-solid fa-lock"></i>
           <span>Sair dos Bastidores</span>
         </button>
@@ -289,16 +288,16 @@
         </div>
         
         <div class="flex flex-wrap gap-2 w-full sm:w-auto">
-          <button onclick="filterMissingImages()" class="flex-1 sm:flex-none px-4 py-3 bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+          <button type="button" onclick="filterMissingImages()" class="flex-1 sm:flex-none px-4 py-3 bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
             <i class="fa-solid fa-triangle-exclamation"></i> Sem Foto (<span id="missing-photo-count">0</span>)
           </button>
-          <button onclick="openLinkerModal()" class="flex-1 sm:flex-none px-4 py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+          <button type="button" onclick="openLinkerModal()" class="flex-1 sm:flex-none px-4 py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
             <i class="fa-solid fa-list-check"></i> Vinculador Rápido
           </button>
-          <button onclick="openExportModal()" class="flex-1 sm:flex-none px-4 py-3 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+          <button type="button" onclick="openExportModal()" class="flex-1 sm:flex-none px-4 py-3 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
             <i class="fa-solid fa-download"></i> Baixar JS
           </button>
-          <button onclick="openModal()" class="flex-1 sm:flex-none px-4 py-3 bg-brand-accent hover:bg-rose-600 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
+          <button type="button" onclick="openModal()" class="flex-1 sm:flex-none px-4 py-3 bg-brand-accent hover:bg-rose-600 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2">
             <i class="fa-solid fa-plus"></i> Novo Cartão
           </button>
         </div>
@@ -316,7 +315,7 @@
 
           <form onsubmit="addPurchaseIntention(event)" class="bg-brand-dark/90 p-3.5 rounded-xl border border-brand-border space-y-2.5 text-xs">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <input type="text" id="intention-buyer-input" required placeholder="Nome ou telefone (ex: Maria / 19 99999-0000)" class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400">
+              <input type="text" id="intention-buyer-input" required placeholder="Nome ou telefone do comprador" class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400">
               <input type="date" id="intention-date-input" class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-slate-300 outline-none focus:border-amber-400">
             </div>
             <textarea id="intention-raw-input" rows="3" required placeholder="Cole aqui a mensagem do WhatsApp ou os nomes dos cartões..." class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400 resize-y"></textarea>
@@ -354,11 +353,11 @@
 
       <div class="flex flex-wrap items-center gap-2" id="type-filters">
         <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mr-2">Filtrar por Tipo:</h3>
-        <button onclick="filterType('Todos')" id="btn-type-Todos" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-accent text-white shadow">Todos</button>
-        <button onclick="filterType('Completa')" id="btn-type-Completa" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Séries Completas</button>
-        <button onclick="filterType('Lote')" id="btn-type-Lote" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Lotes</button>
-        <button onclick="filterType('Avulso')" id="btn-type-Avulso" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Avulsos</button>
-        <button onclick="filterType('SemFoto')" id="btn-type-SemFoto" class="hidden px-4 py-2 rounded-xl text-xs font-bold bg-amber-950/60 text-amber-300 border border-amber-500/40">Sem Foto</button>
+        <button type="button" onclick="filterType('Todos')" id="btn-type-Todos" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-accent text-white shadow">Todos</button>
+        <button type="button" onclick="filterType('Completa')" id="btn-type-Completa" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Séries Completas</button>
+        <button type="button" onclick="filterType('Lote')" id="btn-type-Lote" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Lotes</button>
+        <button type="button" onclick="filterType('Avulso')" id="btn-type-Avulso" class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Avulsos</button>
+        <button type="button" onclick="filterType('SemFoto')" id="btn-type-SemFoto" class="hidden px-4 py-2 rounded-xl text-xs font-bold bg-amber-950/60 text-amber-300 border border-amber-500/40">Sem Foto</button>
       </div>
     </div>
 
@@ -369,7 +368,7 @@
     <div class="bg-brand-card p-6 rounded-3xl max-w-sm w-full space-y-4 border border-amber-400/40 shadow-2xl">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
         <h3 class="text-sm font-bold text-amber-300 uppercase tracking-wider">Acesso Restrito</h3>
-        <button onclick="closeBastidoresPasswordModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+        <button type="button" onclick="closeBastidoresPasswordModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
       </div>
       <form onsubmit="verifyBastidoresPassword(event)" class="space-y-4">
         <div>
@@ -388,7 +387,7 @@
     <div class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl flex flex-col">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
         <h3 class="text-base font-bold text-white">Meu Álbum</h3>
-        <button onclick="toggleCartModal(false)" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+        <button type="button" onclick="toggleCartModal(false)" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
       </div>
       <div class="flex-grow overflow-y-auto space-y-3" id="cart-items-list" style="max-height: 45vh;"></div>
       <div class="pt-2 space-y-2 text-xs">
@@ -398,7 +397,7 @@
         <span class="text-slate-400 text-xs uppercase">Total:</span>
         <span id="cart-total-price" class="text-brand-accent text-lg">R$ 0,00</span>
       </div>
-      <button onclick="checkoutWhatsApp()" class="w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-2">
+      <button type="button" onclick="checkoutWhatsApp()" class="w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-2">
         <i class="fa-brands fa-whatsapp"></i> Enviar Pedido
       </button>
     </div>
@@ -417,7 +416,7 @@
         <h3 class="text-base font-bold text-white flex items-center gap-2">
           <i class="fa-solid fa-download text-indigo-400"></i> Baixar Arquivos JS
         </h3>
-        <button onclick="closeExportModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+        <button type="button" onclick="closeExportModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
       </div>
 
       <div class="space-y-2">
@@ -443,7 +442,7 @@
     <div class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl text-xs">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
         <h3 id="modal-title" class="text-base font-bold text-white">Novo Cartão</h3>
-        <button onclick="closeModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
       </div>
       <form onsubmit="saveCard(event)" class="space-y-3">
         <input type="hidden" id="f-id">
@@ -493,7 +492,7 @@
         <h3 class="text-base font-bold text-white flex items-center gap-2">
           <i class="fa-solid fa-list-check text-emerald-400"></i> Vinculador Rápido de Fotos
         </h3>
-        <button onclick="closeLinkerModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
+        <button type="button" onclick="closeLinkerModal()" class="text-slate-400 hover:text-white"><i class="fa-solid fa-xmark text-lg"></i></button>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-center bg-brand-dark p-3.5 rounded-2xl border border-brand-border">
@@ -595,9 +594,9 @@
 
     let lastBastidoresTapTime = 0;
     function handleBastidoresTap(event) {
-      event.stopPropagation();
+      if (event) event.stopPropagation();
       const now = Date.now();
-      if (now - lastBastidoresTapTime < 450) {
+      if (now - lastBastidoresTapTime < 550) {
         lastBastidoresTapTime = 0;
         openBastidoresPasswordModal();
       } else {
@@ -611,6 +610,7 @@
       if (errEl) errEl.classList.add('hidden');
       if (inp) inp.value = '';
       const m = document.getElementById('bastidores-auth-modal');
+      if (!m) return;
       m.classList.remove('hidden');
       m.classList.add('flex');
       setTimeout(() => inp && inp.focus(), 50);
@@ -618,6 +618,7 @@
 
     function closeBastidoresPasswordModal() {
       const m = document.getElementById('bastidores-auth-modal');
+      if (!m) return;
       m.classList.add('hidden');
       m.classList.remove('flex');
     }
@@ -644,7 +645,7 @@
     }
 
     document.addEventListener('keydown', function (e) {
-      if (e.ctrlKey && e.altKey && (e.key === 'b' || e.key === 'B')) {
+      if (e.ctrlKey && e.altKey && (e.key === 'b' || e.key === 'B' || e.code === 'KeyB')) {
         e.preventDefault();
         openBastidoresPasswordModal();
       }
@@ -656,13 +657,13 @@
 
     const DEFAULT_OPS = ["Sercomtel", "Telefonica", "Telebrás", "Brasil Telecom", "Embratel", "CRT", "Oi", "Telemar", "Ceterp", "CTBC", "Telepar", "Telesc", "Telemig", "Telegoias", "Telerj", "Claro", "TIM", "Teleamapa", "Outras"];
     let externalCards = [];
-    let cart = JSON.parse(localStorage.getItem('tc_cart_items')) || [];
-    let soldCards = JSON.parse(localStorage.getItem('tc_sold_cards')) || [];
-    let soldRecords = JSON.parse(localStorage.getItem('tc_sold_records')) || [];
-    let purchaseIntentions = JSON.parse(localStorage.getItem('tc_purchase_intentions')) || [];
-    let hiddenCards = JSON.parse(localStorage.getItem('tc_hidden_cards')) || [];
-    let localEdits = JSON.parse(localStorage.getItem('tc_card_edits')) || {};
-    let customCards = JSON.parse(localStorage.getItem('tc_custom_items')) || [];
+    let cart = JSON.parse(localStorage.getItem('tc_cart_items') || '[]');
+    let soldCards = JSON.parse(localStorage.getItem('tc_sold_cards') || '[]');
+    let soldRecords = JSON.parse(localStorage.getItem('tc_sold_records') || '[]');
+    let purchaseIntentions = JSON.parse(localStorage.getItem('tc_purchase_intentions') || '[]');
+    let hiddenCards = JSON.parse(localStorage.getItem('tc_hidden_cards') || '[]');
+    let localEdits = JSON.parse(localStorage.getItem('tc_card_edits') || '{}');
+    let customCards = JSON.parse(localStorage.getItem('tc_custom_items') || '[]');
 
     let selectedOp = 'Todos';
     let selectedType = 'Todos';
@@ -761,7 +762,7 @@
 
     function initTeleCards() {
       sessionStorage.removeItem(BASTIDORES_SESSION_KEY);
-      setViewMode('visitor');
+      isAdminMode = false;
       const dateInp = document.getElementById('intention-date-input');
       if (dateInp && !dateInp.value) dateInp.value = new Date().toISOString().slice(0, 10);
       renderFilters();
@@ -825,7 +826,7 @@
       
       wrapper.classList.remove('hidden');
       container.innerHTML = ops.map(op => `
-        <button onclick="filterOperator('${op}')" class="px-4 py-2 rounded-xl text-xs font-bold transition-all ${matchOperator(selectedOp, op) ? 'bg-brand-accent text-white shadow' : 'bg-brand-card text-slate-400 border border-brand-border'}">${op}</button>
+        <button type="button" onclick="filterOperator('${op}')" class="px-4 py-2 rounded-xl text-xs font-bold transition-all ${matchOperator(selectedOp, op) ? 'bg-brand-accent text-white shadow' : 'bg-brand-card text-slate-400 border border-brand-border'}">${op}</button>
       `).join('');
     }
 
@@ -891,7 +892,6 @@
       </svg>
     `;
 
-    // Marca um exemplar novo para o cartão: remove da lista de vendidos atuais sem apagar o histórico de vendas antigas
     function markNewExemplarAcquired(cardId) {
       soldCards = soldCards.filter(id => id !== cardId);
       localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
@@ -964,14 +964,14 @@
           actionButtons = `
             ${newExemplarBox}
             <div class="admin-icon-strip">
-              <button onclick="openEditModal('${c.id}')" aria-label="Editar" class="admin-icon-action text-brand-cyan/80 hover:text-brand-cyan" title="Editar">${ICON_EDIT_SVG}</button>
-              <button onclick="toggleSold('${c.id}')" aria-label="${isSold ? 'Vendido' : 'Vender'}" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Vendido' : 'Vender'}">${ICON_HAND_SVG}</button>
-              <button onclick="deleteCard('${c.id}')" aria-label="Excluir" class="admin-icon-action text-rose-400/75 hover:text-rose-300" title="Excluir">${ICON_TRASH_SVG}</button>
+              <button type="button" onclick="openEditModal('${c.id}')" aria-label="Editar" class="admin-icon-action text-brand-cyan/80 hover:text-brand-cyan" title="Editar">${ICON_EDIT_SVG}</button>
+              <button type="button" onclick="toggleSold('${c.id}')" aria-label="${isSold ? 'Vendido' : 'Vender'}" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Vendido' : 'Vender'}">${ICON_HAND_SVG}</button>
+              <button type="button" onclick="deleteCard('${c.id}')" aria-label="Excluir" class="admin-icon-action text-rose-400/75 hover:text-rose-300" title="Excluir">${ICON_TRASH_SVG}</button>
             </div>
           `;
         } else {
           actionButtons = `
-            <button onclick="toggleCart('${c.id}')" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">
+            <button type="button" onclick="toggleCart('${c.id}')" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">
               ${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}
             </button>
           `;
@@ -1035,7 +1035,7 @@
                   <p class="text-[10px] text-brand-accent font-semibold">R$ ${c.price.toFixed(2)} &bull; ${c.operator}</p>
                 </div>
               </div>
-              <button onclick="toggleCart('${c.id}'); toggleCartModal(true);" class="text-slate-500 hover:text-red-400 p-2"><i class="fa-solid fa-trash text-xs"></i></button>
+              <button type="button" onclick="toggleCart('${c.id}'); toggleCartModal(true);" class="text-slate-500 hover:text-red-400 p-2"><i class="fa-solid fa-trash text-xs"></i></button>
             </div>
           `;
         }).join('');
@@ -1128,6 +1128,20 @@
       window.open(`https://api.whatsapp.com/send?phone=5519991203110&text=${encodeURIComponent(text)}`, '_blank');
     }
 
+    function cleanWhatsAppClipboardText(raw) {
+      return (raw || '')
+        .split(/\r?\n/)
+        .map(line => line.trim())
+        .filter(line => {
+          if (!line) return false;
+          if (/^<!doctype|^<html|^<head|^<body|^<script|^<style|<\/?[a-z0-9-]+[^>]*>/i.test(line)) return false;
+          if (/^ol[aá]!|^gostaria de verificar|^total:/i.test(line)) return false;
+          return true;
+        })
+        .join('\n')
+        .trim();
+    }
+
     async function pasteWhatsAppIntoIntention() {
       const rawInp = document.getElementById('intention-raw-input');
       const buyerInp = document.getElementById('intention-buyer-input');
@@ -1136,11 +1150,16 @@
         return;
       }
       try {
-        const text = (await navigator.clipboard.readText() || '').trim();
-        if (!text) return;
-        if (rawInp) rawInp.value = text;
+        const clipboardText = (await navigator.clipboard.readText() || '').trim();
+        if (!clipboardText) return;
+        const cleaned = cleanWhatsAppClipboardText(clipboardText);
+        if (!cleaned) {
+          alert('O texto copiado não parece ser uma mensagem de pedido de cartões. Copie apenas as linhas do pedido no WhatsApp.');
+          return;
+        }
+        if (rawInp) rawInp.value = cleaned;
         if (buyerInp && !buyerInp.value.trim()) {
-          const phoneMatch = text.match(/(\+?\d{2}\s?)?\(?\d{2}\)?\s?\d{4,5}-?\d{4}/);
+          const phoneMatch = cleaned.match(/(\+?\d{2}\s?)?\(?\d{2}\)?\s?\d{4,5}-?\d{4}/);
           if (phoneMatch) buyerInp.value = phoneMatch[0].trim();
         }
       } catch (err) {
