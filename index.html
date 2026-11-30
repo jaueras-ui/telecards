@@ -1,6 +1,6 @@
+<!-- teste-paz-e-bem-2026-11-30 -->
+
 <!-- teste-paz-e-bem-30-11-2026 -->
-
-
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
@@ -313,7 +313,7 @@
               <i class="fa-brands fa-whatsapp text-amber-400 text-base"></i>
               <h3 class="text-sm font-bold text-white uppercase tracking-wider">Intenções de Compra</h3>
             </div>
-            <span id="intentions-counter-badge" class="text-xs font-bold bg-amber-500/20 text-amber-300 px-2.5 py-1 rounded-full border border-amber-400/30">0 intenções</span>
+            <span id="intentions-counter-badge" class="text-xs font-bold bg-amber-500/20 text-amber-300 px-2.5 py-1 rounded-full border border-amber-400/30">0 contatos</span>
           </div>
 
           <form onsubmit="addPurchaseIntention(event)" class="bg-brand-dark/90 p-3.5 rounded-xl border border-brand-border space-y-2.5 text-xs">
@@ -322,7 +322,10 @@
               <input type="date" id="intention-date-input" class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-slate-300 outline-none focus:border-amber-400">
             </div>
             <textarea id="intention-raw-input" rows="3" required placeholder="Cole aqui a mensagem do WhatsApp ou os nomes dos cartões..." class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400 resize-y"></textarea>
-            <div class="flex justify-end">
+            <div class="flex flex-wrap justify-between items-center gap-2">
+              <button type="button" onclick="pasteWhatsAppIntoIntention()" class="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-amber-200 border border-amber-400/30 font-bold rounded-lg transition-all flex items-center gap-1.5">
+                <i class="fa-solid fa-paste"></i> Colar WhatsApp
+              </button>
               <button type="submit" class="px-3.5 py-2 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-lg transition-all flex items-center gap-1.5 shadow">
                 <i class="fa-solid fa-plus"></i> Registrar Intenção
               </button>
@@ -903,7 +906,7 @@
         } else if (selectedType !== 'Todos') {
           matchType = (c.type === selectedType);
         }
-        let matchQuery = !query || normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query);
+        let matchQuery = !query || normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query) || normalizeText(c.operator).includes(query);
         return matchOp && matchType && matchQuery;
       });
 
@@ -928,15 +931,19 @@
         const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
 
         const cardIntentions = purchaseIntentions.filter(intent =>
-          intent.items.some(it => it.cardId === c.id)
+          Array.isArray(intent.items) && intent.items.some(it => it.cardId === c.id)
         );
         const hasIntention = cardIntentions.length > 0;
 
         let statusBanner = '';
         if (isAdminMode && hasIntention) {
-          statusBanner = `<div class="mb-1.5 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold flex items-center gap-1.5 truncate" title="Intenção de compra: ${cardIntentions.map(i => i.buyer).join(', ')}"><i class="fa-brands fa-whatsapp text-xs flex-shrink-0"></i><span class="truncate">Intenção: ${cardIntentions.map(i => i.buyer).join(', ')}</span></div>`;
+          const summaryLabels = cardIntentions.map(i => {
+            const count = Array.isArray(i.entries) && i.entries.length > 1 ? ` (${i.entries.length})` : '';
+            return `${i.buyer}${count}`;
+          }).join(', ');
+          statusBanner = `<div class="mb-1.5 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold flex items-center gap-1.5 truncate" title="Intenção de compra: ${summaryLabels}"><i class="fa-brands fa-whatsapp text-xs flex-shrink-0"></i><span class="truncate">Intenção: ${summaryLabels}</span></div>`;
         } else if (!isAdminMode && hasIntention) {
-          statusBanner = `<div class="mb-1.5 px-2.5 py-1 rounded-lg bg-amber-500/10 border border-amber-400/35 text-amber-200 text-[10px] font-semibold flex items-center gap-1.5" title="Outro colecionador já consultou este cartão; sujeito à confirmação de disponibilidade."><i class="fa-regular fa-clock text-amber-300 text-[10px] flex-shrink-0"></i><span>Em consulta por outro colecionador</span></div>`;
+          statusBanner = `<div class="mb-1.5 px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-400/45 text-amber-200 text-[10px] font-semibold flex items-center gap-1.5" title="Outro colecionador já consultou este cartão; há possibilidade de indisponibilidade."><i class="fa-solid fa-triangle-exclamation text-amber-300 text-[10px] flex-shrink-0"></i><span>Em consulta — possível indisponibilidade</span></div>`;
         }
 
         let actionButtons = '';
@@ -956,7 +963,7 @@
           `;
         }
 
-        const visitorBorderClass = (!isAdminMode && hasIntention) ? 'border-amber-400/45' : '';
+        const visitorBorderClass = (!isAdminMode && hasIntention) ? 'border-amber-400/50' : '';
 
         return `
           <div id="card-el-${c.id}" class="catalog-card-container ${visitorBorderClass}">${statusBanner}
@@ -1033,6 +1040,51 @@
       renderCatalog();
     }
 
+    function buyerGroupKey(name) {
+      const digits = (name || '').replace(/\D+/g, '');
+      if (digits.length >= 8) return digits.slice(-11);
+      return normalizeText(name);
+    }
+
+    function appendIntentionForBuyer(buyer, dateStr, newItems) {
+      const key = buyerGroupKey(buyer);
+      const existingGroup = purchaseIntentions.find(i => buyerGroupKey(i.buyer) === key);
+
+      const newEntry = {
+        entryId: 'entry-' + Date.now() + '-' + Math.random().toString(36).slice(2, 5),
+        date: dateStr,
+        items: newItems
+      };
+
+      if (existingGroup) {
+        existingGroup.buyer = buyer;
+        existingGroup.date = dateStr;
+        existingGroup.entries = Array.isArray(existingGroup.entries) && existingGroup.entries.length > 0
+          ? existingGroup.entries
+          : [{ entryId: 'legacy-' + existingGroup.id, date: existingGroup.date || dateStr, items: existingGroup.items || [] }];
+        existingGroup.entries.unshift(newEntry);
+
+        const allItems = existingGroup.entries.flatMap(e => e.items || []);
+        const seen = new Set();
+        existingGroup.items = allItems.filter(it => {
+          const k = `${it.cardId || ''}::${normalizeText(it.label)}`;
+          if (seen.has(k)) return false;
+          seen.add(k);
+          return true;
+        });
+      } else {
+        purchaseIntentions.unshift({
+          id: 'intent-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+          buyer,
+          date: dateStr,
+          items: newItems,
+          entries: [newEntry]
+        });
+      }
+
+      localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
+    }
+
     function checkoutWhatsApp() {
       const cartItems = cards.filter(c => cart.includes(c.id));
       if (cartItems.length === 0) return;
@@ -1048,21 +1100,38 @@
       const visitorLabel = (contactInp && contactInp.value.trim()) ? contactInp.value.trim() : 'Visitante (WhatsApp)';
       const todayStr = new Date().toLocaleDateString('pt-BR');
 
-      purchaseIntentions.unshift({
-        id: 'intent-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
-        buyer: visitorLabel,
-        date: todayStr,
-        fromVisitorCheckout: true,
-        items: cartItems.map(c => ({
+      appendIntentionForBuyer(
+        visitorLabel,
+        todayStr,
+        cartItems.map(c => ({
           label: `${c.title} (${c.operator})`,
           cardId: c.id
         }))
-      });
-      localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
+      );
       renderIntentionsList();
       renderCatalog();
 
       window.open(`https://api.whatsapp.com/send?phone=5519991203110&text=${encodeURIComponent(text)}`, '_blank');
+    }
+
+    async function pasteWhatsAppIntoIntention() {
+      const rawInp = document.getElementById('intention-raw-input');
+      const buyerInp = document.getElementById('intention-buyer-input');
+      if (!navigator.clipboard || !navigator.clipboard.readText) {
+        alert('Use Ctrl+V no campo de texto para colar a mensagem do WhatsApp.');
+        return;
+      }
+      try {
+        const text = (await navigator.clipboard.readText() || '').trim();
+        if (!text) return;
+        if (rawInp) rawInp.value = text;
+        if (buyerInp && !buyerInp.value.trim()) {
+          const phoneMatch = text.match(/(\+?\d{2}\s?)?\(?\d{2}\)?\s?\d{4,5}-?\d{4}/);
+          if (phoneMatch) buyerInp.value = phoneMatch[0].trim();
+        }
+      } catch (err) {
+        alert('Permita o acesso à área de transferência no navegador ou cole com Ctrl+V.');
+      }
     }
 
     function formatDateBR(isoOrStr) {
@@ -1135,13 +1204,7 @@
       const items = parseIntentionText(rawText);
       if (items.length === 0) return;
 
-      purchaseIntentions.unshift({
-        id: 'intent-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
-        buyer,
-        date: dateStr,
-        items
-      });
-      localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
+      appendIntentionForBuyer(buyer, dateStr, items);
 
       if (rawInp) rawInp.value = '';
       renderIntentionsList();
@@ -1187,8 +1250,12 @@
       const intent = purchaseIntentions.find(i => i.id === intentionId);
       if (!intent) return;
       const saleDate = new Date().toLocaleDateString('pt-BR');
-      const cardIds = intent.items.map(it => it.cardId).filter(Boolean);
-      const cardNames = intent.items.map(it => it.label);
+      const entries = Array.isArray(intent.entries) && intent.entries.length > 0
+        ? intent.entries
+        : [{ date: intent.date || saleDate, items: intent.items || [] }];
+
+      const cardIds = Array.from(new Set(entries.flatMap(en => (en.items || []).map(it => it.cardId).filter(Boolean))));
+      const cardNames = Array.from(new Set(entries.flatMap(en => (en.items || []).map(it => it.label).filter(Boolean))));
 
       cardIds.forEach(id => {
         if (!soldCards.includes(id)) soldCards.push(id);
@@ -1217,25 +1284,42 @@
       const badge = document.getElementById('intentions-counter-badge');
       if (!container || !badge) return;
 
-      badge.innerText = `${purchaseIntentions.length} ${purchaseIntentions.length === 1 ? 'intenção' : 'intenções'}`;
+      badge.innerText = `${purchaseIntentions.length} ${purchaseIntentions.length === 1 ? 'contato' : 'contatos'}`;
       if (purchaseIntentions.length === 0) {
         container.innerHTML = `<div class="text-xs text-slate-500 italic py-6 text-center">Nenhuma intenção de compra registrada ainda.</div>`;
         return;
       }
 
       container.innerHTML = purchaseIntentions.map(intent => {
-        const linksHtml = intent.items.map(it => {
-          const safeLabel = it.label.replace(/'/g, "\\'");
-          const safeId = it.cardId ? `'${it.cardId}'` : 'null';
-          return `<button type="button" onclick="jumpToCardFromIntention(${safeId}, '${safeLabel}')" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-500/15 hover:bg-amber-500/30 text-amber-200 border border-amber-400/30 text-[11px] font-semibold transition-all cursor-pointer" title="Ir direto para este cartão"><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>${it.label}</button>`;
-        }).join(' ');
+        const entries = Array.isArray(intent.entries) && intent.entries.length > 0
+          ? intent.entries
+          : [{ entryId: 'single-' + intent.id, date: intent.date, items: intent.items || [] }];
+
+        const entriesHtml = entries.map(en => {
+          const linksHtml = (en.items || []).map(it => {
+            const safeLabel = (it.label || '').replace(/'/g, "\\'");
+            const safeId = it.cardId ? `'${it.cardId}'` : 'null';
+            return `<button type="button" onclick="jumpToCardFromIntention(${safeId}, '${safeLabel}')" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-500/15 hover:bg-amber-500/30 text-amber-200 border border-amber-400/30 text-[11px] font-semibold transition-all cursor-pointer" title="Ir direto para este cartão"><i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>${it.label}</button>`;
+          }).join(' ');
+
+          return `
+            <div class="bg-brand-card/80 p-2.5 rounded-lg border border-brand-border/80 space-y-1.5">
+              <div class="text-[10px] font-bold text-amber-300/90 uppercase tracking-wider">Data: ${en.date}</div>
+              <div class="flex flex-wrap gap-1.5">${linksHtml}</div>
+            </div>
+          `;
+        }).join('');
 
         return `
           <div class="bg-brand-dark p-3.5 rounded-xl border border-amber-400/25 space-y-2.5 text-xs">
-            <div class="text-slate-200 leading-relaxed">
-              <span class="font-bold text-amber-300">Intenção de compra</span> de <span class="font-extrabold text-white">${intent.buyer}</span> <span class="text-[11px] text-slate-400">(${intent.date})</span>:
+            <div class="flex items-center justify-between gap-2 text-slate-200">
+              <div>
+                <span class="font-bold text-amber-300">Intenção de compra:</span>
+                <span class="font-extrabold text-white">${intent.buyer}</span>
+              </div>
+              <span class="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-200 border border-amber-400/30">${entries.length} ${entries.length === 1 ? 'pedido' : 'pedidos'}</span>
             </div>
-            <div class="flex flex-wrap gap-1.5">${linksHtml}</div>
+            <div class="space-y-2">${entriesHtml}</div>
             <div class="flex items-center justify-end gap-2 pt-1 border-t border-brand-border/60">
               <button type="button" onclick="confirmIntentionAsSale('${intent.id}')" class="px-2.5 py-1 bg-emerald-700 hover:bg-emerald-600 text-white rounded-lg text-[10px] font-bold transition-all">Marcar Vendido</button>
               <button type="button" onclick="removeIntention('${intent.id}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold transition-all">Excluir</button>
