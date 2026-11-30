@@ -40,7 +40,7 @@
   .catalog-card-image img.main-card-img { width: 100%; height: 100%; object-fit: contain !important; object-position: center; }
   .card-logo-center { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, 0.3); background-color: rgba(10, 10, 15, 0.85); z-index: 5; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .card-logo-center img { width: 100%; height: 100%; object-fit: cover !important; }
-  .card-brand-vertical { position: absolute; right: 8px; top: 50%; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; padding: 6px 4px; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(15, 15, 22, 0.75); z-index: 5; font-size: 9px; font-weight: 800; color: rgba(255, 255, 255, 0.85); letter-spacing: 2px; text-transform: uppercase; }
+  .card-brand-vertical { position: absolute; right: 8px; top: 50%; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; padding: 6px 4px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(15, 15, 22, 0.75); z-index: 5; font-size: 9px; font-weight: 800; color: rgba(255, 255, 255, 0.85); letter-spacing: 2px; text-transform: uppercase; }
   .card-ref-text { font-family: monospace; font-size: 11px; font-weight: 800; color: #00f2fe; letter-spacing: 0.05em; }
   .card-serie-text { font-size: 14px; font-weight: 800; color: #ffffff; margin-top: 2px; }
   .card-footer-info { display: flex; flex-direction: column; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(42, 42, 60, 0.6); gap: 4px; }
@@ -746,6 +746,15 @@
       }
     }
 
+    function buildCleanDisplayFromToken(decoded) {
+      if (!decoded || !Array.isArray(decoded.items) || decoded.items.length === 0) return '';
+      return decoded.items.map(it => {
+        const foundById = it.id ? cards.find(c => c.id === it.id) : null;
+        const label = it.operator ? `${it.title} (${it.operator})` : (foundById ? `${foundById.title} (${foundById.operator})` : (it.title || 'Cartão'));
+        return `• ${label}`;
+      }).join('\n');
+    }
+
     function checkoutWhatsApp() {
       const cartItems = cards.filter(c => cart.includes(c.id));
       if (cartItems.length === 0) return;
@@ -772,7 +781,17 @@
     }
 
     function cleanWhatsAppClipboardText(raw) {
-      return (raw || '').split(/\r?\n/).map(line => line.trim()).filter(line => line && !/^<!doctype|^<html|^<head|^<body|^<script|^<style|<\/?[a-z0-9-]+[^>]*>/i.test(line) && !/^ol[aá]!|^gostaria de verificar|^total:/i.test(line)).join('\n').trim();
+      const decoded = decodeOrderToken(raw);
+      if (decoded && Array.isArray(decoded.items) && decoded.items.length > 0) {
+        return buildCleanDisplayFromToken(decoded);
+      }
+      return (raw || '')
+        .replace(/\[TC_PEDIDO:[A-Za-z0-9+/=]+\]/g, '')
+        .split(/\r?\n/)
+        .map(line => line.trim())
+        .filter(line => line && !/^<!doctype|^<html|^<head|^<body|^<script|^<style|<\/?[a-z0-9-]+[^>]*>/i.test(line) && !/^ol[aá]!|^gostaria de verificar|^total:|^contato:/i.test(line))
+        .join('\n')
+        .trim();
     }
 
     function autoSyncIntentionFromWhatsApp() {
@@ -780,8 +799,15 @@
       const buyerInp = document.getElementById('intention-buyer-input');
       if (!rawInp) return;
       const decoded = decodeOrderToken(rawInp.value);
-      if (decoded && buyerInp && decoded.buyer && decoded.buyer !== 'Visitante (WhatsApp)' && !buyerInp.value.trim()) {
-        buyerInp.value = decoded.buyer;
+      if (decoded) {
+        rawInp.dataset.encodedOrder = JSON.stringify(decoded);
+        if (buyerInp && decoded.buyer && decoded.buyer !== 'Visitante (WhatsApp)' && !buyerInp.value.trim()) {
+          buyerInp.value = decoded.buyer;
+        }
+        const cleanView = buildCleanDisplayFromToken(decoded);
+        if (cleanView && rawInp.value !== cleanView) {
+          rawInp.value = cleanView;
+        }
       }
     }
 
@@ -792,10 +818,14 @@
       try {
         const clipboardText = (await navigator.clipboard.readText() || '').trim();
         if (!clipboardText) return;
+        const decoded = decodeOrderToken(clipboardText);
         const cleaned = cleanWhatsAppClipboardText(clipboardText);
         if (!cleaned) { alert('O texto copiado não parece ser um pedido de cartões. Copie apenas as linhas do pedido no WhatsApp.'); return; }
-        if (rawInp) rawInp.value = cleaned;
-        const decoded = decodeOrderToken(cleaned);
+        if (rawInp) {
+          rawInp.value = cleaned;
+          if (decoded) rawInp.dataset.encodedOrder = JSON.stringify(decoded);
+          else delete rawInp.dataset.encodedOrder;
+        }
         if (buyerInp && !buyerInp.value.trim()) {
           if (decoded && decoded.buyer && decoded.buyer !== 'Visitante (WhatsApp)') {
             buyerInp.value = decoded.buyer;
@@ -852,8 +882,8 @@
       return bestScore >= 20 ? best : null;
     }
 
-    function parseIntentionText(rawText) {
-      const decoded = decodeOrderToken(rawText);
+    function parseIntentionText(rawText, encodedOrderObj) {
+      const decoded = encodedOrderObj || decodeOrderToken(rawText);
       if (decoded && Array.isArray(decoded.items) && decoded.items.length > 0) {
         return decoded.items.map(it => {
           const foundById = it.id ? cards.find(c => c.id === it.id) : null;
@@ -905,14 +935,19 @@
       const buyerInp = document.getElementById('intention-buyer-input');
       const rawInp = document.getElementById('intention-raw-input');
       const rawText = (rawInp.value || '').trim();
-      const decoded = decodeOrderToken(rawText);
+      let encodedObj = null;
+      if (rawInp && rawInp.dataset.encodedOrder) {
+        try { encodedObj = JSON.parse(rawInp.dataset.encodedOrder); } catch (e) {}
+      }
+      const decoded = encodedObj || decodeOrderToken(rawText);
       const buyer = ((buyerInp.value || '').trim()) || (decoded && decoded.buyer) || '';
       const dateStr = formatDateBR(document.getElementById('intention-date-input').value);
       if (!buyer || !rawText) return;
-      const items = parseIntentionText(rawText);
+      const items = parseIntentionText(rawText, decoded);
       if (items.length === 0) return;
       appendIntentionForBuyer(buyer, dateStr, items);
       rawInp.value = '';
+      if (rawInp) delete rawInp.dataset.encodedOrder;
       renderIntentionsList(); renderCatalog();
     }
 
