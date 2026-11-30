@@ -40,7 +40,7 @@
   .catalog-card-image img.main-card-img { width: 100%; height: 100%; object-fit: contain !important; object-position: center; }
   .card-logo-center { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid rgba(255, 255, 255, 0.3); background-color: rgba(10, 10, 15, 0.85); z-index: 5; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   .card-logo-center img { width: 100%; height: 100%; object-fit: cover !important; }
-  .card-brand-vertical { position: absolute; right: 8px; top: 50%; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; padding: 6px 4px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(15, 15, 22, 0.75); z-index: 5; font-size: 9px; font-weight: 800; color: rgba(255, 255, 255, 0.85); letter-spacing: 2px; text-transform: uppercase; }
+  .card-brand-vertical { position: absolute; right: 8px; top: 50%; transform: translateY(-50%) rotate(180deg); writing-mode: vertical-rl; padding: 6px 4px; border: 1px solid rgba(255, 255, 255, 0.12); background: rgba(15, 15, 22, 0.75); z-index: 5; font-size: 9px; font-weight: 800; color: rgba(255, 255, 255, 0.85); letter-spacing: 2px; text-transform: uppercase; }
   .card-ref-text { font-family: monospace; font-size: 11px; font-weight: 800; color: #00f2fe; letter-spacing: 0.05em; }
   .card-serie-text { font-size: 14px; font-weight: 800; color: #ffffff; margin-top: 2px; }
   .card-footer-info { display: flex; flex-direction: column; margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(42, 42, 60, 0.6); gap: 4px; }
@@ -186,7 +186,7 @@
               <input type="text" id="intention-buyer-input" required placeholder="Nome ou telefone do comprador" class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400">
               <input type="date" id="intention-date-input" class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-slate-300 outline-none focus:border-amber-400">
             </div>
-            <textarea id="intention-raw-input" rows="3" required placeholder="Cole aqui a mensagem do WhatsApp ou os nomes dos cartões..." class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400 resize-y"></textarea>
+            <textarea id="intention-raw-input" rows="3" required oninput="autoSyncIntentionFromWhatsApp()" placeholder="Cole aqui a mensagem do WhatsApp ou os nomes dos cartões..." class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400 resize-y"></textarea>
             <div class="flex flex-wrap justify-between items-center gap-2">
               <button type="button" onclick="pasteWhatsAppIntoIntention()" class="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-amber-200 border border-amber-400/30 font-bold rounded-lg transition-all flex items-center gap-1.5"><i class="fa-solid fa-paste"></i> Colar WhatsApp</button>
               <button type="submit" class="px-3.5 py-2 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-lg transition-all flex items-center gap-1.5 shadow"><i class="fa-solid fa-plus"></i> Registrar Intenção</button>
@@ -724,20 +724,65 @@
       localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
     }
 
+    function encodeOrderToken(payloadObj) {
+      const jsonStr = JSON.stringify(payloadObj);
+      const bytes = new TextEncoder().encode(jsonStr);
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return `[TC_PEDIDO:${btoa(bin)}]`;
+    }
+
+    function decodeOrderToken(text) {
+      const match = (text || '').match(/\[TC_PEDIDO:([A-Za-z0-9+/=]+)\]/);
+      if (!match) return null;
+      try {
+        const bin = atob(match[1]);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        const jsonStr = new TextDecoder().decode(bytes);
+        return JSON.parse(jsonStr);
+      } catch (e) {
+        return null;
+      }
+    }
+
     function checkoutWhatsApp() {
       const cartItems = cards.filter(c => cart.includes(c.id));
       if (cartItems.length === 0) return;
-      let total = 0; let text = "Olá! Gostaria de verificar a disponibilidade e consultar os seguintes cartões:\n\n";
+      const contactInp = document.getElementById('visitor-contact-input');
+      const buyerLabel = (contactInp && contactInp.value.trim()) || 'Visitante (WhatsApp)';
+      const dateStr = new Date().toLocaleDateString('pt-BR');
+      let total = 0;
+      let text = "Olá! Gostaria de verificar a disponibilidade e consultar os seguintes cartões:\n\n";
       cartItems.forEach(c => { total += c.price; text += `• ${c.title} (${c.operator}) - R$ ${c.price.toFixed(2)}\n`; });
       text += `\n*Total:* R$ ${total.toFixed(2)}`;
-      const contactInp = document.getElementById('visitor-contact-input');
-      appendIntentionForBuyer((contactInp && contactInp.value.trim()) || 'Visitante (WhatsApp)', new Date().toLocaleDateString('pt-BR'), cartItems.map(c => ({ label: `${c.title} (${c.operator})`, cardId: c.id })));
+      if (contactInp && contactInp.value.trim()) {
+        text += `\n*Contato:* ${contactInp.value.trim()}`;
+      }
+      const token = encodeOrderToken({
+        buyer: buyerLabel,
+        date: dateStr,
+        items: cartItems.map(c => ({ id: c.id, title: c.title, operator: c.operator }))
+      });
+      text += `\n\n${token}`;
+
+      appendIntentionForBuyer(buyerLabel, dateStr, cartItems.map(c => ({ label: `${c.title} (${c.operator})`, cardId: c.id })));
       renderIntentionsList(); renderCatalog();
       window.open(`https://api.whatsapp.com/send?phone=5519991203110&text=${encodeURIComponent(text)}`, '_blank');
     }
 
     function cleanWhatsAppClipboardText(raw) {
       return (raw || '').split(/\r?\n/).map(line => line.trim()).filter(line => line && !/^<!doctype|^<html|^<head|^<body|^<script|^<style|<\/?[a-z0-9-]+[^>]*>/i.test(line) && !/^ol[aá]!|^gostaria de verificar|^total:/i.test(line)).join('\n').trim();
+    }
+
+    function autoSyncIntentionFromWhatsApp() {
+      const rawInp = document.getElementById('intention-raw-input');
+      const buyerInp = document.getElementById('intention-buyer-input');
+      if (!rawInp) return;
+      const decoded = decodeOrderToken(rawInp.value);
+      if (decoded && buyerInp && decoded.buyer && decoded.buyer !== 'Visitante (WhatsApp)' && !buyerInp.value.trim()) {
+        buyerInp.value = decoded.buyer;
+      }
     }
 
     async function pasteWhatsAppIntoIntention() {
@@ -750,9 +795,14 @@
         const cleaned = cleanWhatsAppClipboardText(clipboardText);
         if (!cleaned) { alert('O texto copiado não parece ser um pedido de cartões. Copie apenas as linhas do pedido no WhatsApp.'); return; }
         if (rawInp) rawInp.value = cleaned;
+        const decoded = decodeOrderToken(cleaned);
         if (buyerInp && !buyerInp.value.trim()) {
-          const phoneMatch = cleaned.match(/(\+?\d{2}\s?)?\(?\d{2}\)?\s?\d{4,5}-?\d{4}/);
-          if (phoneMatch) buyerInp.value = phoneMatch[0].trim();
+          if (decoded && decoded.buyer && decoded.buyer !== 'Visitante (WhatsApp)') {
+            buyerInp.value = decoded.buyer;
+          } else {
+            const phoneMatch = cleaned.match(/(\+?\d{2}\s?)?\(?\d{2}\)?\s?\d{4,5}-?\d{4}/);
+            if (phoneMatch) buyerInp.value = phoneMatch[0].trim();
+          }
         }
       } catch (err) { alert('Permita o acesso à área de transferência no navegador ou cole com Ctrl+V.'); }
     }
@@ -778,7 +828,6 @@
       pool.forEach(c => {
         const tNorm = normalizeText(c.title);
         const tComp = compactText(c.title);
-        const refNorm = normalizeText(c.ref);
         const refComp = compactText(c.ref);
         const serieComp = compactText(c.serie);
         const opComp = compactText(c.operator);
@@ -804,11 +853,22 @@
     }
 
     function parseIntentionText(rawText) {
+      const decoded = decodeOrderToken(rawText);
+      if (decoded && Array.isArray(decoded.items) && decoded.items.length > 0) {
+        return decoded.items.map(it => {
+          const foundById = it.id ? cards.find(c => c.id === it.id) : null;
+          const found = foundById || findBestCardMatch(it.title || '', it.operator || '');
+          const label = it.operator ? `${it.title} (${it.operator})` : (found ? `${found.title} (${found.operator})` : (it.title || 'Cartão'));
+          return { label, cardId: found ? found.id : (it.id || null) };
+        }).filter(x => x.label);
+      }
+
       const lines = (rawText || '')
+        .replace(/\[TC_PEDIDO:[A-Za-z0-9+/=]+\]/g, '')
         .split(/\r?\n/)
         .map(l => l.trim())
         .filter(Boolean)
-        .filter(line => !/^ol[aá]!|^gostaria de verificar|^total:/i.test(line) && !/^\[\d{1,2}:\d{2}/.test(line));
+        .filter(line => !/^ol[aá]!|^gostaria de verificar|^total:|^contato:/i.test(line) && !/^\[\d{1,2}:\d{2}/.test(line));
 
       const parsed = [];
       lines.forEach(line => {
@@ -842,10 +902,12 @@
 
     function addPurchaseIntention(event) {
       event.preventDefault();
-      const buyer = (document.getElementById('intention-buyer-input').value || '').trim();
-      const dateStr = formatDateBR(document.getElementById('intention-date-input').value);
+      const buyerInp = document.getElementById('intention-buyer-input');
       const rawInp = document.getElementById('intention-raw-input');
       const rawText = (rawInp.value || '').trim();
+      const decoded = decodeOrderToken(rawText);
+      const buyer = ((buyerInp.value || '').trim()) || (decoded && decoded.buyer) || '';
+      const dateStr = formatDateBR(document.getElementById('intention-date-input').value);
       if (!buyer || !rawText) return;
       const items = parseIntentionText(rawText);
       if (items.length === 0) return;
