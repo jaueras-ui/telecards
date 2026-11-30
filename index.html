@@ -136,7 +136,6 @@
   }
   </style>
      
-  <!-- SCRIPTS DAS OPERADORAS (comente ou remova linhas que não existam na sua pasta) -->
   <script src="sercomtel.js"></script>
   <script src="telefonica.js"></script>
   <script src="telebras.js"></script>
@@ -192,7 +191,6 @@
     </div>
   </header>
 
-  <!-- Hero Section (quadro vermelho removido) -->
   <section class="relative py-12 border-b border-brand-border overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
       <div class="space-y-6">
@@ -206,7 +204,6 @@
 
       <div class="relative flex justify-center items-center py-8">
         <div class="relative w-80 h-52 sm:w-96 sm:h-60 cursor-pointer" onclick="toggleCardFlip()" title="Clique para alternar o cartão">
-          <!-- Segundo Cartão -->
           <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-stone-900 to-amber-950 rounded-2xl p-5 shadow-2xl card-stack-back border border-amber-500/30 flex flex-col justify-between">
             <div class="flex justify-between items-center">
               <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">Paz.e.Bem</span>
@@ -226,7 +223,6 @@
             </div>
           </div>
           
-          <!-- Primeiro Cartão (Visitante) -->
           <div class="absolute inset-0 rounded-2xl p-5 card-stack-visitor visitor-card-green flex flex-col justify-between overflow-hidden">
             <div class="visitor-card-inner-frame"></div>
             <div class="flex justify-between items-center relative z-10">
@@ -252,7 +248,6 @@
     </div>
   </section>
 
-  <!-- BUSCADOR CONTIDO COM EU_BAIXINHO.JPG -->
   <section class="max-w-4xl mx-auto px-4 -mt-6 relative z-30 mb-6 w-full">
     <div class="bg-brand-card p-4 sm:p-5 rounded-3xl border border-brand-border shadow-2xl flex flex-col sm:flex-row items-center gap-4">
       <div class="flex items-center gap-3 flex-shrink-0 w-full sm:w-auto justify-start">
@@ -283,10 +278,8 @@
     </div>
   </section>
 
-  <!-- Main Catálogo -->
   <main id="catalogo" class="max-w-7xl mx-auto px-4 py-6 flex-grow w-full">
     
-    <!-- PAINEL DE BASTIDORES -->
     <div id="admin-panel" class="hidden mb-8 space-y-6">
       <div class="p-6 bg-brand-card rounded-2xl border border-brand-cyan/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 shadow-xl">
         <div class="flex items-center gap-3">
@@ -310,9 +303,7 @@
         </div>
       </div>
 
-      <!-- SEÇÃO DIVIDIDA: INTENÇÕES DE COMPRA (ESQUERDA) & HISTÓRICO DE VENDAS (DIREITA) -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-        <!-- COLUNA ESQUERDA: INTENÇÕES DE COMPRA -->
         <div class="p-6 bg-brand-card/70 rounded-2xl border border-amber-400/30 shadow-xl space-y-4 flex flex-col">
           <div class="flex items-center justify-between border-b border-brand-border pb-3">
             <div class="flex items-center gap-2">
@@ -338,7 +329,6 @@
           <div id="intentions-list-container" class="space-y-3 max-h-80 overflow-y-auto pr-1 flex-grow"></div>
         </div>
 
-        <!-- COLUNA DIREITA: HISTÓRICO DE CARTÕES VENDIDOS -->
         <div class="p-6 bg-brand-card/70 rounded-2xl border border-emerald-500/30 shadow-xl space-y-4 flex flex-col">
           <div class="flex items-center justify-between border-b border-brand-border pb-3">
             <div class="flex items-center gap-2">
@@ -371,7 +361,6 @@
     <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"></div>
   </main>
 
-  <!-- MODAL DE SENHA DOS BASTIDORES -->
   <div id="bastidores-auth-modal" class="fixed inset-0 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
     <div class="bg-brand-card p-6 rounded-3xl max-w-sm w-full space-y-4 border border-amber-400/40 shadow-2xl">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
@@ -391,7 +380,6 @@
     </div>
   </div>
 
-  <!-- MODAIS COMPLETOS -->
   <div id="cart-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
     <div class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl flex flex-col">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
@@ -416,7 +404,6 @@
     </div>
   </div>
 
-  <!-- MODAL EXPORTAR JS -->
   <div id="export-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
     <div class="bg-brand-card p-6 rounded-3xl max-w-md w-full space-y-4 border border-brand-border shadow-2xl text-xs flex flex-col">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
@@ -445,7 +432,6 @@
     </div>
   </div>
 
-  <!-- MODAL NOVO / EDITAR CARTÃO -->
   <div id="admin-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
     <div class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl text-xs">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
@@ -494,7 +480,6 @@
     </div>
   </div>
 
-  <!-- MODAL VINCULADOR RÁPIDO -->
   <div id="linker-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
     <div class="bg-brand-card p-6 rounded-3xl max-w-3xl w-full space-y-4 border border-brand-border shadow-2xl text-xs flex flex-col max-h-[90vh]">
       <div class="flex justify-between items-center border-b border-brand-border pb-3">
@@ -1025,6 +1010,20 @@
         text += `• ${c.title} (${c.operator}) - R$ ${c.price.toFixed(2)}\n`;
       });
       text += `\n*Total:* R$ ${total.toFixed(2)}`;
+
+      purchaseIntentions.unshift({
+        id: 'intent-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6),
+        buyer: 'Consulta via WhatsApp (Álbum)',
+        date: new Date().toLocaleDateString('pt-BR'),
+        items: cartItems.map(c => ({
+          label: `${c.title} (${c.operator})`,
+          cardId: c.id
+        }))
+      });
+      localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
+      renderIntentionsList();
+      renderCatalog();
+
       window.open(`https://api.whatsapp.com/send?phone=5519991203110&text=${encodeURIComponent(text)}`, '_blank');
     }
 
@@ -1042,24 +1041,30 @@
       const parsed = [];
       for (let line of lines) {
         if (/^ol[aá]!|^gostaria de verificar|^total:/i.test(line)) continue;
-        let clean = line.replace(/^[•\-*]+\s*/, '').trim();
+        let clean = line.replace(/^[•\-*\s]+/, '').trim();
         if (!clean) continue;
 
-        let titlePart = clean;
-        let opPart = '';
         const priceMatch = clean.match(/\s*-\s*R\$\s*[\d.,]+\s*$/i);
         if (priceMatch) clean = clean.slice(0, priceMatch.index).trim();
 
+        let titlePart = clean;
+        let opPart = '';
         const opMatch = clean.match(/\(([^()]+)\)\s*$/);
         if (opMatch) {
           opPart = opMatch[1].trim();
           titlePart = clean.slice(0, opMatch.index).trim();
         }
+        titlePart = titlePart.replace(/^[•\-*\s]+/, '').trim();
 
         const normTitle = normalizeText(titlePart);
         const normOp = normalizeText(opPart);
         const found = cards.find(c => {
-          const sameTitle = normalizeText(c.title) === normTitle || normalizeText(c.title).includes(normTitle) || (normTitle.length > 4 && normTitle.includes(normalizeText(c.title)));
+          const allText = Object.values(c).filter(v => typeof v === 'string').join(' ');
+          const cardBlob = normalizeText(allText);
+          const sameTitle = normalizeText(c.title) === normTitle
+            || normalizeText(c.title).includes(normTitle)
+            || (normTitle.length > 4 && normTitle.includes(normalizeText(c.title)))
+            || (normTitle.length > 3 && cardBlob.includes(normTitle));
           const sameOp = !normOp || matchOperator(c.operator, opPart);
           return sameTitle && sameOp;
         });
@@ -1396,7 +1401,6 @@
       updateMissingPhotoCount();
     }
 
-    // EXPORTAR JS
     function openExportModal() {
       const container = document.getElementById('export-checkboxes-container');
       const searchInp = document.getElementById('export-search-input');
@@ -1490,7 +1494,6 @@
       alert('Marque pelo menos uma operadora ou digite o nome exato dela (ex: CTBC) para baixar.');
     }
 
-    // VINCULADOR RÁPIDO
     function openLinkerModal() {
       populateOperatorSelect();
       if (selectedOp !== 'Todos') {
