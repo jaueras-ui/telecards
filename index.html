@@ -79,7 +79,7 @@
       <div class="flex items-center gap-3.5">
         <div class="relative flex-shrink-0">
           <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-brand-accent shadow-lg bg-brand-card flex items-center justify-center"><img src="logo.jpg" alt="Logo Paz.e.Bem" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
-          <span id="bastidores-dot-trigger" class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();" title="Acesso aos Bastidores"></span>
+          <span id="bastidores-dot-trigger" class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer" onclick="handleBastidoresTap(event);" title="Acesso aos Bastidores"></span>
         </div>
         <span class="text-2xl font-black tracking-tight text-white leading-none">Tele<span class="text-brand-accent">Cards</span></span>
       </div>
@@ -105,12 +105,12 @@
         <div class="relative w-80 h-52 sm:w-96 sm:h-60 cursor-pointer" onclick="toggleCardFlip()" title="Clique para alternar o cartão">
           <div class="absolute inset-0 bg-gradient-to-br from-slate-900 via-stone-900 to-amber-950 rounded-2xl p-5 shadow-2xl card-stack-back border border-amber-500/30 flex flex-col justify-between">
             <div class="flex justify-between items-center">
-              <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">Paz.e.Bem</span>
+              <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none" onclick="handleBastidoresTap(event);">Paz.e.Bem</span>
               <span class="text-[10px] bg-amber-500/20 px-2.5 py-1 rounded-full text-amber-300 font-extrabold uppercase">JAUERAS</span>
             </div>
             <div class="my-auto flex items-center justify-between px-2">
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50"><img src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover" onerror="this.src='minha_foto.png'"></div>
-              <span class="text-xl font-black text-amber-300 select-none" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
+              <span class="text-xl font-black text-amber-300 select-none" onclick="handleBastidoresTap(event);" title="Acesso aos Bastidores">◇ Paz.e.Bem ◇</span>
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50"><img src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
             </div>
             <div class="flex justify-center items-center border-t border-amber-500/20 pt-2.5"><span class="text-xs font-bold text-amber-100 tracking-wide">Boas compras e um abraço fraterno!</span></div>
@@ -123,7 +123,7 @@
             </div>
             <div class="my-auto flex items-center justify-between px-2 relative z-10">
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50"><img src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
-              <span class="text-xl font-black text-amber-200 select-none" onclick="handleBastidoresTap(event);" ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
+              <span class="text-xl font-black text-amber-200 select-none" onclick="handleBastidoresTap(event);" title="Acesso aos Bastidores">◇ Paz.e.Bem ◇</span>
               <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50"><img src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover" onerror="this.src='minha_foto.png'"></div>
             </div>
             <div class="flex justify-between items-end border-t border-amber-300/40 pt-2.5 relative z-10">
@@ -410,17 +410,9 @@
       return result;
     }
 
-    let lastBastidoresTapTime = 0;
-
     function handleBastidoresTap(event) {
       if (event) event.stopPropagation();
-      const now = Date.now();
-      if (now - lastBastidoresTapTime < 550) {
-        lastBastidoresTapTime = 0;
-        openBastidoresPasswordModal();
-      } else {
-        lastBastidoresTapTime = now;
-      }
+      openBastidoresPasswordModal();
     }
 
     function openBastidoresPasswordModal() {
