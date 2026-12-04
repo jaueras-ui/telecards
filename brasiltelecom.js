@@ -1,7 +1,7 @@
-[
+window.brasiltelecomData = [
   {
     "id": "custom-1794967664745",
-    "title": "Propaganda - AV64 - TUP Perto de você - 1",
+    "title": "Propaganda - TUP Perto de você - 1",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO4-AV64",
     "operator": "Brasil Telecom",
@@ -11,7 +11,7 @@
   },
   {
     "id": "custom-1794968878110",
-    "title": "Propaganda - AV65 - Cartao de 8,73",
+    "title": "Propaganda - Cartao de 8,73",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO4-AV65",
     "operator": "Brasil Telecom",
@@ -21,7 +21,7 @@
   },
   {
     "id": "custom-1794969153976",
-    "title": "Propaganda - AV65 - Cartao de 8,73",
+    "title": "Propaganda - Cartao de 8,73",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO4-AV65",
     "operator": "Brasil Telecom",
@@ -31,7 +31,7 @@
   },
   {
     "id": "custom-1794967664745",
-    "title": "Propaganda - AV64 - TUP Perto de você - 1",
+    "title": "Propaganda - TUP Perto de você - 1",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO4-AV64",
     "operator": "Brasil Telecom",
@@ -41,7 +41,7 @@
   },
   {
     "id": "custom-1794968878110",
-    "title": "Propaganda - AV65 - Cartao de 8,73",
+    "title": "Propaganda - Cartao de 8,73",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO4-AV65",
     "operator": "Brasil Telecom",
@@ -51,7 +51,7 @@
   },
   {
     "id": "custom-1794969153976",
-    "title": "Propaganda - AV65 - Cartao de 8,73",
+    "title": "Propaganda - Cartao de 8,73",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO4-AV65",
     "operator": "Brasil Telecom",
@@ -1631,7 +1631,7 @@
   },
   {
     "id": "1000-BT-PRO-AV01",
-    "title": "Propaganda - AV01 - Dia internacional da mulher",
+    "title": "Propaganda - AV01",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV01",
     "operator": "Brasil Telecom",
@@ -1641,7 +1641,7 @@
   },
   {
     "id": "1000-BT-PRO-AV02",
-    "title": "Propaganda - AV02 - 12 de maio - Dia dos namorados",
+    "title": "Propaganda - AV02",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV02",
     "operator": "Brasil Telecom",
@@ -1651,7 +1651,7 @@
   },
   {
     "id": "1000-BT-PRO-AV03",
-    "title": "Propaganda - AV03 - 8 de marco - Dia internacional da Mulher",
+    "title": "Propaganda - AV03",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV03",
     "operator": "Brasil Telecom",
@@ -1661,7 +1661,7 @@
   },
   {
     "id": "1000-BT-PRO-AV04",
-    "title": "Propaganda - AV04 - 8 de marco - Dia internacional da Mulher",
+    "title": "Propaganda - AV04",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV04",
     "operator": "Brasil Telecom",
@@ -1671,7 +1671,7 @@
   },
   {
     "id": "1000-BT-PRO-AV05",
-    "title": "Propaganda - AV05 - Outono 2",
+    "title": "Propaganda - AV05",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV05",
     "operator": "Brasil Telecom",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "1000-BT-PRO-AV06",
-    "title": "Propaganda - AV06 - Feliz Pascoa",
+    "title": "Propaganda - AV06",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV06",
     "operator": "Brasil Telecom",
@@ -1691,7 +1691,7 @@
   },
   {
     "id": "1000-BT-PRO-AV07",
-    "title": "Propaganda - AV07 - Correios - Selos II",
+    "title": "Propaganda - AV07",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV07",
     "operator": "Brasil Telecom",
@@ -1701,7 +1701,7 @@
   },
   {
     "id": "1000-BT-PRO-AV08",
-    "title": "Propaganda - AV08 - ARI 1935",
+    "title": "Propaganda - AV08",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV08",
     "operator": "Brasil Telecom",
@@ -1711,7 +1711,7 @@
   },
   {
     "id": "1000-BT-PRO-AV09",
-    "title": "Propaganda - AV09 - Leoa - Homenagem ao Dia das Maes",
+    "title": "Propaganda - AV09",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV09",
     "operator": "Brasil Telecom",
@@ -1721,7 +1721,7 @@
   },
   {
     "id": "1000-BT-PRO-AV10",
-    "title": "Propaganda - AV10 - 13ª Raly dos Sertoes",
+    "title": "Propaganda - AV10",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV10",
     "operator": "Brasil Telecom",
@@ -1731,7 +1731,7 @@
   },
   {
     "id": "1000-BT-PRO-AV11",
-    "title": "Propaganda - AV11 - Balneario Pinhal",
+    "title": "Propaganda - AV11",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV11",
     "operator": "Brasil Telecom",
@@ -1741,7 +1741,7 @@
   },
   {
     "id": "1000-BT-PRO-AV12",
-    "title": "Propaganda - AV12 - Cidade: Turucu",
+    "title": "Propaganda - AV12",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV12",
     "operator": "Brasil Telecom",
@@ -1751,7 +1751,7 @@
   },
   {
     "id": "1000-BT-PRO-AV13",
-    "title": "Propaganda - AV13 - Expo\\Maringa - 2004",
+    "title": "Propaganda - AV13",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV13",
     "operator": "Brasil Telecom",
@@ -1761,7 +1761,7 @@
   },
   {
     "id": "1000-BT-PRO-AV14",
-    "title": "Propaganda - AV14 - Copavel 2004",
+    "title": "Propaganda - AV14",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV14",
     "operator": "Brasil Telecom",
@@ -1771,7 +1771,7 @@
   },
   {
     "id": "1000-BT-PRO-AV15",
-    "title": "Propaganda - AV15 - Santa Paulina",
+    "title": "Propaganda - AV15",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV15",
     "operator": "Brasil Telecom",
@@ -1781,7 +1781,7 @@
   },
   {
     "id": "1000-BT-PRO-AV16",
-    "title": "Propaganda - AV16 - Buraco do Padre",
+    "title": "Propaganda - AV16",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV16",
     "operator": "Brasil Telecom",
@@ -1791,7 +1791,7 @@
   },
   {
     "id": "1000-BT-PRO-AV17",
-    "title": "Propaganda - AV17 - Cartao Maranhao",
+    "title": "Propaganda - AV17",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV17",
     "operator": "Brasil Telecom",
@@ -1801,7 +1801,7 @@
   },
   {
     "id": "1000-BT-PRO-AV18",
-    "title": "Propaganda - AV18 - 150a do Arquivo Publico",
+    "title": "Propaganda - AV18",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV18",
     "operator": "Brasil Telecom",
@@ -1811,7 +1811,7 @@
   },
   {
     "id": "1000-BT-PRO-AV19",
-    "title": "Propaganda - AV19 - Aniversario - SEAB",
+    "title": "Propaganda - AV19",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV19",
     "operator": "Brasil Telecom",
@@ -1821,7 +1821,7 @@
   },
   {
     "id": "1000-BT-PRO-AV20",
-    "title": "Propaganda - AV20 - 3 BMP e sua banda",
+    "title": "Propaganda - AV20",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV20",
     "operator": "Brasil Telecom",
@@ -1831,7 +1831,7 @@
   },
   {
     "id": "1000-BT-PRO-AV21",
-    "title": "Propaganda - AV21 - Expovest",
+    "title": "Propaganda - AV21",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV21",
     "operator": "Brasil Telecom",
@@ -1841,7 +1841,7 @@
   },
   {
     "id": "1000-BT-PRO-AV22",
-    "title": "Propaganda - AV22 - Brifgada Militar",
+    "title": "Propaganda - AV22",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV22",
     "operator": "Brasil Telecom",
@@ -1851,7 +1851,7 @@
   },
   {
     "id": "1000-BT-PRO-AV23",
-    "title": "Propaganda - AV23 - 25a da Brinque da Rendecao",
+    "title": "Propaganda - AV23",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV23",
     "operator": "Brasil Telecom",
@@ -1861,7 +1861,7 @@
   },
   {
     "id": "1000-BT-PRO-AV24",
-    "title": "Propaganda - AV24 - 33º Festiva do Folclore - RS",
+    "title": "Propaganda - AV24",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV24",
     "operator": "Brasil Telecom",
@@ -1871,7 +1871,7 @@
   },
   {
     "id": "1000-BT-PRO-AV25",
-    "title": "Propaganda - AV25 - Disque Amizade",
+    "title": "Propaganda - AV25",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV25",
     "operator": "Brasil Telecom",
@@ -1881,7 +1881,7 @@
   },
   {
     "id": "1000-BT-PRO-AV26",
-    "title": "Propaganda - AV26 - Multipalco",
+    "title": "Propaganda - AV26",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV26",
     "operator": "Brasil Telecom",
@@ -1891,7 +1891,7 @@
   },
   {
     "id": "1000-BT-PRO-AV27",
-    "title": "Propaganda - AV27 - Alo Sorte",
+    "title": "Propaganda - AV27",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV27",
     "operator": "Brasil Telecom",
@@ -1901,7 +1901,7 @@
   },
   {
     "id": "1000-BT-PRO-AV28",
-    "title": "Propaganda - AV28 - Papai Noel e o 14",
+    "title": "Propaganda - AV28",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV28",
     "operator": "Brasil Telecom",
@@ -1911,7 +1911,7 @@
   },
   {
     "id": "1000-BT-PRO-AV29",
-    "title": "Propaganda - AV29 - Grupo 14",
+    "title": "Propaganda - AV29",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV29",
     "operator": "Brasil Telecom",
@@ -1921,7 +1921,7 @@
   },
   {
     "id": "1000-BT-PRO-AV30",
-    "title": "Propaganda - AV30 - Cevam",
+    "title": "Propaganda - AV30",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV30",
     "operator": "Brasil Telecom",
@@ -1931,7 +1931,7 @@
   },
   {
     "id": "1000-BT-PRO-AV31",
-    "title": "Propaganda - AV31 - Pula-pula - cartao mais",
+    "title": "Propaganda - AV31",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV31",
     "operator": "Brasil Telecom",
@@ -1941,7 +1941,7 @@
   },
   {
     "id": "1000-BT-PRO-AV32",
-    "title": "Propaganda - AV32 - 14 beijo",
+    "title": "Propaganda - AV32",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV32",
     "operator": "Brasil Telecom",
@@ -1951,7 +1951,7 @@
   },
   {
     "id": "1000-BT-PRO-AV33",
-    "title": "Propaganda - AV33 - cartao VC 40",
+    "title": "Propaganda - AV33",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV33",
     "operator": "Brasil Telecom",
@@ -1961,7 +1961,7 @@
   },
   {
     "id": "1000-BT-PRO-AV34",
-    "title": "Propaganda - AV34 - cartao VC 40",
+    "title": "Propaganda - AV34",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV34",
     "operator": "Brasil Telecom",
@@ -1971,7 +1971,7 @@
   },
   {
     "id": "1000-BT-PRO-AV35",
-    "title": "Propaganda - AV35 - DST AIDS",
+    "title": "Propaganda - AV35",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV35",
     "operator": "Brasil Telecom",
@@ -1981,7 +1981,7 @@
   },
   {
     "id": "1000-BT-PRO-AV36",
-    "title": "Propaganda - AV36 - On The Road",
+    "title": "Propaganda - AV36",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV36",
     "operator": "Brasil Telecom",
@@ -1991,7 +1991,7 @@
   },
   {
     "id": "1000-BT-PRO-AV37",
-    "title": "Propaganda - AV37 - Cruzada anti drogas",
+    "title": "Propaganda - AV37",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV37",
     "operator": "Brasil Telecom",
@@ -2001,7 +2001,7 @@
   },
   {
     "id": "1000-BT-PRO-AV38",
-    "title": "Propaganda - AV38 - Teleton - AACD",
+    "title": "Propaganda - AV38",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV38",
     "operator": "Brasil Telecom",
@@ -2011,7 +2011,7 @@
   },
   {
     "id": "1000-BT-PRO-AV39",
-    "title": "Propaganda - AV39 - Uso TUP - Capilaridade",
+    "title": "Propaganda - AV39",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV39",
     "operator": "Brasil Telecom",
@@ -2021,7 +2021,7 @@
   },
   {
     "id": "1000-BT-PRO-AV40",
-    "title": "Propaganda - AV40 - Rede de conversas",
+    "title": "Propaganda - AV40",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV40",
     "operator": "Brasil Telecom",
@@ -2031,7 +2031,7 @@
   },
   {
     "id": "1000-BT-PRO-AV41",
-    "title": "Propaganda - AV41 - Cartao de reembolso",
+    "title": "Propaganda - AV41",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV41",
     "operator": "Brasil Telecom",
@@ -2041,7 +2041,7 @@
   },
   {
     "id": "1000-BT-PRO-AV42",
-    "title": "Propaganda - AV42 - Policia Rod Federal",
+    "title": "Propaganda - AV42",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV42",
     "operator": "Brasil Telecom",
@@ -2051,7 +2051,7 @@
   },
   {
     "id": "1000-BT-PRO-AV43",
-    "title": "Propaganda - AV43 - Cidade: Ilopolis",
+    "title": "Propaganda - AV43",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV43",
     "operator": "Brasil Telecom",
@@ -2061,7 +2061,7 @@
   },
   {
     "id": "1000-BT-PRO-AV44",
-    "title": "Propaganda - AV44 - Cartao Tchau saudade",
+    "title": "Propaganda - AV44",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV44",
     "operator": "Brasil Telecom",
@@ -2071,7 +2071,7 @@
   },
   {
     "id": "1000-BT-PRO-AV45",
-    "title": "Propaganda - AV45 - Cartao Alo 2",
+    "title": "Propaganda - AV45",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV45",
     "operator": "Brasil Telecom",
@@ -2081,7 +2081,7 @@
   },
   {
     "id": "1000-BT-PRO-AV46",
-    "title": "Propaganda - AV46 - Cartao Alo",
+    "title": "Propaganda - AV46",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV46",
     "operator": "Brasil Telecom",
@@ -2091,7 +2091,7 @@
   },
   {
     "id": "1000-BT-PRO-AV47",
-    "title": "Propaganda - AV47 - Cartao: Vale de face 2",
+    "title": "Propaganda - AV47",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV47",
     "operator": "Brasil Telecom",
@@ -2101,7 +2101,7 @@
   },
   {
     "id": "1000-BT-PRO-AV48",
-    "title": "Propaganda - AV48 - Bonus de 75c",
+    "title": "Propaganda - AV48",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV48",
     "operator": "Brasil Telecom",
@@ -2111,7 +2111,7 @@
   },
   {
     "id": "1000-BT-PRO-AV49",
-    "title": "Propaganda - AV49 - Fale mais",
+    "title": "Propaganda - AV49",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV49",
     "operator": "Brasil Telecom",
@@ -2121,7 +2121,7 @@
   },
   {
     "id": "1000-BT-PRO-AV50",
-    "title": "Propaganda - AV50 - Use o 14",
+    "title": "Propaganda - AV50",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV50",
     "operator": "Brasil Telecom",
@@ -2131,7 +2131,7 @@
   },
   {
     "id": "1000-BT-PRO-AV51",
-    "title": "Propaganda - AV51 - LigMix",
+    "title": "Propaganda - AV51",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV51",
     "operator": "Brasil Telecom",
@@ -2141,7 +2141,7 @@
   },
   {
     "id": "1000-BT-PRO-AV52",
-    "title": "Propaganda - AV52 - Correios? Fome zero",
+    "title": "Propaganda - AV52",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV52",
     "operator": "Brasil Telecom",
@@ -2151,7 +2151,7 @@
   },
   {
     "id": "1000-BT-PRO1-INC.03",
-    "title": "Propaganda - INC03 - 8 de marco - Dia internacional da Mulher",
+    "title": "Propaganda - INC.03",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO1-INC.03",
     "operator": "Brasil Telecom",
@@ -2161,7 +2161,7 @@
   },
   {
     "id": "1000-BT-PRO-AV54",
-    "title": "Propaganda - AV54 - Cartao de 40m",
+    "title": "Propaganda - AV54",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV54",
     "operator": "Brasil Telecom",
@@ -2171,7 +2171,7 @@
   },
   {
     "id": "1000-BT-PRO-AV55",
-    "title": "Propaganda - AV55 - Cartao de 80m",
+    "title": "Propaganda - AV55",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV55",
     "operator": "Brasil Telecom",
@@ -2181,7 +2181,7 @@
   },
   {
     "id": "1000-BT-PRO-AV56",
-    "title": "Propaganda - AV56 - Incentivo a 75C",
+    "title": "Propaganda - AV56",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV56",
     "operator": "Brasil Telecom",
@@ -2191,7 +2191,7 @@
   },
   {
     "id": "1000-BT-PRO-AV57",
-    "title": "Propaganda - AV57 - Valorize o seu tempo",
+    "title": "Propaganda - AV57",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV57",
     "operator": "Brasil Telecom",
@@ -2201,7 +2201,7 @@
   },
   {
     "id": "1000-BT-PRO2-INC.03",
-    "title": "Propaganda - INC03 - 8 de marco - Dia internacional da Mulher",
+    "title": "Propaganda - INC.03",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO2-INC.03",
     "operator": "Brasil Telecom",
@@ -2211,7 +2211,7 @@
   },
   {
     "id": "1000-BT-PRO-AV59",
-    "title": "Propaganda - AV59 - Orelhao e bone",
+    "title": "Propaganda - AV59",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV59",
     "operator": "Brasil Telecom",
@@ -2221,7 +2221,7 @@
   },
   {
     "id": "1000-BT-PRO-AV60",
-    "title": "Propaganda - AV60 - De mais tempo aos seus minutos",
+    "title": "Propaganda - AV60",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV60",
     "operator": "Brasil Telecom",
@@ -2231,7 +2231,7 @@
   },
   {
     "id": "1000-BT-PRO-AV60A",
-    "title": "Propaganda - AV60A - De mais tempo aos seus minutos",
+    "title": "Propaganda - AV60A",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV60A",
     "operator": "Brasil Telecom",
@@ -2241,7 +2241,7 @@
   },
   {
     "id": "1000-BT-PRO3-INC.06",
-    "title": "Propaganda - INC06 - Feliz Pascoa",
+    "title": "Propaganda - INC.06",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO3-INC.06",
     "operator": "Brasil Telecom",
@@ -2251,7 +2251,7 @@
   },
   {
     "id": "1000-BT-PRO-AV62",
-    "title": "Propaganda - AV62 - 8 jeitos de mudar o mundo",
+    "title": "Propaganda - AV62",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO-AV62",
     "operator": "Brasil Telecom",
@@ -2261,7 +2261,7 @@
   },
   {
     "id": "1000-BT-PRO4-INC.09",
-    "title": "Propaganda - INC09 - Leoa - Homenagem ao Dia das Maes",
+    "title": "Propaganda - INC.09",
     "serie": "Propaganda",
     "ref": "1000-BT-PRO4-INC.09",
     "operator": "Brasil Telecom",
@@ -2269,4 +2269,4 @@
     "image": "fotos/brasil_telecom/1000-BT-063.jpg",
     "type": "Avulso"
   }
-]
+];
