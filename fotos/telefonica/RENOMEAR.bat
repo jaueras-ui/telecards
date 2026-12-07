@@ -1,20 +1,26 @@
 @echo off
-chcp 65001 > nul
 setlocal enabledelayedexpansion
-cd /d "%~dp0"
 
-for %%f in (*AV*.jpg) do (
-    set "nome=%%f"
-    REM Substitui padroes como AV01 por AV.01, AV02 por AV.02, etc.
-    for /L %%i in (0,1,9) do (
-        for /L %%j in (0,1,9) do (
-            set "nome=!nome:AV%%i%%j=AV.%%i%%j!"
-        )
+set "PASTA_ORIGEM=C:\Caminho\Da\Pasta\Origem"
+set "PASTA_DESTINO=C:\Caminho\Da\Pasta\Destino"
+set "LISTA=C:\Caminho\Da\Pasta\nomes.txt"
+
+if not exist "%PASTA_DESTINO%" mkdir "%PASTA_DESTINO%"
+
+set /a idx=0
+for %%F in ("%PASTA_ORIGEM%\*.jpg" "%PASTA_ORIGEM%\*.png" "%PASTA_ORIGEM%\*.webp") do (
+    set /a idx+=1
+    set "NOVO_NOME="
+    for /f "usebackq delims=" %%L in ("%LISTA%") do (
+        set /a linha+=1
+        if !linha! equ !idx! set "NOVO_NOME=%%L"
     )
-    if not "%%f"=="!nome!" (
-        ren "%%f" "!nome!"
+    set "linha=0"
+    if defined NOVO_NOME (
+        copy /Y "%%F" "%PASTA_DESTINO%\!NOVO_NOME!%%~xF" >nul
+        echo OK: "%%~nxF" -^> "!NOVO_NOME!%%~xF"
     )
 )
 
-echo Renomeacao em massa concluida com sucesso!
+echo Concluido!
 pause
