@@ -1,4 +1,4 @@
-window.telebrasData = [
+window.telemarData = [
 {"id": "001-TMAR-TMAR-AV.01", "title": "Propaganda - AV.01", "serie": "Propaganda", "ref": "001-TMAR-TMAR-AV.01", "operator": "TELEMAR", "price": 0.75, "image": "fotos//001-TMAR-TMAR-AV.01.jpg", "type": "Completa"},
 
 {"id": "001-TMAR-TMAR-AV.02", "title": "Propaganda - AV.02", "serie": "Propaganda", "ref": "001-TMAR-TMAR-AV.02", "operator": "TELEMAR", "price": 0.75, "image": "fotos//001-TMAR-TMAR-AV.02.jpg", "type": "Completa"},
