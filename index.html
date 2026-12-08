@@ -39,18 +39,10 @@
       padding-bottom: 72px;
     }
 
-    .scroll-dupla-flutuante {
+    .btn-scroll-foto {
       position: fixed !important;
       bottom: 24px !important;
-      right: 24px !important;
       z-index: 99999 !important;
-      display: flex !important;
-      flex-direction: row !important;
-      align-items: center !important;
-      gap: 10px !important;
-    }
-
-    .btn-scroll-foto {
       display: flex !important;
       flex-direction: column !important;
       align-items: center !important;
@@ -65,6 +57,16 @@
       box-shadow: 0 6px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(251, 191, 36, 0.45) !important;
       transition: transform 0.25s ease, box-shadow 0.25s ease !important;
       color: #ffffff !important;
+    }
+
+    .btn-scroll-esq {
+      left: 24px !important;
+      right: auto !important;
+    }
+
+    .btn-scroll-dir {
+      right: 24px !important;
+      left: auto !important;
     }
 
     .btn-scroll-foto:hover {
@@ -338,29 +340,27 @@
 </head>
 
 <body class="min-h-screen flex flex-col">
-  <div class="scroll-dupla-flutuante">
-    <button id="btnVoltarTopo" type="button" onclick="voltarAoTopo()" title="Voltar ao topo (para cima)"
-      class="btn-scroll-foto">
-      <div class="relative">
-        <div class="btn-avatar-wrapper">
-          <img src="eu_baixinho.jpg" alt="Voltar ao Topo" class="btn-avatar-img" onerror="this.src='minha_foto.jpg'">
-        </div>
-        <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-up"></i></div>
+  <button id="btnVoltarTopo" type="button" onclick="voltarAoTopo()" title="Voltar ao topo (para cima)"
+    class="btn-scroll-foto btn-scroll-esq">
+    <div class="relative">
+      <div class="btn-avatar-wrapper">
+        <img src="eu_baixinho.jpg" alt="Voltar ao Topo" class="btn-avatar-img" onerror="this.src='minha_foto.jpg'">
       </div>
-      <span class="btn-scroll-label">(para cima)</span>
-    </button>
+      <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-up"></i></div>
+    </div>
+    <span class="btn-scroll-label">(para cima)</span>
+  </button>
 
-    <button id="btnIrBaixo" type="button" onclick="irParaBaixo()" title="Ir para baixo (para baixo)"
-      class="btn-scroll-foto">
-      <div class="relative">
-        <div class="btn-avatar-wrapper">
-          <img src="minha_foto.jpg" alt="Ir para Baixo" class="btn-avatar-img" onerror="this.src='eu_baixinho.jpg'">
-        </div>
-        <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-down"></i></div>
+  <button id="btnIrBaixo" type="button" onclick="irParaBaixo()" title="Ir para baixo (para baixo)"
+    class="btn-scroll-foto btn-scroll-dir">
+    <div class="relative">
+      <div class="btn-avatar-wrapper">
+        <img src="minha_foto.jpg" alt="Ir para Baixo" class="btn-avatar-img" onerror="this.src='eu_baixinho.jpg'">
       </div>
-      <span class="btn-scroll-label">(para baixo)</span>
-    </button>
-  </div>
+      <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-down"></i></div>
+    </div>
+    <span class="btn-scroll-label">(para baixo)</span>
+  </button>
 
   <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border">
     <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between shadow-sm">
