@@ -36,41 +36,51 @@
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      padding-bottom: 60px;
+      padding-bottom: 72px;
     }
 
-    #btnVoltarTopo {
-      display: flex !important;
+    .scroll-dupla-flutuante {
       position: fixed !important;
-      bottom: 35px !important;
-      right: 35px !important;
+      bottom: 24px !important;
+      right: 24px !important;
       z-index: 99999 !important;
-      width: 65px !important;
-      height: 65px !important;
-      background: linear-gradient(135deg, #047857 0%, #064e3b 100%) !important;
-      border: 3px solid #fbbf24 !important;
-      border-radius: 50% !important;
-      cursor: pointer !important;
-      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(251, 191, 36, 0.5) !important;
-      transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 10px !important;
+    }
+
+    .btn-scroll-foto {
+      display: flex !important;
+      flex-direction: column !important;
       align-items: center !important;
       justify-content: center !important;
-      padding: 0 !important;
+      gap: 3px !important;
+      width: 78px !important;
+      padding: 6px 6px 5px 6px !important;
+      background: linear-gradient(135deg, #047857 0%, #064e3b 100%) !important;
+      border: 2.5px solid #fbbf24 !important;
+      border-radius: 18px !important;
+      cursor: pointer !important;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(251, 191, 36, 0.45) !important;
+      transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+      color: #ffffff !important;
     }
 
-    #btnVoltarTopo:hover {
-      transform: scale(1.12) !important;
+    .btn-scroll-foto:hover {
+      transform: scale(1.08) !important;
     }
 
     .btn-avatar-wrapper {
-      width: 100%;
-      height: 100%;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       overflow: hidden;
       position: relative;
       display: flex;
       align-items: center;
       justify-content: center;
+      border: 1.5px solid rgba(255, 255, 255, 0.7);
     }
 
     .btn-avatar-img {
@@ -81,19 +91,28 @@
 
     .btn-arrow-badge {
       position: absolute !important;
-      top: -2px !important;
-      right: -2px !important;
-      width: 24px !important;
-      height: 24px;
+      top: -3px !important;
+      right: -12px !important;
+      width: 22px !important;
+      height: 22px;
       background-color: #25d366 !important;
       color: #ffffff !important;
-      border: 2.5px solid #0a0a0f !important;
+      border: 2px solid #0a0a0f !important;
       border-radius: 50% !important;
       display: flex !important;
       align-items: center !important;
       justify-content: center !important;
-      font-size: 11px !important;
+      font-size: 10px !important;
       font-weight: 900 !important;
+    }
+
+    .btn-scroll-label {
+      font-size: 9.5px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #fde68a;
+      text-align: center;
+      white-space: nowrap;
     }
 
     .card-stack-visitor {
@@ -319,11 +338,29 @@
 </head>
 
 <body class="min-h-screen flex flex-col">
-  <button id="btnVoltarTopo" type="button" onclick="voltarAoTopo()" title="Voltar ao topo">
-    <div class="btn-avatar-wrapper"><img src="eu_baixinho.jpg" alt="Voltar ao Topo" class="btn-avatar-img"
-        onerror="this.src='minha_foto.jpg'"></div>
-    <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-up"></i></div>
-  </button>
+  <div class="scroll-dupla-flutuante">
+    <button id="btnVoltarTopo" type="button" onclick="voltarAoTopo()" title="Voltar ao topo (para cima)"
+      class="btn-scroll-foto">
+      <div class="relative">
+        <div class="btn-avatar-wrapper">
+          <img src="eu_baixinho.jpg" alt="Voltar ao Topo" class="btn-avatar-img" onerror="this.src='minha_foto.jpg'">
+        </div>
+        <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-up"></i></div>
+      </div>
+      <span class="btn-scroll-label">(para cima)</span>
+    </button>
+
+    <button id="btnIrBaixo" type="button" onclick="irParaBaixo()" title="Ir para baixo (para baixo)"
+      class="btn-scroll-foto">
+      <div class="relative">
+        <div class="btn-avatar-wrapper">
+          <img src="minha_foto.jpg" alt="Ir para Baixo" class="btn-avatar-img" onerror="this.src='eu_baixinho.jpg'">
+        </div>
+        <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-down"></i></div>
+      </div>
+      <span class="btn-scroll-label">(para baixo)</span>
+    </button>
+  </div>
 
   <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border">
     <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between shadow-sm">
@@ -544,7 +581,7 @@
           Foto</button>
       </div>
     </div>
-    <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"></div>
+    <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4"></div>
   </main>
 
   <div id="bastidores-auth-modal"
@@ -558,8 +595,14 @@
       <form onsubmit="verifyBastidoresPassword(event)" class="space-y-4">
         <div>
           <label class="text-[11px] font-bold text-slate-400 block mb-1">Senha de Acesso</label>
-          <input type="password" id="bastidores-password-input" required autocomplete="current-password"
-            class="w-full px-3 py-2.5 bg-brand-dark border border-brand-border rounded-xl text-white text-sm outline-none focus:border-amber-400">
+          <div class="relative flex items-center">
+            <input type="password" id="bastidores-password-input" required autocomplete="current-password"
+              class="w-full pl-3 pr-10 py-2.5 bg-brand-dark border border-brand-border rounded-xl text-white text-sm outline-none focus:border-amber-400">
+            <button type="button" onclick="toggleBastidoresPasswordVisibility()" title="Mostrar ou ocultar senha"
+              class="absolute right-2.5 text-slate-400 hover:text-amber-300 p-1">
+              <i id="bastidores-eye-icon" class="fa-solid fa-eye text-sm"></i>
+            </button>
+          </div>
         </div>
         <p id="bastidores-auth-error" class="text-xs text-rose-400 font-semibold hidden">Senha incorreta. Tente
           novamente.</p>
@@ -852,11 +895,31 @@
       }
     }
 
+    function toggleBastidoresPasswordVisibility() {
+      const inp = document.getElementById('bastidores-password-input');
+      const icon = document.getElementById('bastidores-eye-icon');
+      if (!inp) return;
+      const show = inp.type === 'password';
+      inp.type = show ? 'text' : 'password';
+      if (icon) {
+        icon.classList.toggle('fa-eye', !show);
+        icon.classList.toggle('fa-eye-slash', show);
+      }
+    }
+
     function openBastidoresPasswordModal() {
       const errEl = document.getElementById('bastidores-auth-error');
       const inp = document.getElementById('bastidores-password-input');
+      const icon = document.getElementById('bastidores-eye-icon');
       if (errEl) errEl.classList.add('hidden');
-      if (inp) inp.value = '';
+      if (inp) {
+        inp.value = '';
+        inp.type = 'password';
+      }
+      if (icon) {
+        icon.classList.add('fa-eye');
+        icon.classList.remove('fa-eye-slash');
+      }
       const m = document.getElementById('bastidores-auth-modal');
       if (!m) return;
       m.classList.remove('hidden');
@@ -944,7 +1007,8 @@
         if (externalCards.some(existing => existing.id === cardId)) return;
         let price = parseFloat(item.price) || 2.00;
         let opFolder = getOperatorFolder(op);
-        let img = item.image ? item.image.replace(/^fotos\/+/, `fotos/${opFolder}/`) : `fotos/${opFolder}/${ref}.jpg`; externalCards.push({ id: cardId, title, serie: item.serie || '', ref, operator: op, price, image: img, type: classifyCardType(title) });
+        let img = item.image ? item.image.replace(/^fotos\/+/, `fotos/${opFolder}/`) : `fotos/${opFolder}/${ref}.jpg`;
+        externalCards.push({ id: cardId, title, serie: item.serie || '', ref, operator: op, price, image: img, type: classifyCardType(title) });
       });
     }
 
@@ -989,6 +1053,8 @@
     else window.addEventListener('DOMContentLoaded', initTeleCards);
 
     function voltarAoTopo() { window.scrollTo({ top: 0, behavior: "smooth" }); }
+    function irParaBaixo() { window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" }); }
+
     function updateMissingPhotoCount() {
       const count = cards.filter(c => !c.image || c.image.trim() === '' || c.imageHasError).length;
       const badge = document.getElementById('missing-photo-count');

@@ -1,4 +1,4 @@
-// Atualizado para sincronizar com o catalogo TeleCards
+// Atualizado para sincronizar com o catalogo da TeleCards
 window.brasiltelecomData = [
     { "id": "001-BT-TEL-INC.06", "title": "Telefones - INC.06", "serie": "Telefones", "ref": "001-BT-TEL-INC.06", "operator": "Brasil Telecom", "price": 3.00, "image": "fotos//001-BT-TEL-INC.06.jpg", "type": "Completa" },
     { "id": "001-BT-TEL-AV.06", "title": "Telefones - AV.06", "serie": "Telefones", "ref": "001-BT-TEL-AV.06", "operator": "Brasil Telecom", "price": 0.75, "image": "fotos//001-BT-TEL-AV.06.jpg", "type": "Completa" },
