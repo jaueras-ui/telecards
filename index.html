@@ -348,7 +348,22 @@
         <label class="flex items-center gap-2 text-slate-300 font-bold whitespace-nowrap cursor-pointer"><input type="checkbox" id="linker-only-missing" onchange="renderLinkerCardsItems()" class="accent-emerald-500"> Só sem foto</label>
         <span id="linker-cards-count-badge" class="px-2.5 py-1 bg-slate-800 text-slate-300 rounded-full font-bold whitespace-nowrap">0 cartões</span>
       </div>
-      <div id="linker-cards-scroll-container" class="overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-2.5 flex-grow pr-1 content-start"></div>
+      <div id="linker-cards-scroll-container" class="overflow-y-auto grid grid-cols-1 lg:grid-cols-2 gap-4 flex-grow pr-1 content-start">
+        <section id="linker-col-a" class="bg-brand-dark/90 border border-brand-border rounded-2xl p-3.5 flex flex-col min-h-[260px]">
+          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3">
+            <span class="text-xs font-extrabold text-emerald-300 uppercase tracking-wider">A &bull; Fotos Carregadas</span>
+            <span id="linker-loaded-count" class="text-[11px] font-bold text-slate-400">0 fotos</span>
+          </div>
+          <div id="linker-loaded-list" class="space-y-2 overflow-y-auto pr-1 flex-grow"></div>
+        </section>
+        <section id="linker-col-b" class="bg-brand-dark/90 border border-brand-border rounded-2xl p-3.5 flex flex-col min-h-[260px]">
+          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3">
+            <span class="text-xs font-extrabold text-brand-cyan uppercase tracking-wider">B &bull; Fotos Anexadas nas Casinhas</span>
+            <span id="linker-attached-count" class="text-[11px] font-bold text-slate-400">0 cartões</span>
+          </div>
+          <div id="linker-attached-list" class="space-y-2 overflow-y-auto pr-1 flex-grow"></div>
+        </section>
+      </div>
     </div>
   </div>
 
@@ -1155,7 +1170,7 @@
     function handleLinkerFiles(event) {
       const files = Array.from(event.target.files || []); if (files.length === 0) return;
       linkerFiles = files.map(file => ({ name: file.name, url: URL.createObjectURL(file) }));
-      linkerCurrentIndex = 0; event.target.value = ''; updateLinkerPreview();
+      linkerCurrentIndex = 0; event.target.value = ''; updateLinkerPreview(); renderLinkerCardsItems();
     }
     function updateLinkerPreview() {
       const container = document.getElementById('linker-preview-container'), counter = document.getElementById('linker-preview-counter');
@@ -1222,19 +1237,53 @@
       alert(matchedCount > 0 ? `${matchedCount} foto(s) vinculada(s) automaticamente pela referência.` : 'Nenhuma foto da fila bateu com o código/referência dos cartões desta operadora.');
     }
 
+    function selectLinkerPhoto(index) {
+      if (index < 0 || index >= linkerFiles.length) return;
+      linkerCurrentIndex = index;
+      updateLinkerPreview();
+      renderLinkerCardsItems();
+    }
+
     function renderLinkerCardsItems() {
-      const opName = document.getElementById('linker-op-select').value, query = normalizeText(document.getElementById('linker-search-input').value), onlyMissing = document.getElementById('linker-only-missing').checked, container = document.getElementById('linker-cards-scroll-container');
+      const opName = document.getElementById('linker-op-select').value;
+      const query = normalizeText(document.getElementById('linker-search-input').value);
+      const onlyMissing = document.getElementById('linker-only-missing').checked;
+      const loadedContainer = document.getElementById('linker-loaded-list');
+      const attachedContainer = document.getElementById('linker-attached-list');
+      const loadedCountEl = document.getElementById('linker-loaded-count');
+      const attachedCountEl = document.getElementById('linker-attached-count');
+
       let opCards = cards.filter(c => matchOperator(c.operator, opName));
       if (onlyMissing) opCards = opCards.filter(c => !c.image || c.image.trim() === '' || c.imageHasError);
       if (query) opCards = opCards.filter(c => normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query));
+
       document.getElementById('linker-cards-count-badge').innerText = `${opCards.length} cartões`;
-      if (opCards.length === 0) { container.innerHTML = `<div class="text-center py-12 text-slate-500 italic text-xs">Nenhum cartão encontrado com esses filtros.</div>`; return; }
-      container.innerHTML = opCards.map(c => {
-        const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
-        const opFolder = getOperatorFolder(c.operator);
-        const suggestedPath = `fotos/${opFolder}/${c.ref || 'foto'}.JPG`;
-        return `<div class="bg-brand-card p-2.5 rounded-xl border border-brand-border flex items-center justify-between gap-2.5 min-w-0"><div class="flex items-center gap-2.5 overflow-hidden min-w-0"><div class="w-11 h-11 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate min-w-0"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono truncate">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-2.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1 flex-shrink-0"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div>`;
-      }).join('');
+      if (loadedCountEl) loadedCountEl.innerText = `${linkerFiles.length} ${linkerFiles.length === 1 ? 'foto' : 'fotos'}`;
+      if (attachedCountEl) attachedCountEl.innerText = `${opCards.length} ${opCards.length === 1 ? 'cartão' : 'cartões'}`;
+
+      if (loadedContainer) {
+        if (linkerFiles.length === 0) {
+          loadedContainer.innerHTML = `<div class="text-center py-10 text-slate-500 italic text-xs">Nenhuma foto carregada na fila. Clique em "Selecionar Fotos".</div>`;
+        } else {
+          loadedContainer.innerHTML = linkerFiles.map((fileObj, idx) => {
+            const isSelected = idx === linkerCurrentIndex;
+            return `<div onclick="selectLinkerPhoto(${idx})" class="p-2 rounded-xl border cursor-pointer flex items-center justify-between gap-2 transition-all ${isSelected ? 'bg-emerald-950/60 border-emerald-400' : 'bg-brand-card border-brand-border hover:border-slate-500'}"><div class="flex items-center gap-2.5 min-w-0"><img src="${fileObj.url}" class="w-11 h-11 rounded-lg object-contain bg-brand-dark border border-brand-border flex-shrink-0"><div class="min-w-0"><p class="text-white text-xs font-bold truncate">${escapeHtmlAttr(fileObj.name)}</p><p class="text-[10px] ${isSelected ? 'text-emerald-300 font-bold' : 'text-slate-400'}">${isSelected ? 'Selecionada para vincular' : `Posição #${idx + 1}`}</p></div></div><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-brand-dark text-slate-300 flex-shrink-0">#${idx + 1}</span></div>`;
+          }).join('');
+        }
+      }
+
+      if (attachedContainer) {
+        if (opCards.length === 0) {
+          attachedContainer.innerHTML = `<div class="text-center py-10 text-slate-500 italic text-xs">Nenhum cartão encontrado com esses filtros.</div>`;
+        } else {
+          attachedContainer.innerHTML = opCards.map(c => {
+            const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
+            const opFolder = getOperatorFolder(c.operator);
+            const suggestedPath = `fotos/${opFolder}/${c.ref || 'foto'}.JPG`;
+            return `<div class="bg-brand-card p-2.5 rounded-xl border border-brand-border flex items-center justify-between gap-2.5 min-w-0"><div class="flex items-center gap-2.5 overflow-hidden min-w-0"><div class="w-11 h-11 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate min-w-0"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono truncate">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-2.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1 flex-shrink-0"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div>`;
+          }).join('');
+        }
+      }
     }
 
     function bindLinkerPhotoToCard(cardId, defaultPath) {
