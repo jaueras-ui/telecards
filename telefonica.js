@@ -2043,24 +2043,6 @@ window.telefonicaData = [
     "image": "fotos/telefonica/071-TEL-ANI-AV.25.jpg"
   },
   {
-    "id": "071-TEL-ANI-AV.01-Gato--Animais-Animais-silvestres",
-    "title": "Animais/Animais silvestres - AV.01-ANI-Gato",
-    "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.01-Gato",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.19.jpg"
-  },
-  {
-    "id": "071-TEL-ANI-AV.01-Tamdandua--Animais-Animais-silvestres",
-    "title": "Animais/Animais silvestres - AV.01-ANI-Tamdandua",
-    "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.01-Tamdandua",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/071-TEL-ANI-AV.21.jpg"
-  },
-  {
     "id": "072-TEL-SER-AV.01-Caneta",
     "title": "Servicos Telefonica - AV.01-SER-Caneta",
     "serie": "Servicos Telefonica",
@@ -2849,33 +2831,6 @@ window.telefonicaData = [
     "serie": "Portais",
     "ref": "079-TEL-POR-AV.01-Portal",
     "operator": "Telefônica",
-    "price": 0.75,
-    "image": "fotos/telefonica/079-TEL-POR-AV.04.jpg"
-  },
-  {
-    "id": "079-TEL-POR-AV.01-Portal--Portais--4",
-    "title": "Portais - AV.01-POR-Portal",
-    "serie": "Portais",
-    "ref": "079-TEL-POR-AV.01-Portal",
-    "operator": "Telefônica",
-    "price": 0.75,
-    "image": "fotos/telefonica/079-TEL-POR-AV.06.jpg"
-  },
-  {
-    "id": "079-TEL-POR-AV.01-Portal--Portais--5",
-    "title": "Portais - AV.01-POR-Portal",
-    "serie": "Portais",
-    "ref": "079-TEL-POR-AV.01-Portal",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/079-TEL-POR-AV.03.jpg"
-  },
-  {
-    "id": "079-TEL-POR-AV.01-Portal--Portais--6",
-    "title": "Portais - AV.01-POR-Portal",
-    "serie": "Portais",
-    "ref": "079-TEL-POR-AV.01-Portal",
-    "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/079-TEL-POR-AV.04.jpg"
   },
@@ -4239,15 +4194,6 @@ window.telefonicaData = [
     "image": "fotos/telefonica/108-TEL-FIL-AV.12-Ricos.jpg"
   },
   {
-    "id": "108-TEL-FIL-AV.03--Capa-Um-Duende-em-NY",
-    "title": "Capa- Um Duende em NY - AV.03-FIL",
-    "serie": "Capa- Um Duende em NY",
-    "ref": "108-TEL-FIL-AV.03",
-    "operator": "Telefônica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.13-Duende.jpg"
-  },
-  {
     "id": "108-TEL-FIL-AV.03-05",
     "title": "A Sociedade do Anel - AV.03-FIL-05",
     "serie": "A Sociedade do Anel",
@@ -4264,24 +4210,6 @@ window.telefonicaData = [
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.06-Boromir.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel",
-    "title": "A Sociedade do Anel - AV.03-FIL",
-    "serie": "A Sociedade do Anel",
-    "ref": "108-TEL-FIL-AV.03",
-    "operator": "Telefônica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.10-Frodo.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--4",
-    "title": "A Sociedade do Anel - AV.03-FIL",
-    "serie": "A Sociedade do Anel",
-    "ref": "108-TEL-FIL-AV.03",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Gadalf.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--5",
@@ -5121,6 +5049,42 @@ window.telefonicaData = [
     "image": "fotos/telefonica/118-TEL-CIR-AV.01.jpg"
   },
   {
+    "id": "118-TEL-CIR-AV.02",
+    "title": "Dia Internacional do Circo - AV.02-CIR",
+    "serie": "Dia Internacional do Circo",
+    "ref": "118-TEL-CIR-AV.02",
+    "operator": "Telefônica",
+    "price": 0.75,
+    "image": "fotos/telefonica/118-TEL-CIR-AV.02.jpg"
+  },
+  {
+    "id": "118-TEL-CIR-AV.03",
+    "title": "Dia Internacional do Circo - AV.03-CIR",
+    "serie": "Dia Internacional do Circo",
+    "ref": "118-TEL-CIR-AV.03",
+    "operator": "Telefônica",
+    "price": 0.75,
+    "image": "fotos/telefonica/118-TEL-CIR-AV.03.jpg"
+  },
+  {
+    "id": "118-TEL-CIR-AV.04",
+    "title": "Dia Internacional do Circo - AV.04-CIR",
+    "serie": "Dia Internacional do Circo",
+    "ref": "118-TEL-CIR-AV.04",
+    "operator": "Telefônica",
+    "price": 0.75,
+    "image": "fotos/telefonica/118-TEL-CIR-AV.04.jpg"
+  },
+  {
+    "id": "118-TEL-CIR-AV.05",
+    "title": "Dia Internacional do Circo - AV.05-CIR",
+    "serie": "Dia Internacional do Circo",
+    "ref": "118-TEL-CIR-AV.05",
+    "operator": "Telefônica",
+    "price": 0.75,
+    "image": "fotos/telefonica/118-TEL-CIR-AV.05.jpg"
+  },
+  {
     "id": "119-TEL-HAL-AV.01-Dia",
     "title": "Halloween - AV.01-HAL-Dia",
     "serie": "Halloween",
@@ -5499,15 +5463,6 @@ window.telefonicaData = [
     "image": "fotos/telefonica/139-TEL-PROP-AV.04.jpg"
   },
   {
-    "id": "139-TEL-PROP-AV.01-Cg--Propaganda",
-    "title": "Propaganda - AV.01-PROP-Cg",
-    "serie": "Propaganda",
-    "ref": "139-TEL-PROP-AV.01-Cg",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/139-TEL-PROP-AV.01.jpg"
-  },
-  {
     "id": "139-TEL-PROP-AV.01-Procampanha",
     "title": "Propaganda - AV.01-PROP-Procampanha",
     "serie": "Propaganda",
@@ -5560,5 +5515,14 @@ window.telefonicaData = [
     "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/139-TEL-PROP-AV.12.jpg"
+  },
+  {
+    "id": "110-TEL-OLI-AV.04-Nº04",
+    "title": "Olimpíadas - AV.04-OLI-Nº04",
+    "serie": "Olimpíadas",
+    "ref": "110-TEL-OLI-AV.04-Nº04",
+    "operator": "Telefônica",
+    "price": 0.75,
+    "image": "fotos/telefonica/110-TEL-OLI-AV.04-Nº04.jpg"
   }
 ];
