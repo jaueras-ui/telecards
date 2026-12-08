@@ -219,7 +219,7 @@
         <button type="button" onclick="filterType('SemFoto')" id="btn-type-SemFoto" class="hidden px-4 py-2 rounded-xl text-xs font-bold bg-amber-950/60 text-amber-300 border border-amber-500/40">Sem Foto</button>
       </div>
     </div>
-    <div id="catalog-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3 sm:gap-4"></div>
+    <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5"></div>
   </main>
 
   <div id="bastidores-auth-modal" class="fixed inset-0 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
@@ -348,16 +348,16 @@
         <label class="flex items-center gap-2 text-slate-300 font-bold whitespace-nowrap cursor-pointer"><input type="checkbox" id="linker-only-missing" onchange="renderLinkerCardsItems()" class="accent-emerald-500"> Só sem foto</label>
         <span id="linker-cards-count-badge" class="px-2.5 py-1 bg-slate-800 text-slate-300 rounded-full font-bold whitespace-nowrap">0 cartões</span>
       </div>
-      <div id="linker-cards-scroll-container" class="overflow-y-auto grid grid-cols-1 lg:grid-cols-2 gap-4 flex-grow pr-1 content-start">
-        <section id="linker-col-a" class="bg-brand-dark/90 border border-brand-border rounded-2xl p-3.5 flex flex-col min-h-[260px]">
-          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3">
+      <div id="linker-cards-scroll-container" class="grid grid-cols-1 md:grid-cols-2 gap-4 flex-grow min-h-0 overflow-hidden" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));">
+        <section id="linker-col-a" class="bg-brand-dark/95 border border-emerald-500/30 rounded-2xl p-3.5 flex flex-col min-h-0 overflow-hidden">
+          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3 flex-shrink-0">
             <span class="text-xs font-extrabold text-emerald-300 uppercase tracking-wider">A &bull; Fotos Carregadas</span>
             <span id="linker-loaded-count" class="text-[11px] font-bold text-slate-400">0 fotos</span>
           </div>
           <div id="linker-loaded-list" class="space-y-2 overflow-y-auto pr-1 flex-grow"></div>
         </section>
-        <section id="linker-col-b" class="bg-brand-dark/90 border border-brand-border rounded-2xl p-3.5 flex flex-col min-h-[260px]">
-          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3">
+        <section id="linker-col-b" class="bg-brand-dark/95 border border-brand-cyan/30 rounded-2xl p-3.5 flex flex-col min-h-0 overflow-hidden">
+          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3 flex-shrink-0">
             <span class="text-xs font-extrabold text-brand-cyan uppercase tracking-wider">B &bull; Fotos Anexadas nas Casinhas</span>
             <span id="linker-attached-count" class="text-[11px] font-bold text-slate-400">0 cartões</span>
           </div>
