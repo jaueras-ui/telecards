@@ -1,3 +1,4 @@
+// Revisado em 08/12/2026 - sincronizado para envio ao GitHub
 window.brasiltelecomData = [
     { "id": "001-BT-TEL-INC.06", "title": "Telefones - INC.06", "serie": "Telefones", "ref": "001-BT-TEL-INC.06", "operator": "BRASILTELECOM", "price": 3.00, "image": "fotos//001-BT-TEL-INC.06.jpg", "type": "Completa" },
 
@@ -379,72 +380,4 @@ window.brasiltelecomData = [
 
     { "id": "1000-BT-PRO-AV.32", "title": "Propaganda - AV.32", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.32", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.32.jpg", "type": "Completa" },
 
-    { "id": "1000-BT-PRO-AV.33", "title": "Propaganda - AV.33", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.33", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.33.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.34", "title": "Propaganda - AV.34", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.34", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.34.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.35", "title": "Propaganda - AV.35", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.35", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.35.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.36", "title": "Propaganda - AV.36", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.36", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.36.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.37", "title": "Propaganda - AV.37", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.37", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.37.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.38", "title": "Propaganda - AV.38", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.38", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.38.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.39", "title": "Propaganda - AV.39", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.39", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.39.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.40", "title": "Propaganda - AV.40", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.40", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.40.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.41", "title": "Propaganda - AV.41", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.41", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.41.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.42", "title": "Propaganda - AV.42", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.42", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.42.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.43", "title": "Propaganda - AV.43", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.43", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.43.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.44", "title": "Propaganda - AV.44", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.44", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.44.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.45", "title": "Propaganda - AV.45", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.45", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.45.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.46", "title": "Propaganda - AV.46", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.46", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.46.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.47", "title": "Propaganda - AV.47", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.47", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.47.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.48", "title": "Propaganda - AV.48", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.48", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.48.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.49", "title": "Propaganda - AV.49", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.49", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.49.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.50", "title": "Propaganda - AV.50", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.50", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.50.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.51", "title": "Propaganda - AV.51", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.51", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.51.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.52", "title": "Propaganda - AV.52", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.52", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.52.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO1-INC.03", "title": "Propaganda - INC.03", "serie": "Propaganda", "ref": "1000-BT-PRO1-INC.03", "operator": "BRASILTELECOM", "price": 2.00, "image": "fotos//1000-BT-PRO1-INC.03.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.54", "title": "Propaganda - AV.54", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.54", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.54.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.55", "title": "Propaganda - AV.55", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.55", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.55.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.56", "title": "Propaganda - AV.56", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.56", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.56.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.57", "title": "Propaganda - AV.57", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.57", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.57.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO2-INC.03", "title": "Propaganda - INC.03", "serie": "Propaganda", "ref": "1000-BT-PRO2-INC.03", "operator": "BRASILTELECOM", "price": 2.00, "image": "fotos//1000-BT-PRO2-INC.03.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.59", "title": "Propaganda - AV.59", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.59", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.59.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.60", "title": "Propaganda - AV.60", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.60", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.60.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.60A", "title": "Propaganda - AV.60A", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.60A", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.60A.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO3-INC.06", "title": "Propaganda - INC.06", "serie": "Propaganda", "ref": "1000-BT-PRO3-INC.06", "operator": "BRASILTELECOM", "price": 3.00, "image": "fotos//1000-BT-PRO3-INC.06.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO-AV.62", "title": "Propaganda - AV.62", "serie": "Propaganda", "ref": "1000-BT-PRO-AV.62", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO-AV.62.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO4-INC.09", "title": "Propaganda - INC.09", "serie": "Propaganda", "ref": "1000-BT-PRO4-INC.09", "operator": "BRASILTELECOM", "price": 5.00, "image": "fotos//1000-BT-PRO4-INC.09.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO4-AV.64", "title": "Propaganda - AV.64", "serie": "Propaganda", "ref": "1000-BT-PRO4-AV.64", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO4-AV.64.jpg", "type": "Completa" },
-
-    { "id": "1000-BT-PRO4-AV.65", "title": "Propaganda - AV.65", "serie": "Propaganda", "ref": "1000-BT-PRO4-AV.65", "operator": "BRASILTELECOM", "price": 0.75, "image": "fotos//1000-BT-PRO4-AV.65.jpg", "type": "Completa" },
-
-];
+    { "id": "1000-BT-PRO-AV.33", "title": "Propaganda - AV.33", "serie": "Propaganda", "ref": "1000-
