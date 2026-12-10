@@ -1,0 +1,1778 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TeleCards - Acervo e Coleção</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: { dark: '#0a0a0f', card: '#13131a', accent: '#ff0055', cyan: '#00f2fe', border: '#2a2a3c' },
+            accent: { green: '#25d366' }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #0a0a0f;
+      color: #f1f5f9;
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding-bottom: 72px;
+    }
+
+    .scroll-dupla-flutuante {
+      position: fixed !important;
+      bottom: 24px !important;
+      right: 24px !important;
+      z-index: 99999 !important;
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      gap: 10px !important;
+    }
+
+    .btn-scroll-foto {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 3px !important;
+      width: 78px !important;
+      padding: 6px 6px 5px 6px !important;
+      background: linear-gradient(135deg, #047857 0%, #064e3b 100%) !important;
+      border: 2.5px solid #fbbf24 !important;
+      border-radius: 18px !important;
+      cursor: pointer !important;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(251, 191, 36, 0.45) !important;
+      transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+      color: #ffffff !important;
+    }
+
+    .btn-scroll-foto:hover {
+      transform: scale(1.08) !important;
+    }
+
+    .btn-avatar-wrapper {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1.5px solid rgba(255, 255, 255, 0.7);
+    }
+
+    .btn-avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .btn-arrow-badge {
+      position: absolute !important;
+      top: -3px !important;
+      right: -12px !important;
+      width: 22px !important;
+      height: 22px;
+      background-color: #25d366 !important;
+      color: #ffffff !important;
+      border: 2px solid #0a0a0f !important;
+      border-radius: 50% !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      font-size: 10px !important;
+      font-weight: 900 !important;
+    }
+
+    .btn-scroll-label {
+      font-size: 9.5px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #fde68a;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .card-stack-visitor {
+      transform: rotate(4deg) translate(15px, -10px);
+      z-index: 5;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .card-stack-back {
+      transform: rotate(-6deg) translateY(10px);
+      z-index: 2;
+      opacity: 0.85;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    body.card-flipped .card-stack-visitor {
+      transform: rotate(8deg) translate(15px, 10px) scale(0.95);
+      opacity: 0.35;
+      z-index: 1;
+      pointer-events: none;
+      filter: blur(1px);
+    }
+
+    body.card-flipped .card-stack-back {
+      transform: rotate(-2deg) translate(5px, -15px) scale(1.03);
+      z-index: 10;
+      opacity: 1;
+      filter: drop-shadow(0 20px 30px rgba(0, 242, 254, 0.25));
+      pointer-events: auto;
+    }
+
+    .visitor-card-green {
+      background: linear-gradient(135deg, #022c22 0%, #064e3b 40%, #047857 75%, #0f766e 100%) !important;
+      border: 2px solid #fbbf24 !important;
+      box-shadow: 0 20px 35px rgba(4, 120, 87, 0.35) !important;
+    }
+
+    .visitor-card-inner-frame {
+      position: absolute;
+      inset: 3px;
+      border: 1.5px solid rgba(255, 255, 255, 0.7);
+      border-radius: 0.85rem;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .catalog-card-container {
+      background-color: #13131a;
+      border: 1px solid #2a2a3c;
+      border-radius: 1rem;
+      padding: 0.7rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .catalog-card-container:hover {
+      border-color: rgba(255, 0, 85, 0.4);
+      box-shadow: 0 12px 30px rgba(255, 0, 85, 0.15);
+    }
+
+    .catalog-card-image {
+      position: relative;
+      background-color: #0a0a0f;
+      overflow: hidden;
+      border-radius: 0.65rem;
+      height: 8.75rem;
+      border: 1px solid #2a2a3c;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.35rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .catalog-card-image img.main-card-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain !important;
+      object-position: center;
+    }
+
+    .card-logo-center {
+      position: absolute;
+      bottom: 6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      background-color: rgba(10, 10, 15, 0.85);
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .card-logo-center img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover !important;
+    }
+
+    .card-brand-vertical {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%) rotate(180deg);
+      writing-mode: vertical-rl;
+      padding: 6px 4px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(15, 15, 22, 0.75);
+      z-index: 5;
+      font-size: 9px;
+      font-weight: 800;
+      color: rgba(255, 255, 255, 0.85);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .card-ref-text {
+      font-family: monospace;
+      font-size: 11px;
+      font-weight: 800;
+      color: #00f2fe;
+      letter-spacing: 0.05em;
+    }
+
+    .card-serie-text {
+      font-size: 14px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-top: 2px;
+    }
+
+    .card-footer-info {
+      display: flex;
+      flex-direction: column;
+      margin-top: 6px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(42, 42, 60, 0.6);
+      gap: 4px;
+    }
+
+    .card-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      width: 100%;
+      gap: 8px;
+    }
+
+    .card-title-text {
+      font-size: 12px;
+      font-weight: 600;
+      color: #cbd5e1;
+      line-height: 1.3;
+      flex-grow: 1;
+      word-break: break-word;
+    }
+
+    .card-price-text {
+      font-size: 15px;
+      font-weight: 900;
+      color: #ff0055;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .admin-icon-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding-top: 0.9rem;
+      padding-bottom: 0.35rem;
+      margin-top: 0.5rem;
+      border-top: 1px solid rgba(42, 42, 60, 0.5);
+    }
+
+    .admin-icon-action {
+      background: transparent;
+      border: none;
+      padding: 0.35rem 0.5rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s ease, color 0.2s ease, filter 0.2s ease;
+    }
+
+    .admin-icon-action:hover {
+      transform: scale(1.22);
+      filter: drop-shadow(0 0 8px currentColor);
+    }
+
+    .card-highlight-jump {
+      border-color: #fbbf24 !important;
+      box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.45), 0 16px 32px rgba(251, 191, 36, 0.25) !important;
+      transition: all 0.35s ease;
+    }
+  </style>
+  <script src="sercomtel.js"></script>
+  <script src="telefonica.js"></script>
+  <script src="telebras.js"></script>
+  <script src="brasiltelecom.js"></script>
+  <script src="crt.js"></script>
+  <script src="oi.js"></script>
+  <script src="telemar.js"></script>
+  <script src="ceterp.js"></script>
+  <script src="ctbc.js"></script>
+  <script src="telepar.js"></script>
+  <script src="telesc.js"></script>
+  <script src="telemig.js"></script>
+  <script src="telegoias.js"></script>
+  <script src="telerj.js"></script>
+  <script src="teleamapa.js"></script>
+</head>
+
+<body class="min-h-screen flex flex-col">
+  <div class="scroll-dupla-flutuante">
+    <button id="btnVoltarTopo" type="button" onclick="voltarAoTopo()" title="Voltar ao topo (para cima)"
+      class="btn-scroll-foto">
+      <div class="relative">
+        <div class="btn-avatar-wrapper">
+          <img src="eu_baixinho.jpg" alt="Voltar ao Topo" class="btn-avatar-img" onerror="this.src='minha_foto.jpg'">
+        </div>
+        <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-up"></i></div>
+      </div>
+      <span class="btn-scroll-label">(para cima)</span>
+    </button>
+
+    <button id="btnIrBaixo" type="button" onclick="irParaBaixo()" title="Ir para baixo (para baixo)"
+      class="btn-scroll-foto">
+      <div class="relative">
+        <div class="btn-avatar-wrapper">
+          <img src="minha_foto.jpg" alt="Ir para Baixo" class="btn-avatar-img" onerror="this.src='eu_baixinho.jpg'">
+        </div>
+        <div class="btn-arrow-badge"><i class="fa-solid fa-arrow-down"></i></div>
+      </div>
+      <span class="btn-scroll-label">(para baixo)</span>
+    </button>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between shadow-sm">
+      <div class="flex items-center gap-3.5">
+        <div class="relative flex-shrink-0">
+          <div
+            class="w-12 h-12 rounded-full overflow-hidden border-2 border-brand-accent shadow-lg bg-brand-card flex items-center justify-center">
+            <img src="logo.jpg" alt="Logo Paz.e.Bem" class="w-full h-full object-cover" onerror="this.src='logo.png'">
+          </div>
+          <span
+            class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-emerald-500 border-2 border-brand-dark rounded-full cursor-pointer"
+            onclick="handleBastidoresTap(event);"
+            ondblclick="event.stopPropagation(); openBastidoresPasswordModal();"></span>
+        </div>
+        <span class="text-2xl font-black tracking-tight text-white leading-none">Tele<span
+            class="text-brand-accent">Cards</span></span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button id="cart-btn" type="button" onclick="toggleCartModal(true)"
+          class="relative px-4 py-2.5 bg-brand-card hover:bg-brand-border text-white border border-brand-border rounded-xl font-bold text-xs transition-all flex items-center gap-2 shadow">
+          <i class="fa-solid fa-book-open text-brand-accent"></i><span>Meu Álbum</span>
+          <span id="cart-counter"
+            class="absolute -top-2 -right-2 bg-brand-accent text-white font-black text-[10px] w-5 h-5 rounded-full flex items-center justify-center">0</span>
+        </button>
+        <button id="exit-bastidores-btn" type="button" onclick="exitBastidoresMode()"
+          class="hidden px-3.5 py-2.5 bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-400/40 rounded-xl font-bold text-xs transition-all items-center gap-2 shadow">
+          <i class="fa-solid fa-lock"></i><span>Sair dos Bastidores</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="relative py-12 border-b border-brand-border overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <h1 class="text-4xl sm:text-6xl font-black text-white leading-tight">Cartões que guardam <span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent via-pink-500 to-yellow-400">memórias.</span>
+        </h1>
+        <p class="text-slate-400 text-base leading-relaxed max-w-lg">Séries completas de artes, cartões avulsos,
+          orelhões históricos e a magia retrô da telecartofilia em um único acervo.</p>
+      </div>
+      <div class="relative flex justify-center items-center py-8">
+        <div class="relative w-80 h-52 sm:w-96 sm:h-60 cursor-pointer" onclick="toggleCardFlip()"
+          title="Clique para alternar o cartão">
+          <div
+            class="absolute inset-0 bg-gradient-to-br from-slate-900 via-stone-900 to-amber-950 rounded-2xl p-5 shadow-2xl card-stack-back border border-amber-500/30 flex flex-col justify-between">
+            <div class="flex justify-between items-center">
+              <span class="font-extrabold text-amber-200 text-xs uppercase tracking-wider select-none"
+                onclick="handleBastidoresTap(event);"
+                ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">Paz.e.Bem</span>
+              <span
+                class="text-[10px] bg-amber-500/20 px-2.5 py-1 rounded-full text-amber-300 font-extrabold uppercase">JAUERAS</span>
+            </div>
+            <div class="my-auto flex items-center justify-between px-2">
+              <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50"><img
+                  src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover"
+                  onerror="this.src='minha_foto.png'"></div>
+              <span class="text-xl font-black text-amber-300 select-none" onclick="handleBastidoresTap(event);"
+                ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
+              <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-400 bg-black/50"><img
+                  src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
+            </div>
+            <div class="flex justify-center items-center border-t border-amber-500/20 pt-2.5"><span
+                class="text-xs font-bold text-amber-100 tracking-wide">Boas compras e um abraço fraterno!</span></div>
+          </div>
+          <div
+            class="absolute inset-0 rounded-2xl p-5 card-stack-visitor visitor-card-green flex flex-col justify-between overflow-hidden">
+            <div class="visitor-card-inner-frame"></div>
+            <div class="flex justify-between items-center relative z-10">
+              <span class="font-black text-white text-base uppercase">TELECARTOFILIA</span>
+              <span
+                class="text-[10px] bg-amber-400/20 px-2.5 py-1 rounded-full text-amber-200 font-extrabold uppercase">Acervo
+                Ativo</span>
+            </div>
+            <div class="my-auto flex items-center justify-between px-2 relative z-10">
+              <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50"><img
+                  src="logo.jpg" alt="Logo" class="w-full h-full object-cover" onerror="this.src='logo.png'"></div>
+              <span class="text-xl font-black text-amber-200 select-none" onclick="handleBastidoresTap(event);"
+                ondblclick="event.stopPropagation(); openBastidoresPasswordModal();">◇ Paz.e.Bem ◇</span>
+              <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-amber-300 bg-black/50"><img
+                  src="minha_foto.jpg" alt="Foto" class="w-full h-full object-cover"
+                  onerror="this.src='minha_foto.png'"></div>
+            </div>
+            <div class="flex justify-between items-end border-t border-amber-300/40 pt-2.5 relative z-10">
+              <span class="text-xs font-bold text-emerald-100 uppercase">Coleção Completa</span>
+              <span class="text-lg font-black text-amber-300" id="total-counter-badge">0 itens</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-4xl mx-auto px-4 -mt-6 relative z-30 mb-6 w-full">
+    <div
+      class="bg-brand-card p-4 sm:p-5 rounded-3xl border border-brand-border shadow-2xl flex flex-col sm:flex-row items-center gap-4">
+      <div class="flex items-center gap-3 flex-shrink-0 w-full sm:w-auto justify-start">
+        <div
+          class="w-12 h-12 rounded-full overflow-hidden border-2 border-brand-accent shadow-md flex-shrink-0 bg-brand-dark">
+          <img src="eu_baixinho.jpg" alt="Buscador" class="w-full h-full object-cover"
+            onerror="this.src='minha_foto.jpg'"></div>
+        <div class="flex flex-col">
+          <span class="text-[10px] font-bold text-brand-accent uppercase">ACERVO &bull; JAUERAS</span>
+          <span class="text-xs sm:text-sm font-extrabold text-white whitespace-nowrap">Oi! Como você quer procurar
+            cartões?</span>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center gap-2 flex-grow w-full">
+        <div class="relative flex-grow w-full">
+          <span class="absolute inset-y-0 left-0 flex items-center pl-3.5 pointer-events-none text-slate-400"><i
+              class="fa-solid fa-magnifying-glass text-brand-cyan text-xs"></i></span>
+          <input type="text" id="global-search-input" oninput="renderCatalog()"
+            placeholder="Digite nome, número ou referência..."
+            class="w-full pl-9 pr-3 py-2.5 bg-brand-dark border border-brand-border rounded-xl text-white placeholder-slate-500 text-xs sm:text-sm outline-none focus:border-brand-cyan">
+        </div>
+        <select id="sort-order-select" onchange="renderCatalog()"
+          class="w-full sm:w-auto px-3 py-2.5 bg-brand-dark border border-brand-border rounded-xl text-xs font-bold text-white outline-none focus:border-brand-cyan cursor-pointer">
+          <option value="asc">A-Z (Crescente)</option>
+          <option value="desc">Z-A (Decrescente)</option>
+          <option value="price-asc">Menor Preço</option>
+          <option value="price-desc">Maior Preço</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <main id="catalogo" class="max-w-7xl mx-auto px-4 py-6 flex-grow w-full">
+    <div id="admin-panel" class="hidden mb-8 space-y-6">
+      <div
+        class="p-6 bg-brand-card rounded-2xl border border-brand-cyan/40 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 shadow-xl">
+        <div class="flex items-center gap-3">
+          <span class="w-3 h-3 bg-brand-cyan rounded-full animate-pulse flex-shrink-0"></span>
+          <span class="text-sm font-bold text-brand-cyan uppercase tracking-wider">Modo Bastidores
+            (Gerenciamento)</span>
+        </div>
+        <div class="flex flex-wrap gap-2 w-full sm:w-auto">
+          <button type="button" onclick="filterMissingImages()"
+            class="flex-1 sm:flex-none px-4 py-3 bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"><i
+              class="fa-solid fa-triangle-exclamation"></i> Sem Foto (<span id="missing-photo-count">0</span>)</button>
+          <button type="button" onclick="openLinkerModal()"
+            class="flex-1 sm:flex-none px-4 py-3 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"><i
+              class="fa-solid fa-list-check"></i> Vinculador Rápido</button>
+          <button type="button" onclick="openExportModal()"
+            class="flex-1 sm:flex-none px-4 py-3 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"><i
+              class="fa-solid fa-download"></i> Baixar JS</button>
+          <button type="button" onclick="openModal()"
+            class="flex-1 sm:flex-none px-4 py-3 bg-brand-accent hover:bg-rose-600 text-white text-xs font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2"><i
+              class="fa-solid fa-plus"></i> Novo Cartão</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="p-6 bg-brand-card/70 rounded-2xl border border-amber-400/30 shadow-xl space-y-4 flex flex-col">
+          <div class="flex items-center justify-between border-b border-brand-border pb-3">
+            <div class="flex items-center gap-2"><i class="fa-brands fa-whatsapp text-amber-400 text-base"></i>
+              <h3 class="text-sm font-bold text-white uppercase tracking-wider">Intenções de Compra</h3>
+            </div>
+            <span id="intentions-counter-badge"
+              class="text-xs font-bold bg-amber-500/20 text-amber-300 px-2.5 py-1 rounded-full border border-amber-400/30">0
+              contatos</span>
+          </div>
+          <form onsubmit="addPurchaseIntention(event)"
+            class="bg-brand-dark/90 p-3.5 rounded-xl border border-brand-border space-y-2.5 text-xs">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <input type="text" id="intention-buyer-input" required placeholder="Nome ou telefone do comprador"
+                class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400">
+              <input type="date" id="intention-date-input"
+                class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-slate-300 outline-none focus:border-amber-400">
+            </div>
+            <textarea id="intention-raw-input" rows="3" required oninput="autoSyncIntentionFromWhatsApp()"
+              placeholder="Cole aqui a mensagem do WhatsApp ou os nomes dos cartões..."
+              class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-lg text-white placeholder-slate-500 outline-none focus:border-amber-400 resize-y"></textarea>
+            <div class="flex flex-wrap justify-between items-center gap-2">
+              <button type="button" onclick="pasteWhatsAppIntoIntention()"
+                class="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-amber-200 border border-amber-400/30 font-bold rounded-lg transition-all flex items-center gap-1.5"><i
+                  class="fa-solid fa-paste"></i> Colar WhatsApp</button>
+              <button type="submit"
+                class="px-3.5 py-2 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-lg transition-all flex items-center gap-1.5 shadow"><i
+                  class="fa-solid fa-plus"></i> Registrar Intenção</button>
+            </div>
+          </form>
+          <div id="intentions-list-container" class="space-y-3 max-h-80 overflow-y-auto pr-1 flex-grow"></div>
+        </div>
+
+        <div class="p-6 bg-brand-card/70 rounded-2xl border border-emerald-500/30 shadow-xl space-y-4 flex flex-col">
+          <div class="flex items-center justify-between border-b border-brand-border pb-3">
+            <div class="flex items-center gap-2"><span class="text-emerald-400 inline-flex items-center"><i
+                  class="fa-solid fa-handshake"></i></span>
+              <h3 class="text-sm font-bold text-white uppercase tracking-wider">Histórico de Cartões Vendidos</h3>
+            </div>
+            <span id="sold-counter-badge"
+              class="text-xs font-bold bg-emerald-500/20 text-emerald-300 px-2.5 py-1 rounded-full border border-emerald-500/30">0
+              vendidos</span>
+          </div>
+          <div id="sold-list-container" class="space-y-3 max-h-[26rem] overflow-y-auto pr-1 flex-grow"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="space-y-4 mb-8">
+      <div id="operator-container" class="border-b border-brand-border pb-4 hidden">
+        <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-3">Filtrar por Operadora</h3>
+        <div class="flex flex-wrap items-center gap-2" id="operator-filters"></div>
+      </div>
+      <div class="flex flex-wrap items-center gap-2" id="type-filters">
+        <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mr-2">Filtrar por Tipo:</h3>
+        <button type="button" onclick="filterType('Todos')" id="btn-type-Todos"
+          class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-accent text-white shadow">Todos</button>
+        <button type="button" onclick="filterType('Completa')" id="btn-type-Completa"
+          class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Séries
+          Completas</button>
+        <button type="button" onclick="filterType('Lote')" id="btn-type-Lote"
+          class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Lotes</button>
+        <button type="button" onclick="filterType('Avulso')" id="btn-type-Avulso"
+          class="px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border">Avulsos</button>
+        <button type="button" onclick="filterType('SemFoto')" id="btn-type-SemFoto"
+          class="hidden px-4 py-2 rounded-xl text-xs font-bold bg-amber-950/60 text-amber-300 border border-amber-500/40">Sem
+          Foto</button>
+      </div>
+    </div>
+    <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4"></div>
+  </main>
+
+  <div id="bastidores-auth-modal"
+    class="fixed inset-0 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-brand-card p-6 rounded-3xl max-w-sm w-full space-y-4 border border-amber-400/40 shadow-2xl">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 class="text-sm font-bold text-amber-300 uppercase tracking-wider">Acesso Restrito</h3>
+        <button type="button" onclick="closeBastidoresPasswordModal()" class="text-slate-400 hover:text-white"><i
+            class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <form onsubmit="verifyBastidoresPassword(event)" class="space-y-4">
+        <div>
+          <label class="text-[11px] font-bold text-slate-400 block mb-1">Senha de Acesso</label>
+          <div class="relative flex items-center">
+            <input type="password" id="bastidores-password-input" required autocomplete="current-password"
+              class="w-full pl-3 pr-10 py-2.5 bg-brand-dark border border-brand-border rounded-xl text-white text-sm outline-none focus:border-amber-400">
+            <button type="button" onclick="toggleBastidoresPasswordVisibility()" title="Mostrar ou ocultar senha"
+              class="absolute right-2.5 text-slate-400 hover:text-amber-300 p-1">
+              <i id="bastidores-eye-icon" class="fa-solid fa-eye text-sm"></i>
+            </button>
+          </div>
+        </div>
+        <p id="bastidores-auth-error" class="text-xs text-rose-400 font-semibold hidden">Senha incorreta. Tente
+          novamente.</p>
+        <button type="submit"
+          class="w-full py-2.5 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-xl text-xs transition-all shadow">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="cart-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div
+      class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl flex flex-col">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 class="text-base font-bold text-white">Meu Álbum</h3>
+        <button type="button" onclick="toggleCartModal(false)" class="text-slate-400 hover:text-white"><i
+            class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <div class="flex-grow overflow-y-auto space-y-3" id="cart-items-list" style="max-height: 45vh;"></div>
+      <div class="pt-2 space-y-2 text-xs">
+        <input type="text" id="visitor-contact-input" placeholder="Seu nome ou WhatsApp (opcional para o registro)"
+          class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white placeholder-slate-500 outline-none focus:border-emerald-400">
+      </div>
+      <div class="pt-3 border-t border-brand-border flex justify-between font-bold">
+        <span class="text-slate-400 text-xs uppercase">Total:</span>
+        <span id="cart-total-price" class="text-brand-accent text-lg">R$ 0,00</span>
+      </div>
+      <button type="button" onclick="checkoutWhatsApp()"
+        class="w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-2"><i
+          class="fa-brands fa-whatsapp"></i> Enviar Pedido</button>
+    </div>
+  </div>
+
+  <div id="zoom-modal"
+    class="fixed inset-0 bg-black/90 backdrop-blur-md hidden items-center justify-center p-4 z-50 cursor-pointer"
+    onclick="closeZoomModal()">
+    <div class="relative max-w-4xl w-full flex flex-col items-center">
+      <img id="zoom-modal-img" src="" class="max-h-[85vh] max-w-full object-contain rounded-2xl shadow-2xl">
+      <p id="zoom-modal-title" class="text-white text-base font-bold mt-4"></p>
+    </div>
+  </div>
+
+  <div id="export-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div
+      class="bg-brand-card p-6 rounded-3xl max-w-md w-full space-y-4 border border-brand-border shadow-2xl text-xs flex flex-col">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 class="text-base font-bold text-white flex items-center gap-2"><i
+            class="fa-solid fa-download text-indigo-400"></i> Baixar Arquivos JS</h3>
+        <button type="button" onclick="closeExportModal()" class="text-slate-400 hover:text-white"><i
+            class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <div class="space-y-2">
+        <label class="block text-[10px] font-bold text-slate-400 uppercase tracking-wider">Buscar Operadora (Digite para
+          filtrar)</label>
+        <input type="text" id="export-search-input" oninput="filterExportList()"
+          onkeydown="handleExportSearchKey(event)" placeholder="Ex: CTBC, Sercomtel, Oi..."
+          class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white placeholder-slate-500 text-xs outline-none focus:border-indigo-400">
+        <div class="flex justify-between text-[11px] font-bold">
+          <button type="button" onclick="toggleAllExportCheckboxes(true)"
+            class="text-indigo-400 hover:text-indigo-300">Marcar Visíveis</button>
+          <button type="button" onclick="toggleAllExportCheckboxes(false)"
+            class="text-slate-400 hover:text-slate-200">Desmarcar Todos</button>
+        </div>
+      </div>
+      <div id="export-checkboxes-container" class="grid grid-cols-2 gap-2 max-h-60 overflow-y-auto pr-1"></div>
+      <p id="export-empty-msg" class="text-center text-slate-500 text-xs italic hidden">Nenhuma operadora encontrada.
+      </p>
+      <div class="pt-2 border-t border-brand-border flex gap-2">
+        <button type="button" onclick="closeExportModal()"
+          class="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-xl">Cancelar</button>
+        <button type="button" onclick="downloadSelectedJS()"
+          class="flex-1 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl shadow">Baixar
+          Selecionados</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="admin-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center p-4 z-50">
+    <div class="bg-brand-card p-6 rounded-3xl max-w-lg w-full space-y-4 border border-brand-border shadow-2xl text-xs">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 id="modal-title" class="text-base font-bold text-white">Novo Cartão</h3>
+        <button type="button" onclick="closeModal()" class="text-slate-400 hover:text-white"><i
+            class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <form onsubmit="saveCard(event)" class="space-y-3">
+        <input type="hidden" id="f-id">
+        <div><label class="text-[11px] font-bold text-slate-400 block mb-1">Título / Descrição</label><input type="text"
+            id="f-title" required
+            class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div><label class="text-[11px] font-bold text-slate-400 block mb-1">Série</label><input type="text"
+              id="f-serie"
+              class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+          </div>
+          <div><label class="text-[11px] font-bold text-slate-400 block mb-1">Referência / Código</label><input
+              type="text" id="f-ref"
+              class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          <div><label class="text-[11px] font-bold text-slate-400 block mb-1">Operadora</label><select id="f-operator"
+              class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan"></select>
+          </div>
+          <div><label class="text-[11px] font-bold text-slate-400 block mb-1">Preço (R$)</label><input type="number"
+              step="0.01" id="f-price" required
+              class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan">
+          </div>
+        </div>
+        <div>
+          <label class="text-[11px] font-bold text-slate-400 block mb-1">Caminho da Imagem</label>
+          <input type="text" id="f-image"
+            class="w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white outline-none focus:border-brand-cyan mb-2">
+          <label
+            class="inline-flex items-center gap-2 px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl cursor-pointer font-bold"><i
+              class="fa-solid fa-folder-open text-brand-cyan"></i> Escolher Arquivo JPG<input type="file"
+              accept="image/*" onchange="handleSingleCardFile(event)" class="hidden"></label>
+        </div>
+        <div class="pt-2 flex gap-2">
+          <button type="button" onclick="closeModal()"
+            class="flex-1 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-xl">Cancelar</button>
+          <button type="submit"
+            class="flex-1 py-2.5 bg-brand-accent hover:bg-rose-600 text-white font-bold rounded-xl shadow">Salvar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="linker-modal"
+    class="fixed inset-0 bg-black/85 backdrop-blur-sm hidden items-center justify-center p-2 sm:p-4 z-50">
+    <div
+      class="bg-brand-card p-4 sm:p-6 rounded-3xl max-w-6xl w-full h-[94vh] max-h-[94vh] space-y-3.5 border border-brand-border shadow-2xl text-xs flex flex-col">
+      <div class="flex justify-between items-center border-b border-brand-border pb-3">
+        <h3 class="text-base font-bold text-white flex items-center gap-2"><i
+            class="fa-solid fa-list-check text-emerald-400"></i> Vinculador Rápido de Fotos</h3>
+        <button type="button" onclick="closeLinkerModal()" class="text-slate-400 hover:text-white"><i
+            class="fa-solid fa-xmark text-lg"></i></button>
+      </div>
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 gap-4 items-stretch bg-brand-dark p-4 rounded-2xl border border-brand-border">
+        <div class="space-y-2.5 flex flex-col justify-between">
+          <div>
+            <label class="text-[10px] font-bold text-slate-400 uppercase block mb-1">1. Operadora</label>
+            <select id="linker-op-select" onchange="updateLinkerCardsList()"
+              class="w-full px-3 py-2 bg-brand-card border border-brand-border rounded-xl text-white font-bold outline-none focus:border-emerald-400"></select>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <label
+              class="inline-flex items-center gap-2 px-3 py-2.5 bg-emerald-700 hover:bg-emerald-600 text-white rounded-xl cursor-pointer font-bold flex-1 justify-center shadow transition-all"><i
+                class="fa-solid fa-images"></i> Selecionar Fotos<input type="file" id="linker-file-input" multiple
+                accept="image/*" onchange="handleLinkerFiles(event)" class="hidden"></label>
+            <button type="button" onclick="autoMatchLinkerPhotosByRef()"
+              class="inline-flex items-center gap-1.5 px-3 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white rounded-xl font-bold justify-center shadow transition-all"
+              title="Vincular automaticamente fotos cujo nome contenha a referência do cartão"><i
+                class="fa-solid fa-wand-magic-sparkles"></i> Auto por Ref</button>
+          </div>
+        </div>
+        <div
+          class="flex flex-col items-center justify-between bg-brand-card p-3 rounded-xl border border-brand-border min-h-[155px]">
+          <div id="linker-preview-container" class="h-32 flex items-center justify-center w-full mb-2"><span
+              class="text-slate-500 italic text-[11px]">Nenhuma foto pendente na fila.</span></div>
+          <div class="flex items-center gap-3 w-full justify-center">
+            <button type="button" onclick="linkerPrevPhoto()"
+              class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-white rounded-lg font-bold"
+              title="Foto anterior"><i class="fa-solid fa-chevron-left"></i></button>
+            <span id="linker-preview-counter" class="text-[11px] font-bold text-emerald-300 truncate max-w-[240px]">0
+              pendentes</span>
+            <button type="button" onclick="linkerNextPhoto()"
+              class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-white rounded-lg font-bold"
+              title="Próxima foto"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-2 items-center justify-between">
+        <input type="text" id="linker-search-input" oninput="renderLinkerCardsItems()"
+          placeholder="Filtrar cartões por nome ou código..."
+          class="flex-grow w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white placeholder-slate-500 outline-none focus:border-emerald-400">
+        <label class="flex items-center gap-2 text-slate-300 font-bold whitespace-nowrap cursor-pointer"><input
+            type="checkbox" id="linker-only-missing" onchange="renderLinkerCardsItems()" class="accent-emerald-500"> Só
+          sem foto</label>
+        <span id="linker-cards-count-badge"
+          class="px-2.5 py-1 bg-slate-800 text-slate-300 rounded-full font-bold whitespace-nowrap">0 cartões</span>
+      </div>
+      <div id="linker-cards-scroll-container"
+        class="grid grid-cols-1 md:grid-cols-2 gap-4 flex-grow min-h-0 overflow-hidden"
+        style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));">
+        <section id="linker-col-a"
+          class="bg-brand-dark/95 border border-emerald-500/30 rounded-2xl p-3.5 flex flex-col min-h-0 overflow-hidden">
+          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3 flex-shrink-0">
+            <span class="text-xs font-extrabold text-emerald-300 uppercase tracking-wider">A &bull; Fotos
+              Carregadas</span>
+            <span id="linker-loaded-count" class="text-[11px] font-bold text-slate-400">0 fotos</span>
+          </div>
+          <div id="linker-loaded-list" class="space-y-2 overflow-y-auto pr-1 flex-grow"></div>
+        </section>
+        <section id="linker-col-b"
+          class="bg-brand-dark/95 border border-brand-cyan/30 rounded-2xl p-3.5 flex flex-col min-h-0 overflow-hidden">
+          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3 flex-shrink-0">
+            <span class="text-xs font-extrabold text-brand-cyan uppercase tracking-wider">B &bull; Fotos Anexadas nas
+              Casinhas</span>
+            <span id="linker-attached-count" class="text-[11px] font-bold text-slate-400">0 cartões</span>
+          </div>
+          <div id="linker-attached-list" class="space-y-2 overflow-y-auto pr-1 flex-grow"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const BASTIDORES_PASSWORD_HASH = "61b6ed40b1ba476e60f324ddc55865b0dd533afa1d9208615f525808f8010946";
+    const BASTIDORES_SESSION_KEY = "tc_bastidores_unlocked_v1";
+
+    function safeJsonParse(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    async function sha256Hex(message) {
+      if (window.crypto && window.crypto.subtle) {
+        const msgBuffer = new TextEncoder().encode(message);
+        const hashBuffer = await window.crypto.subtle.digest('SHA-256', msgBuffer);
+        return Array.from(new Uint8Array(hashBuffer)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+      function rightRotate(value, amount) {
+        return (value >>> amount) | (value << (32 - amount));
+      }
+      let result = '';
+      const hash = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+      const k = [
+        0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+        0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+        0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+        0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+        0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+        0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+        0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+        0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+      ];
+      const utf8Bytes = new TextEncoder().encode(message);
+      const bitLen = utf8Bytes.length * 8;
+      const padded = new Uint8Array(((utf8Bytes.length + 8) >> 6) + 1 << 6);
+      padded.set(utf8Bytes);
+      padded[utf8Bytes.length] = 0x80;
+      const view = new DataView(padded.buffer);
+      view.setUint32(padded.length - 4, bitLen >>> 0, false);
+
+      for (let i = 0; i < padded.length; i += 64) {
+        const w = new Array(64);
+        for (let t = 0; t < 16; t++) w[t] = view.getUint32(i + t * 4, false);
+        for (let t = 16; t < 64; t++) {
+          const s0 = rightRotate(w[t - 15], 7) ^ rightRotate(w[t - 15], 18) ^ (w[t - 15] >>> 3);
+          const s1 = rightRotate(w[t - 2], 17) ^ rightRotate(w[t - 2], 19) ^ (w[t - 2] >>> 10);
+          w[t] = (w[t - 16] + s0 + w[t - 7] + s1) >>> 0;
+        }
+        let [a, b, c, d, e, f, g, h] = hash;
+        for (let t = 0; t < 64; t++) {
+          const S1 = rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25);
+          const ch = (e & f) ^ ((~e) & g);
+          const temp1 = (h + S1 + ch + k[t] + w[t]) >>> 0;
+          const S0 = rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22);
+          const maj = (a & b) ^ (a & c) ^ (b & c);
+          const temp2 = (S0 + maj) >>> 0;
+          h = g; g = f; f = e; e = (d + temp1) >>> 0;
+          d = c; c = b; b = a; a = (temp1 + temp2) >>> 0;
+        }
+        hash = [
+          (hash[0] + a) >>> 0, (hash[1] + b) >>> 0, (hash[2] + c) >>> 0, (hash[3] + d) >>> 0,
+          (hash[4] + e) >>> 0, (hash[5] + f) >>> 0, (hash[6] + g) >>> 0, (hash[7] + h) >>> 0
+        ];
+      }
+      for (let i = 0; i < 8; i++) {
+        result += hash[i].toString(16).padStart(8, '0');
+      }
+      return result;
+    }
+
+    let lastBastidoresTapTime = 0;
+
+    function handleBastidoresTap(event) {
+      if (event) event.stopPropagation();
+      const now = Date.now();
+      if (now - lastBastidoresTapTime < 550) {
+        lastBastidoresTapTime = 0;
+        openBastidoresPasswordModal();
+      } else {
+        lastBastidoresTapTime = now;
+      }
+    }
+
+    function toggleBastidoresPasswordVisibility() {
+      const inp = document.getElementById('bastidores-password-input');
+      const icon = document.getElementById('bastidores-eye-icon');
+      if (!inp) return;
+      const show = inp.type === 'password';
+      inp.type = show ? 'text' : 'password';
+      if (icon) {
+        icon.classList.toggle('fa-eye', !show);
+        icon.classList.toggle('fa-eye-slash', show);
+      }
+    }
+
+    function openBastidoresPasswordModal() {
+      const errEl = document.getElementById('bastidores-auth-error');
+      const inp = document.getElementById('bastidores-password-input');
+      const icon = document.getElementById('bastidores-eye-icon');
+      if (errEl) errEl.classList.add('hidden');
+      if (inp) {
+        inp.value = '';
+        inp.type = 'password';
+      }
+      if (icon) {
+        icon.classList.add('fa-eye');
+        icon.classList.remove('fa-eye-slash');
+      }
+      const m = document.getElementById('bastidores-auth-modal');
+      if (!m) return;
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+      setTimeout(() => inp && inp.focus(), 50);
+    }
+
+    function closeBastidoresPasswordModal() {
+      const m = document.getElementById('bastidores-auth-modal');
+      if (!m) return;
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+
+    async function verifyBastidoresPassword(event) {
+      event.preventDefault();
+      const inp = document.getElementById('bastidores-password-input');
+      const errEl = document.getElementById('bastidores-auth-error');
+      const typed = (inp ? inp.value : '').trim();
+      const digest = await sha256Hex(typed);
+
+      if (digest === BASTIDORES_PASSWORD_HASH) {
+        sessionStorage.setItem(BASTIDORES_SESSION_KEY, "1");
+        closeBastidoresPasswordModal();
+        setViewMode('admin');
+      } else if (errEl) {
+        errEl.classList.remove('hidden');
+      }
+    }
+
+    function exitBastidoresMode() {
+      sessionStorage.removeItem(BASTIDORES_SESSION_KEY);
+      setViewMode('visitor');
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.ctrlKey && e.altKey && (e.key === 'b' || e.key === 'B' || e.code === 'KeyB')) {
+        e.preventDefault();
+        openBastidoresPasswordModal();
+      }
+    });
+
+    function toggleCardFlip() { document.body.classList.toggle('card-flipped'); }
+
+    const DEFAULT_OPS = ["Sercomtel", "Telefonica", "Telebrás", "Brasil Telecom", "Embratel", "CRT", "Oi", "Telemar", "Ceterp", "CTBC", "Telepar", "Telesc", "Telemig", "Telegoias", "Telerj", "Claro", "TIM", "Teleamapa", "Outras"];
+    let externalCards = [];
+    let cart = safeJsonParse('tc_cart_items', []);
+    let soldCards = safeJsonParse('tc_sold_cards', []);
+    let soldRecords = safeJsonParse('tc_sold_records', []);
+    let purchaseIntentions = safeJsonParse('tc_purchase_intentions', []);
+    let hiddenCards = safeJsonParse('tc_hidden_cards', []);
+    let localEdits = safeJsonParse('tc_card_edits', {});
+    let customCards = safeJsonParse('tc_custom_items', []);
+    let selectedOp = 'Todos';
+    let selectedType = 'Todos';
+    let isAdminMode = false;
+    let linkerFiles = [];
+    let linkerCurrentIndex = 0;
+
+    function normalizeText(t) { return (t || '').toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
+    function compactText(t) { return normalizeText(t).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+    function escapeHtmlAttr(str) { return (str || '').toString().replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function matchOperator(op1, op2) { return normalizeText(op1) === normalizeText(op2); }
+    function classifyCardType(title) {
+      const t = normalizeText(title);
+      if (t.includes('completa') || t.includes('serie')) return 'Completa';
+      if (t.includes('lote') || t.includes('cards')) return 'Lote';
+      return 'Avulso';
+    }
+
+    function getOperatorFolder(opName) {
+      let opFolder = normalizeText(opName || 'Outras').replace(/\s+/g, '_');
+      if (opFolder.includes('brasil')) opFolder = 'brasil_telecom';
+      return opFolder;
+    }
+
+    function parseExternal(rawData, defaultOp) {
+      if (!rawData) return;
+      let items = Array.isArray(rawData) ? rawData : (rawData[Object.keys(rawData).find(k => Array.isArray(rawData[k]))] || []);
+      items.forEach(item => {
+        let title = item.title || item.name || 'Cartão';
+        let op = item.operator || defaultOp;
+        let ref = item.ref || item.code || '';
+        let cardId = item.id || ('ext-' + normalizeText(op) + '-' + (ref || Math.random()));
+        if (externalCards.some(existing => existing.id === cardId)) return;
+        let price = parseFloat(item.price) || 2.00;
+        let opFolder = getOperatorFolder(op);
+        let img = item.image ? item.image.replace(/^fotos\/+/, `fotos/${opFolder}/`) : `fotos/${opFolder}/${ref}.jpg`;
+        externalCards.push({ id: cardId, title, serie: item.serie || '', ref, operator: op, price, image: img, type: classifyCardType(title) });
+      });
+    }
+
+    const externalSources = [
+      ['sercomtelData', 'Sercomtel'], ['telefonicaData', 'Telefonica'], ['telebrasData', 'Telebrás'],
+      ['embratelData', 'Embratel'], ['brasiltelecomData', 'Brasil Telecom'], ['crtData', 'CRT'],
+      ['oiData', 'Oi'], ['telemarData', 'Telemar'], ['ceterpData', 'Ceterp'], ['ctbcData', 'CTBC'],
+      ['teleparData', 'Telepar'], ['telescData', 'Telesc'], ['telemigData', 'Telemig'],
+      ['telegoiasData', 'Telegoias'], ['telerjData', 'Telerj'], ['teleamapaData', 'Teleamapa'],
+      ['outrasData', 'Outras']
+    ];
+    externalSources.forEach(([prop, opName]) => {
+      try { parseExternal(window[prop], opName); } catch (e) { }
+    });
+
+    let uniqueMap = new Map();
+    externalCards.forEach(c => uniqueMap.set(c.id, c));
+    externalCards = Array.from(uniqueMap.values()).filter(c => !hiddenCards.includes(c.id));
+    externalCards.forEach(card => {
+      let edit = localEdits[card.id];
+      if (edit) {
+        card.operator = edit.operator || card.operator;
+        card.price = edit.price !== undefined ? edit.price : card.price;
+        card.title = edit.title || card.title;
+        card.serie = edit.serie !== undefined ? edit.serie : card.serie;
+        card.ref = edit.ref !== undefined ? edit.ref : card.ref;
+        card.image = edit.image || card.image;
+        card.type = classifyCardType(card.title);
+      }
+    });
+    customCards = customCards.filter(c => !hiddenCards.includes(c.id));
+    let cards = [...customCards, ...externalCards];
+
+    function initTeleCards() {
+      sessionStorage.removeItem(BASTIDORES_SESSION_KEY);
+      isAdminMode = false;
+      const dateInp = document.getElementById('intention-date-input');
+      if (dateInp && !dateInp.value) dateInp.value = new Date().toISOString().slice(0, 10);
+      renderFilters(); renderCatalog(); renderIntentionsList(); renderSoldList(); updateCartUI(); populateOperatorSelect(); updateMissingPhotoCount();
+    }
+    if (document.readyState === 'complete' || document.readyState === 'interactive') setTimeout(initTeleCards, 0);
+    else window.addEventListener('DOMContentLoaded', initTeleCards);
+
+    function voltarAoTopo() { window.scrollTo({ top: 0, behavior: "smooth" }); }
+    function irParaBaixo() { window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "smooth" }); }
+
+    function updateMissingPhotoCount() {
+      const count = cards.filter(c => !c.image || c.image.trim() === '' || c.imageHasError).length;
+      const badge = document.getElementById('missing-photo-count');
+      if (badge) badge.innerText = count;
+      const btnSemFoto = document.getElementById('btn-type-SemFoto');
+      if (btnSemFoto) btnSemFoto.classList.toggle('hidden', !(count > 0 && isAdminMode));
+    }
+    function filterMissingImages() { filterType('SemFoto'); }
+
+    function setViewMode(mode) {
+      if (mode === 'admin' && sessionStorage.getItem(BASTIDORES_SESSION_KEY) !== "1") { openBastidoresPasswordModal(); return; }
+      isAdminMode = mode === 'admin';
+      if (!isAdminMode && selectedType === 'SemFoto') selectedType = 'Todos';
+      document.getElementById('admin-panel').classList.toggle('hidden', !isAdminMode);
+      document.getElementById('cart-btn').style.display = isAdminMode ? 'none' : 'flex';
+      const exitBtn = document.getElementById('exit-bastidores-btn');
+      if (exitBtn) { exitBtn.classList.toggle('hidden', !isAdminMode); exitBtn.classList.toggle('flex', isAdminMode); }
+      updateMissingPhotoCount(); filterType(selectedType); renderCatalog(); renderIntentionsList(); renderSoldList();
+    }
+
+    function renderFilters() {
+      const container = document.getElementById('operator-filters');
+      document.getElementById('operator-container').classList.remove('hidden');
+      container.innerHTML = ["Todos", ...DEFAULT_OPS].map(op => `<button type="button" onclick="filterOperator('${op}')" class="px-4 py-2 rounded-xl text-xs font-bold transition-all ${matchOperator(selectedOp, op) ? 'bg-brand-accent text-white shadow' : 'bg-brand-card text-slate-400 border border-brand-border'}">${op}</button>`).join('');
+    }
+    function filterOperator(op) { selectedOp = op; renderFilters(); renderCatalog(); }
+    function filterType(type) {
+      selectedType = type;
+      ['Todos', 'Completa', 'Lote', 'Avulso', 'SemFoto'].forEach(t => {
+        const btn = document.getElementById(`btn-type-${t}`);
+        if (btn && t !== 'SemFoto') btn.className = (t === type) ? 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-accent text-white shadow' : 'px-4 py-2 rounded-xl text-xs font-bold bg-brand-card text-slate-400 border border-brand-border';
+      });
+      renderCatalog();
+    }
+
+    function openZoomModal(src, title) { document.getElementById('zoom-modal-img').src = src; document.getElementById('zoom-modal-title').innerText = title; document.getElementById('zoom-modal').classList.remove('hidden'); document.getElementById('zoom-modal').classList.add('flex'); }
+    function closeZoomModal() { document.getElementById('zoom-modal').classList.add('hidden'); }
+    window.handleImageError = function (imgEl, cardId) { const card = cards.find(c => c.id === cardId); if (card) card.imageHasError = true; imgEl.onerror = null; imgEl.src = 'https://via.placeholder.com/300?text=Sem+Foto'; updateMissingPhotoCount(); };
+
+    const ICON_EDIT_SVG = `<span class="relative inline-flex items-center justify-center w-8 h-8 rounded-full bg-teal-500/35 border border-teal-400/60 overflow-visible shadow-sm"><svg class="w-11 h-11 absolute overflow-visible drop-shadow" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24.2 3.8C25.8 2.2 28.4 2.2 30 3.8L32.2 6C33.8 7.6 33.8 10.2 32.2 11.8L29.2 14.8L21.2 6.8L24.2 3.8Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/><path d="M21.2 6.8L29.2 14.8L14.5 29.5L6.5 21.5L21.2 6.8Z" fill="#f97316" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/><path d="M23.6 9.2L26.8 12.4L12.1 27.1L8.9 23.9L23.6 9.2Z" fill="#eab308"/><path d="M6.5 21.5L14.5 29.5L4.2 32.4L6.5 21.5Z" fill="#fef3c7" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/><path d="M4.8 29.2L7.4 31.8L3.6 33L4.8 29.2Z" fill="#0f172a"/></svg></span>`;
+    const ICON_HAND_SVG = `<span class="relative inline-flex items-center justify-center w-8 h-8 rounded-full bg-emerald-500/35 border border-emerald-400/60 overflow-visible shadow-sm"><svg class="w-12 h-12 absolute overflow-visible drop-shadow" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 16L8.2 10.2C9 9.3 10.4 9.2 11.3 10L13.5 12L7.5 19.5L4.8 17.5C3.8 16.8 3.6 15.4 4.4 14.4" fill="#38bdf8" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/><path d="M37 16L31.8 10.2C31 9.3 29.6 9.2 28.7 10L26.5 12L32.5 19.5L35.2 17.5C36.2 16.8 36.4 15.4 35.6 14.4" fill="#34d399" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/><path d="M12.5 13L18.5 11.5C20.2 11.1 22 11.5 23.4 12.6L30.8 18.8C31.8 19.7 31.9 21.2 31 22.2C30.1 23.2 28.6 23.3 27.6 22.4L24.5 19.8" fill="#fdba74" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M27.5 13.2L21.5 11.8C19.6 11.4 17.7 12 16.4 13.4L14.2 15.8C13.4 16.7 13.5 18 14.4 18.8C15.3 19.5 16.6 19.4 17.4 18.5L19.5 16.2L28.5 23.5C29.4 24.3 29.5 25.7 28.7 26.6C27.9 27.5 26.5 27.6 25.6 26.8L22.5 24.2" fill="#fed7aa" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 22.5C8.6 21.7 8.5 20.3 9.3 19.4L11.2 17.2C12 16.3 13.4 16.2 14.3 17C15.2 17.8 15.3 19.2 14.5 20.1L12.6 22.3C11.8 23.2 10.4 23.3 9.5 22.5Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/><path d="M12.5 25.2C11.6 24.4 11.5 23 12.3 22.1L14.6 19.5C15.4 18.6 16.8 18.5 17.7 19.3C18.6 20.1 18.7 21.5 17.9 22.4L15.6 25C14.8 25.9 13.4 26 12.5 25.2Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/><path d="M15.8 27.6C14.9 26.8 14.8 25.4 15.6 24.5L17.8 22C18.6 21.1 20 21 20.9 21.8C21.8 22.6 21.9 24 21.1 24.9L18.9 27.4C18.1 28.3 16.7 28.4 15.8 27.6Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/><path d="M19.2 29.4C18.4 28.7 18.3 27.4 19 26.6L20.8 24.6C21.5 23.8 22.8 23.7 23.6 24.4C24.4 25.1 24.5 26.4 23.8 27.2L22 29.2C21.3 30 20 30.1 19.2 29.4Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/></svg></span>`;
+    const ICON_TRASH_SVG = `<span class="relative inline-flex items-center justify-center w-8 h-8 rounded-full bg-rose-400/35 border border-rose-300/60 overflow-visible shadow-sm"><svg class="w-11 h-11 absolute overflow-visible drop-shadow" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(-14 18 9)"><rect x="13" y="3" width="10" height="4.5" rx="1.5" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/><rect x="6" y="7" width="24" height="4" rx="1.5" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/></g><path d="M8.5 13H27.5L25.6 31.2C25.4 32.5 24.3 33.5 23 33.5H13C11.7 33.5 10.6 32.5 10.4 31.2L8.5 13Z" fill="#0f172a" stroke="#f59e0b" stroke-width="2.2" stroke-linejoin="round"/><path d="M13.5 17.5V28.5M16.5 17.5V28.5M19.5 17.5V28.5M22.5 17.5V28.5" stroke="#f59e0b" stroke-width="1.8" stroke-linecap="round"/></svg></span>`;
+
+    function getCardLabel(cardId) {
+      const c = cards.find(item => item.id === cardId);
+      return c ? `${c.title} (${c.operator})` : cardId;
+    }
+
+    function getSoldHistoryIds() {
+      const ids = new Set(soldCards);
+      soldRecords.forEach(rec => {
+        (rec.cardIds || []).forEach(id => { if (id) ids.add(id); });
+      });
+      return Array.from(ids);
+    }
+
+    function returnCopyToVisitors(cardId) {
+      soldCards = soldCards.filter(id => id !== cardId);
+      localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
+      renderSoldList();
+      renderCatalog();
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      const query = normalizeText(document.getElementById('global-search-input').value);
+      const sortOrder = document.getElementById('sort-order-select').value;
+      let items = cards.filter(c => {
+        if (!isAdminMode && soldCards.includes(c.id)) return false;
+        let matchOp = (selectedOp === 'Todos' || matchOperator(c.operator, selectedOp));
+        let matchType = selectedType === 'SemFoto' ? (!c.image || c.image.trim() === '' || c.imageHasError) : (selectedType === 'Todos' || c.type === selectedType);
+        let matchQuery = !query || normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query) || normalizeText(c.operator).includes(query);
+        return matchOp && matchType && matchQuery;
+      });
+      items.sort((a, b) => sortOrder === 'asc' ? a.title.localeCompare(b.title) : sortOrder === 'desc' ? b.title.localeCompare(a.title) : sortOrder === 'price-asc' ? a.price - b.price : sortOrder === 'price-desc' ? b.price - a.price : 0);
+      document.getElementById('total-counter-badge').innerText = `${cards.length} itens`;
+      if (items.length === 0) { grid.innerHTML = `<div class="col-span-full text-center py-16 text-slate-500">Nenhum cartão encontrado.</div>`; return; }
+      grid.innerHTML = items.map(c => {
+        const inCart = cart.includes(c.id);
+        const isSold = soldCards.includes(c.id);
+        const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
+        const cardIntentions = purchaseIntentions.filter(intent => Array.isArray(intent.items) && intent.items.some(it => it.cardId === c.id));
+        const hasIntention = cardIntentions.length > 0;
+        let statusBanner = '';
+        if (isAdminMode && hasIntention) {
+          const summaryLabels = cardIntentions.map(i => `${i.buyer}${Array.isArray(i.entries) && i.entries.length > 1 ? ` (${i.entries.length})` : ''}`).join(', ');
+          statusBanner = `<div class="mb-1.5 px-2 py-1 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-bold truncate">Intenção: ${escapeHtmlAttr(summaryLabels)}</div>`;
+        } else if (!isAdminMode && hasIntention) {
+          statusBanner = `<div class="mb-1.5 px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-400/45 text-amber-200 text-[10px] font-semibold">Em consulta — possível indisponibilidade</div>`;
+        }
+        const actionButtons = isAdminMode ? `
+          <div class="admin-icon-strip">
+            <button type="button" data-action="edit" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action text-brand-cyan/80 hover:text-brand-cyan" title="Editar">${ICON_EDIT_SVG}</button>
+            <button type="button" data-action="sold" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Vendido' : 'Marcar como vendido'}">${ICON_HAND_SVG}</button>
+            <button type="button" data-action="delete" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action text-rose-400/75 hover:text-rose-300" title="Excluir">${ICON_TRASH_SVG}</button>
+          </div>` : `<button type="button" data-action="cart" data-card-id="${escapeHtmlAttr(c.id)}" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}</button>`;
+        return `<div id="card-el-${escapeHtmlAttr(c.id)}" class="catalog-card-container ${(!isAdminMode && hasIntention) ? 'border-amber-400/50' : ''}">${statusBanner}<div class="catalog-card-image cursor-pointer" data-action="zoom" data-img="${escapeHtmlAttr(c.image || '')}" data-title="${escapeHtmlAttr(c.title)}">${hasPhoto ? `<img src="${escapeHtmlAttr(c.image)}" class="main-card-img" onerror="window.handleImageError(this, '${escapeHtmlAttr(c.id)}')">` : `<div class="flex flex-col items-center justify-center text-amber-500/60"><i class="fa-solid fa-image text-2xl"></i><span class="text-[10px]">Sem Foto</span></div>`}<div class="card-logo-center"><img src="logo.jpg" onerror="this.src='logo.png'"></div><div class="card-brand-vertical">Jaueras</div></div><div class="space-y-1"><div class="card-ref-text"># ${escapeHtmlAttr(c.ref || 'S/Ref')}</div><div class="card-serie-text">${escapeHtmlAttr(c.serie || c.operator)}</div><div class="card-footer-info"><div class="card-title-row"><div class="card-title-text">${escapeHtmlAttr(c.title)}</div><div class="card-price-text">R$ ${c.price.toFixed(2)}</div></div></div>${actionButtons}</div></div>`;
+      }).join('');
+    }
+
+    document.addEventListener('click', function (e) {
+      const target = e.target.closest('[data-action]');
+      if (!target) return;
+      const action = target.getAttribute('data-action');
+      if (action === 'cart') {
+        toggleCart(target.getAttribute('data-card-id'));
+      } else if (action === 'edit') {
+        openEditModal(target.getAttribute('data-card-id'));
+      } else if (action === 'sold') {
+        toggleSold(target.getAttribute('data-card-id'));
+      } else if (action === 'delete') {
+        deleteCard(target.getAttribute('data-card-id'));
+      } else if (action === 'zoom') {
+        openZoomModal(target.getAttribute('data-img'), target.getAttribute('data-title'));
+      } else if (action === 'jump-intention') {
+        jumpToCardFromIntention(target.getAttribute('data-card-id') || null, target.getAttribute('data-label') || '');
+      }
+    });
+
+    function updateCartUI() { document.getElementById('cart-counter').innerText = cart.length; }
+    function toggleCartModal(open) {
+      const m = document.getElementById('cart-modal');
+      m.classList.toggle('hidden', !open); m.classList.toggle('flex', open);
+      if (open) {
+        const listContainer = document.getElementById('cart-items-list');
+        const totalPriceEl = document.getElementById('cart-total-price');
+        const cartItems = cards.filter(c => cart.includes(c.id));
+        let total = 0;
+        if (cartItems.length === 0) { listContainer.innerHTML = `<div class="text-center py-12 text-slate-500 text-xs italic">Seu álbum está vazio.</div>`; totalPriceEl.innerText = 'R$ 0,00'; return; }
+        listContainer.innerHTML = cartItems.map(c => { total += c.price; return `<div class="bg-brand-dark p-3 rounded-xl border border-brand-border flex items-center justify-between gap-3"><div class="truncate"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-accent font-semibold">R$ ${c.price.toFixed(2)} &bull; ${escapeHtmlAttr(c.operator)}</p></div><button type="button" data-action="cart" data-card-id="${escapeHtmlAttr(c.id)}" class="text-slate-500 hover:text-red-400 p-2"><i class="fa-solid fa-trash text-xs"></i></button></div>`; }).join('');
+        totalPriceEl.innerText = `R$ ${total.toFixed(2)}`;
+      }
+    }
+    function toggleCart(id) {
+      if (!cart.includes(id)) cart.push(id); else cart = cart.filter(i => i !== id);
+      localStorage.setItem('tc_cart_items', JSON.stringify(cart));
+      updateCartUI();
+      renderCatalog();
+      const cartModal = document.getElementById('cart-modal');
+      if (cartModal && !cartModal.classList.contains('hidden')) toggleCartModal(true);
+    }
+
+    function buyerGroupKey(name) { const digits = (name || '').replace(/\D+/g, ''); return digits.length >= 8 ? digits.slice(-11) : normalizeText(name); }
+    function appendIntentionForBuyer(buyer, dateStr, newItems) {
+      const key = buyerGroupKey(buyer);
+      const existingGroup = purchaseIntentions.find(i => buyerGroupKey(i.buyer) === key);
+      const newEntry = { entryId: 'entry-' + Date.now() + '-' + Math.random().toString(36).slice(2, 5), date: dateStr, items: newItems };
+      if (existingGroup) {
+        existingGroup.buyer = buyer; existingGroup.date = dateStr;
+        existingGroup.entries = Array.isArray(existingGroup.entries) && existingGroup.entries.length > 0 ? existingGroup.entries : [{ entryId: 'legacy-' + existingGroup.id, date: existingGroup.date || dateStr, items: existingGroup.items || [] }];
+        existingGroup.entries.unshift(newEntry);
+        const seen = new Set();
+        existingGroup.items = existingGroup.entries.flatMap(e => e.items || []).filter(it => { const k = `${it.cardId || ''}::${normalizeText(it.label)}`; if (seen.has(k)) return false; seen.add(k); return true; });
+      } else {
+        purchaseIntentions.unshift({ id: 'intent-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6), buyer, date: dateStr, items: newItems, entries: [newEntry] });
+      }
+      localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
+    }
+
+    function encodeOrderToken(payloadObj) {
+      const jsonStr = JSON.stringify(payloadObj);
+      const bytes = new TextEncoder().encode(jsonStr);
+      let bin = '';
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return `[TC_PEDIDO:${btoa(bin)}]`;
+    }
+
+    function decodeOrderToken(text) {
+      const match = (text || '').match(/\[TC_PEDIDO:([A-Za-z0-9+/=]+)\]/);
+      if (!match) return null;
+      try {
+        const bin = atob(match[1]);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        const jsonStr = new TextDecoder().decode(bytes);
+        return JSON.parse(jsonStr);
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function buildCleanDisplayFromToken(decoded) {
+      if (!decoded || !Array.isArray(decoded.items) || decoded.items.length === 0) return '';
+      return decoded.items.map(it => {
+        const foundById = it.id ? cards.find(c => c.id === it.id) : null;
+        const label = it.operator ? `${it.title} (${it.operator})` : (foundById ? `${foundById.title} (${foundById.operator})` : (it.title || 'Cartão'));
+        return `• ${label}`;
+      }).join('\n');
+    }
+
+    function checkoutWhatsApp() {
+      const cartItems = cards.filter(c => cart.includes(c.id));
+      if (cartItems.length === 0) return;
+      const contactInp = document.getElementById('visitor-contact-input');
+      const buyerLabel = (contactInp && contactInp.value.trim()) || 'Visitante (WhatsApp)';
+      const dateStr = new Date().toLocaleDateString('pt-BR');
+      let total = 0;
+      let text = "Olá! Gostaria de verificar a disponibilidade e consultar os seguintes cartões:\n\n";
+      cartItems.forEach(c => { total += c.price; text += `• ${c.title} (${c.operator}) - R$ ${c.price.toFixed(2)}\n`; });
+      text += `\n*Total:* R$ ${total.toFixed(2)}`;
+      if (contactInp && contactInp.value.trim()) {
+        text += `\n*Contato:* ${contactInp.value.trim()}`;
+      }
+      const token = encodeOrderToken({
+        buyer: buyerLabel,
+        date: dateStr,
+        items: cartItems.map(c => ({ id: c.id, title: c.title, operator: c.operator }))
+      });
+      text += `\n\n${token}`;
+
+      appendIntentionForBuyer(buyerLabel, dateStr, cartItems.map(c => ({ label: `${c.title} (${c.operator})`, cardId: c.id })));
+      renderIntentionsList(); renderCatalog();
+      window.open(`https://api.whatsapp.com/send?phone=5519991203110&text=${encodeURIComponent(text)}`, '_blank');
+    }
+
+    function cleanWhatsAppClipboardText(raw) {
+      const decoded = decodeOrderToken(raw);
+      if (decoded && Array.isArray(decoded.items) && decoded.items.length > 0) {
+        return buildCleanDisplayFromToken(decoded);
+      }
+      return (raw || '')
+        .replace(/\[TC_PEDIDO:[A-Za-z0-9+/=]+\]/g, '')
+        .split(/\r?\n/)
+        .map(line => line.trim())
+        .filter(line => line && !/^<!doctype|^<html|^<head|^<body|^<script|^<style|<\/?[a-z0-9-]+[^>]*>/i.test(line) && !/^ol[aá]!|^gostaria de verificar|^total:|^contato:/i.test(line))
+        .join('\n')
+        .trim();
+    }
+
+    function autoSyncIntentionFromWhatsApp() {
+      const rawInp = document.getElementById('intention-raw-input');
+      const buyerInp = document.getElementById('intention-buyer-input');
+      if (!rawInp) return;
+      const decoded = decodeOrderToken(rawInp.value);
+      if (decoded) {
+        rawInp.dataset.encodedOrder = JSON.stringify(decoded);
+        if (buyerInp && decoded.buyer && decoded.buyer !== 'Visitante (WhatsApp)' && !buyerInp.value.trim()) {
+          buyerInp.value = decoded.buyer;
+        }
+        const cleanView = buildCleanDisplayFromToken(decoded);
+        if (cleanView && rawInp.value !== cleanView) {
+          rawInp.value = cleanView;
+        }
+      }
+    }
+
+    async function pasteWhatsAppIntoIntention() {
+      const rawInp = document.getElementById('intention-raw-input');
+      const buyerInp = document.getElementById('intention-buyer-input');
+      if (!navigator.clipboard || !navigator.clipboard.readText) { alert('Use Ctrl+V no campo de texto para colar a mensagem do WhatsApp.'); return; }
+      try {
+        const clipboardText = (await navigator.clipboard.readText() || '').trim();
+        if (!clipboardText) return;
+        const decoded = decodeOrderToken(clipboardText);
+        const cleaned = cleanWhatsAppClipboardText(clipboardText);
+        if (!cleaned) { alert('O texto copiado não parece ser um pedido de cartões. Copie apenas as linhas do pedido no WhatsApp.'); return; }
+        if (rawInp) {
+          rawInp.value = cleaned;
+          if (decoded) rawInp.dataset.encodedOrder = JSON.stringify(decoded);
+          else delete rawInp.dataset.encodedOrder;
+        }
+        if (buyerInp && !buyerInp.value.trim()) {
+          if (decoded && decoded.buyer && decoded.buyer !== 'Visitante (WhatsApp)') {
+            buyerInp.value = decoded.buyer;
+          } else {
+            const phoneMatch = cleaned.match(/(\+?\d{2}\s?)?\(?\d{2}\)?\s?\d{4,5}-?\d{4}/);
+            if (phoneMatch) buyerInp.value = phoneMatch[0].trim();
+          }
+        }
+      } catch (err) { alert('Permita o acesso à área de transferência no navegador ou cole com Ctrl+V.'); }
+    }
+
+    function formatDateBR(isoOrStr) {
+      if (!isoOrStr) return new Date().toLocaleDateString('pt-BR');
+      if (/^\d{4}-\d{2}-\d{2}$/.test(isoOrStr)) { const [y, m, d] = isoOrStr.split('-'); return `${d}/${m}/${y}`; }
+      return isoOrStr;
+    }
+
+    function findBestCardMatch(titlePart, opPart) {
+      const normTitle = normalizeText(titlePart);
+      const compTitle = compactText(titlePart);
+      const normOp = normalizeText(opPart);
+      if (!compTitle) return null;
+
+      const candidates = cards.filter(c => !normOp || matchOperator(c.operator, opPart));
+      const pool = candidates.length > 0 ? candidates : cards;
+
+      let best = null;
+      let bestScore = 0;
+
+      pool.forEach(c => {
+        const tNorm = normalizeText(c.title);
+        const tComp = compactText(c.title);
+        const refComp = compactText(c.ref);
+        const serieComp = compactText(c.serie);
+        const opComp = compactText(c.operator);
+
+        let score = 0;
+        if (tNorm === normTitle || tComp === compTitle) score += 100;
+        else if (refComp && (refComp === compTitle || compTitle.split(' ').includes(refComp))) score += 90;
+        else if (compTitle.length >= 3 && (tComp.includes(compTitle) || compTitle.includes(tComp))) score += 70;
+
+        const queryTokens = compTitle.split(' ').filter(tok => tok.length >= 2);
+        if (queryTokens.length > 0) {
+          const blob = `${tComp} ${refComp} ${serieComp} ${opComp}`;
+          const matchedTokens = queryTokens.filter(tok => blob.includes(tok));
+          if (matchedTokens.length === queryTokens.length) score += 45;
+          else score += matchedTokens.length * 12;
+        }
+
+        if (normOp && matchOperator(c.operator, opPart)) score += 15;
+        if (score > bestScore) { bestScore = score; best = c; }
+      });
+
+      return bestScore >= 20 ? best : null;
+    }
+
+    function parseIntentionText(rawText, encodedOrderObj) {
+      const decoded = encodedOrderObj || decodeOrderToken(rawText);
+      if (decoded && Array.isArray(decoded.items) && decoded.items.length > 0) {
+        return decoded.items.map(it => {
+          const foundById = it.id ? cards.find(c => c.id === it.id) : null;
+          const found = foundById || findBestCardMatch(it.title || '', it.operator || '');
+          const label = it.operator ? `${it.title} (${it.operator})` : (found ? `${found.title} (${found.operator})` : (it.title || 'Cartão'));
+          return { label, cardId: found ? found.id : (it.id || null) };
+        }).filter(x => x.label);
+      }
+
+      const lines = (rawText || '')
+        .replace(/\[TC_PEDIDO:[A-Za-z0-9+/=]+\]/g, '')
+        .split(/\r?\n/)
+        .map(l => l.trim())
+        .filter(Boolean)
+        .filter(line => !/^ol[aá]!|^gostaria de verificar|^total:|^contato:/i.test(line) && !/^\[\d{1,2}:\d{2}/.test(line));
+
+      const parsed = [];
+      lines.forEach(line => {
+        const segments = line.split(/\s*[;|]\s*/).map(s => s.trim()).filter(Boolean);
+        segments.forEach(seg => {
+          let clean = seg
+            .replace(/^[•\-*>\d.)]+\s*/, '')
+            .replace(/\s*-\s*R\$\s*[\d.,]+\s*$/i, '')
+            .replace(/\s*R\$\s*[\d.,]+\s*$/i, '')
+            .trim();
+          if (!clean) return;
+
+          let titlePart = clean;
+          let opPart = '';
+          const opMatch = clean.match(/\(([^()]+)\)\s*$/);
+          if (opMatch) {
+            opPart = opMatch[1].trim();
+            titlePart = clean.slice(0, opMatch.index).trim();
+          }
+
+          const found = findBestCardMatch(titlePart, opPart);
+          parsed.push({
+            label: opPart ? `${titlePart} (${opPart})` : (found ? `${found.title} (${found.operator})` : titlePart),
+            cardId: found ? found.id : null
+          });
+        });
+      });
+
+      return parsed.filter(x => x.label);
+    }
+
+    function addPurchaseIntention(event) {
+      event.preventDefault();
+      const buyerInp = document.getElementById('intention-buyer-input');
+      const rawInp = document.getElementById('intention-raw-input');
+      const rawText = (rawInp.value || '').trim();
+      let encodedObj = null;
+      if (rawInp && rawInp.dataset.encodedOrder) {
+        try { encodedObj = JSON.parse(rawInp.dataset.encodedOrder); } catch (e) { }
+      }
+      const decoded = encodedObj || decodeOrderToken(rawText);
+      const buyer = ((buyerInp.value || '').trim()) || (decoded && decoded.buyer) || '';
+      const dateStr = formatDateBR(document.getElementById('intention-date-input').value);
+      if (!buyer || !rawText) return;
+      const items = parseIntentionText(rawText, decoded);
+      if (items.length === 0) return;
+      appendIntentionForBuyer(buyer, dateStr, items);
+      rawInp.value = '';
+      if (rawInp) delete rawInp.dataset.encodedOrder;
+      renderIntentionsList(); renderCatalog();
+    }
+
+    function jumpToCardFromIntention(cardId, fallbackLabel) {
+      let targetCard = cardId ? cards.find(c => c.id === cardId) : null;
+      if (!targetCard && fallbackLabel) {
+        const cleanLabel = fallbackLabel.replace(/\([^()]+\)/g, '').trim();
+        targetCard = findBestCardMatch(cleanLabel, '');
+      }
+      document.getElementById('global-search-input').value = '';
+      selectedOp = 'Todos'; selectedType = 'Todos'; renderFilters(); filterType('Todos'); renderCatalog();
+      if (!targetCard) return;
+      setTimeout(() => {
+        const el = document.getElementById(`card-el-${targetCard.id}`);
+        if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('card-highlight-jump'); setTimeout(() => el.classList.remove('card-highlight-jump'), 2400); }
+      }, 80);
+    }
+
+    function removeIntention(intentionId) { purchaseIntentions = purchaseIntentions.filter(i => i.id !== intentionId); localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions)); renderIntentionsList(); renderCatalog(); }
+
+    function confirmIntentionAsSale(intentionId) {
+      const intent = purchaseIntentions.find(i => i.id === intentionId);
+      if (!intent) return;
+      const saleDate = new Date().toLocaleDateString('pt-BR');
+      const entries = Array.isArray(intent.entries) && intent.entries.length > 0 ? intent.entries : [{ date: intent.date || saleDate, items: intent.items || [] }];
+      const cardIds = Array.from(new Set(entries.flatMap(en => (en.items || []).map(it => it.cardId).filter(Boolean))));
+      const cardNames = Array.from(new Set(entries.flatMap(en => (en.items || []).map(it => it.label).filter(Boolean))));
+      cardIds.forEach(id => { if (!soldCards.includes(id)) soldCards.push(id); });
+      localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
+      soldRecords.unshift({ id: 'sale-' + Date.now(), buyer: intent.buyer, date: saleDate, cardIds, cardNames });
+      localStorage.setItem('tc_sold_records', JSON.stringify(soldRecords));
+      purchaseIntentions = purchaseIntentions.filter(i => i.id !== intentionId);
+      localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
+      renderIntentionsList(); renderSoldList(); renderCatalog();
+    }
+
+    function renderIntentionsList() {
+      const container = document.getElementById('intentions-list-container');
+      const badge = document.getElementById('intentions-counter-badge');
+      badge.innerText = `${purchaseIntentions.length} ${purchaseIntentions.length === 1 ? 'contato' : 'contatos'}`;
+      if (purchaseIntentions.length === 0) { container.innerHTML = `<div class="text-xs text-slate-500 italic py-6 text-center">Nenhuma intenção de compra registrada ainda.</div>`; return; }
+      container.innerHTML = purchaseIntentions.map(intent => {
+        const entries = Array.isArray(intent.entries) && intent.entries.length > 0 ? intent.entries : [{ entryId: 'single-' + intent.id, date: intent.date, items: intent.items || [] }];
+        const entriesHtml = entries.map(en => `<div class="bg-brand-card/80 p-2.5 rounded-lg border border-brand-border/80 space-y-1.5"><div class="text-[10px] font-bold text-amber-300/90 uppercase">Data: ${escapeHtmlAttr(en.date)}</div><div class="flex flex-wrap gap-1.5">${(en.items || []).map(it => `<button type="button" data-action="jump-intention" data-card-id="${escapeHtmlAttr(it.cardId || '')}" data-label="${escapeHtmlAttr(it.label || '')}" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-500/15 hover:bg-amber-500/30 text-amber-200 border border-amber-400/30 text-[11px] font-semibold cursor-pointer">${escapeHtmlAttr(it.label)}</button>`).join(' ')}</div></div>`).join('');
+        return `<div class="bg-brand-dark p-3.5 rounded-xl border border-amber-400/25 space-y-2.5 text-xs"><div class="flex items-center justify-between gap-2 text-slate-200"><div><span class="font-bold text-amber-300">Intenção de compra:</span> <span class="font-extrabold text-white">${escapeHtmlAttr(intent.buyer)}</span></div><span class="text-[10px] px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-200 border border-amber-400/30">${entries.length} ${entries.length === 1 ? 'pedido' : 'pedidos'}</span></div><div class="space-y-2">${entriesHtml}</div><div class="flex items-center justify-end gap-2 pt-1 border-t border-brand-border/60"><button type="button" onclick="confirmIntentionAsSale('${escapeHtmlAttr(intent.id)}')" class="px-2.5 py-1 bg-emerald-700 hover:bg-emerald-600 text-white rounded-lg text-[10px] font-bold">Marcar Vendido</button><button type="button" onclick="removeIntention('${escapeHtmlAttr(intent.id)}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold">Excluir</button></div></div>`;
+      }).join('');
+    }
+
+    function renderSoldList() {
+      const container = document.getElementById('sold-list-container');
+      const badge = document.getElementById('sold-counter-badge');
+      const soldHistoryIds = getSoldHistoryIds();
+      badge.innerText = `${soldCards.length} ${soldCards.length === 1 ? 'vendido' : 'vendidos'}`;
+      if (soldRecords.length === 0 && soldHistoryIds.length === 0) { container.innerHTML = `<div class="text-xs text-slate-500 italic py-6 text-center">Nenhum cartão marcado como vendido.</div>`; return; }
+
+      const recordsHtml = soldRecords.map(rec => `<div class="bg-brand-dark p-3.5 rounded-xl border border-emerald-500/25 flex items-start justify-between gap-3 text-xs"><div class="space-y-1"><p class="text-slate-200"><strong class="text-emerald-300">${escapeHtmlAttr(rec.buyer)}</strong> comprou os cartões <strong class="text-white">${escapeHtmlAttr((rec.cardNames || []).join(', '))}</strong> em <strong class="text-emerald-200">${escapeHtmlAttr(rec.date)}</strong>.</p></div><button type="button" onclick="restoreSaleRecord('${escapeHtmlAttr(rec.id)}')" class="px-2.5 py-1 bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-lg text-[10px] font-bold flex-shrink-0">Restaurar</button></div>`).join('');
+
+      const copyCheckboxesHtml = soldHistoryIds.map(cardId => {
+        const isAvailableForVisitors = !soldCards.includes(cardId);
+        return `<label class="bg-brand-dark/90 px-3 py-2 rounded-xl border border-brand-border flex items-center justify-between gap-2 text-xs cursor-pointer select-none"><span class="text-slate-200 font-semibold truncate">${escapeHtmlAttr(getCardLabel(cardId))}</span><span class="inline-flex items-center gap-1.5 text-[10px] font-bold ${isAvailableForVisitors ? 'text-emerald-300' : 'text-amber-300'} whitespace-nowrap"><input type="checkbox" ${isAvailableForVisitors ? 'checked' : ''} onchange="if(this.checked){returnCopyToVisitors('${escapeHtmlAttr(cardId)}');}else{toggleSold('${escapeHtmlAttr(cardId)}');}" class="accent-emerald-500"><span>Voltar uma cópia para visitantes</span></span></label>`;
+      }).join('');
+
+      container.innerHTML = `${recordsHtml}${copyCheckboxesHtml ? `<div class="pt-2 border-t border-brand-border/70 space-y-2"><div class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Nova remessa / Segunda via</div>${copyCheckboxesHtml}</div>` : ''}`;
+    }
+
+    function restoreSaleRecord(recordId) {
+      const rec = soldRecords.find(r => r.id === recordId);
+      if (rec) {
+        const idsToRestore = Array.isArray(rec.cardIds) ? rec.cardIds.filter(Boolean) : [];
+        if (idsToRestore.length > 0) {
+          soldCards = soldCards.filter(id => !idsToRestore.includes(id));
+        } else if (Array.isArray(rec.cardNames) && rec.cardNames.length > 0) {
+          const targetNames = new Set(rec.cardNames.map(nm => normalizeText(nm)));
+          soldCards = soldCards.filter(id => !targetNames.has(normalizeText(getCardLabel(id))));
+        }
+        localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
+      }
+      soldRecords = soldRecords.filter(r => r.id !== recordId);
+      localStorage.setItem('tc_sold_records', JSON.stringify(soldRecords));
+      renderSoldList();
+      renderCatalog();
+    }
+
+    function toggleSold(id) {
+      if (soldCards.includes(id)) {
+        returnCopyToVisitors(id);
+        return;
+      }
+      const saleDate = new Date().toLocaleDateString('pt-BR');
+      soldCards.push(id);
+      soldRecords.unshift({
+        id: 'sale-' + Date.now() + '-' + Math.random().toString(36).slice(2, 5),
+        buyer: 'Comprador',
+        date: saleDate,
+        cardIds: [id],
+        cardNames: [getCardLabel(id)]
+      });
+      localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
+      localStorage.setItem('tc_sold_records', JSON.stringify(soldRecords));
+      renderSoldList();
+      renderCatalog();
+    }
+
+    function deleteCard(id) {
+      if (!confirm('Deseja realmente remover este cartão da visualização?')) return;
+      if (!hiddenCards.includes(id)) hiddenCards.push(id);
+      localStorage.setItem('tc_hidden_cards', JSON.stringify(hiddenCards));
+      customCards = customCards.filter(c => c.id !== id); localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+      cards = cards.filter(c => c.id !== id); renderCatalog(); renderSoldList(); updateMissingPhotoCount();
+    }
+
+    function populateOperatorSelect() {
+      const opts = DEFAULT_OPS.map(op => `<option value="${op}">${op}</option>`).join('');
+      const s = document.getElementById('f-operator'); const l = document.getElementById('linker-op-select');
+      if (s) s.innerHTML = opts; if (l) l.innerHTML = opts;
+    }
+
+    function openModal() {
+      document.getElementById('modal-title').innerText = 'Novo Cartão';
+      ['f-id', 'f-title', 'f-serie', 'f-ref', 'f-image'].forEach(id => document.getElementById(id).value = '');
+      document.getElementById('f-price').value = '2.00';
+      populateOperatorSelect();
+      const m = document.getElementById('admin-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+    }
+
+    function openEditModal(id) {
+      const c = cards.find(item => item.id === id); if (!c) return;
+      populateOperatorSelect();
+      document.getElementById('modal-title').innerText = 'Editar Cartão';
+      document.getElementById('f-id').value = c.id; document.getElementById('f-title').value = c.title;
+      document.getElementById('f-serie').value = c.serie || ''; document.getElementById('f-ref').value = c.ref || '';
+      document.getElementById('f-operator').value = c.operator; document.getElementById('f-price').value = c.price; document.getElementById('f-image').value = c.image || '';
+      const m = document.getElementById('admin-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+    }
+
+    function closeModal() { const m = document.getElementById('admin-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+
+    function handleSingleCardFile(event) {
+      const file = event.target.files && event.target.files[0]; if (!file) return;
+      const opFolder = getOperatorFolder(document.getElementById('f-operator').value || 'Outras');
+      document.getElementById('f-image').value = `fotos/${opFolder}/${file.name}`;
+    }
+
+    function saveCard(event) {
+      event.preventDefault();
+      const id = document.getElementById('f-id').value, title = document.getElementById('f-title').value.trim(), serie = document.getElementById('f-serie').value.trim(), ref = document.getElementById('f-ref').value.trim(), operator = document.getElementById('f-operator').value, price = parseFloat(document.getElementById('f-price').value) || 2.00, image = document.getElementById('f-image').value.trim();
+      if (id) {
+        const target = cards.find(c => c.id === id);
+        if (target) Object.assign(target, { title, serie, ref, operator, price, image, imageHasError: false, type: classifyCardType(title) });
+        if (externalCards.some(c => c.id === id)) { localEdits[id] = { title, serie, ref, operator, price, image }; localStorage.setItem('tc_card_edits', JSON.stringify(localEdits)); }
+        else { const idx = customCards.findIndex(c => c.id === id); if (idx !== -1) { customCards[idx] = { ...customCards[idx], title, serie, ref, operator, price, image, type: classifyCardType(title) }; localStorage.setItem('tc_custom_items', JSON.stringify(customCards)); } }
+      } else {
+        const newCard = { id: 'custom-' + Date.now(), title, serie, ref, operator, price, image, type: classifyCardType(title) };
+        customCards.unshift(newCard); cards.unshift(newCard); localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+      }
+      closeModal(); renderCatalog(); updateMissingPhotoCount();
+    }
+
+    function openExportModal() {
+      document.getElementById('export-search-input').value = '';
+      document.getElementById('export-checkboxes-container').innerHTML = DEFAULT_OPS.map(op => `<label class="export-op-item flex items-center gap-2 p-2.5 bg-brand-dark rounded-xl border border-brand-border cursor-pointer hover:border-indigo-500/50"><input type="checkbox" class="export-op-chk accent-indigo-500" value="${op}"><span class="text-xs font-bold text-white">${op}</span></label>`).join('');
+      const m = document.getElementById('export-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function filterExportList() {
+      const q = normalizeText(document.getElementById('export-search-input').value);
+      let visibleCount = 0;
+      document.querySelectorAll('.export-op-item').forEach(el => { const match = !q || normalizeText(el.innerText).includes(q); el.style.display = match ? 'flex' : 'none'; if (match) visibleCount++; });
+      document.getElementById('export-empty-msg').classList.toggle('hidden', visibleCount > 0);
+    }
+    function handleExportSearchKey(e) { if (e.key === 'Enter') { e.preventDefault(); downloadSelectedJS(); } }
+    function toggleAllExportCheckboxes(checked) { document.querySelectorAll('.export-op-item').forEach(el => { if (el.style.display !== 'none') { const chk = el.querySelector('.export-op-chk'); if (chk) chk.checked = checked; } }); }
+    function closeExportModal() { const m = document.getElementById('export-modal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+    function downloadSingleJS(opName) {
+      const slug = normalizeText(opName).replace(/[^a-z0-9]/g, '');
+      const opItems = cards.filter(c => matchOperator(c.operator, opName) && !soldCards.includes(c.id)).map(c => ({ id: c.id, title: c.title, serie: c.serie || '', ref: c.ref || '', operator: c.operator, price: c.price, image: c.image || '' }));
+      const blob = new Blob([`window.${slug}Data = ${JSON.stringify(opItems, null, 2)};\n`], { type: 'application/javascript;charset=utf-8' });
+      const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = `${slug}.js`; a.click(); URL.revokeObjectURL(url);
+    }
+    function downloadSelectedJS() {
+      const checkboxes = Array.from(document.querySelectorAll('.export-op-chk:checked'));
+      if (checkboxes.length > 0) { checkboxes.forEach(chk => downloadSingleJS(chk.value)); closeExportModal(); return; }
+      const visibleItems = Array.from(document.querySelectorAll('.export-op-item')).filter(el => el.style.display !== 'none');
+      if (visibleItems.length === 1) { const chk = visibleItems[0].querySelector('.export-op-chk'); if (chk) { downloadSingleJS(chk.value); closeExportModal(); return; } }
+      alert('Marque pelo menos uma operadora ou digite o nome exato dela (ex: CTBC) para baixar.');
+    }
+
+    function openLinkerModal() {
+      populateOperatorSelect();
+      if (selectedOp !== 'Todos') { const opSelect = document.getElementById('linker-op-select'); const matchOpt = Array.from(opSelect.options).find(opt => matchOperator(opt.value, selectedOp)); if (matchOpt) opSelect.value = matchOpt.value; }
+      linkerFiles = []; linkerCurrentIndex = 0; document.getElementById('linker-file-input').value = '';
+      updateLinkerPreview(); renderLinkerCardsItems();
+      const m = document.getElementById('linker-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeLinkerModal() { const m = document.getElementById('linker-modal'); m.classList.add('hidden'); m.classList.remove('flex'); updateMissingPhotoCount(); renderCatalog(); }
+    function handleLinkerFiles(event) {
+      const files = Array.from(event.target.files || []); if (files.length === 0) return;
+      linkerFiles = files.map(file => ({ name: file.name, url: URL.createObjectURL(file) }));
+      linkerCurrentIndex = 0; event.target.value = ''; updateLinkerPreview(); renderLinkerCardsItems();
+    }
+    function updateLinkerPreview() {
+      const container = document.getElementById('linker-preview-container'), counter = document.getElementById('linker-preview-counter');
+      if (linkerFiles.length === 0) { container.innerHTML = `<span class="text-slate-500 italic text-[11px]">Nenhuma foto pendente na fila.</span>`; counter.innerText = `0 pendentes`; return; }
+      if (linkerCurrentIndex >= linkerFiles.length) linkerCurrentIndex = linkerFiles.length - 1;
+      const current = linkerFiles[linkerCurrentIndex];
+      container.innerHTML = `<img src="${current.url}" class="max-h-full max-w-full object-contain rounded">`;
+      counter.innerText = `Foto ${linkerCurrentIndex + 1} de ${linkerFiles.length}: ${current.name}`;
+    }
+    function linkerPrevPhoto() { if (linkerFiles.length > 0) { linkerCurrentIndex = (linkerCurrentIndex - 1 + linkerFiles.length) % linkerFiles.length; updateLinkerPreview(); } }
+    function linkerNextPhoto() { if (linkerFiles.length > 0) { linkerCurrentIndex = (linkerCurrentIndex + 1) % linkerFiles.length; updateLinkerPreview(); } }
+    function updateLinkerCardsList() { renderLinkerCardsItems(); }
+
+    function applyPhotoToCardObject(card, finalPath) {
+      card.image = finalPath;
+      card.imageHasError = false;
+      if (externalCards.some(item => item.id === card.id)) {
+        if (!localEdits[card.id]) {
+          localEdits[card.id] = { operator: card.operator, price: card.price, title: card.title, serie: card.serie, ref: card.ref };
+        }
+        localEdits[card.id].image = finalPath;
+        localStorage.setItem('tc_card_edits', JSON.stringify(localEdits));
+      } else {
+        const idx = customCards.findIndex(item => item.id === card.id);
+        if (idx !== -1) {
+          customCards[idx].image = finalPath;
+          localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+        }
+      }
+    }
+
+    function autoMatchLinkerPhotosByRef() {
+      if (linkerFiles.length === 0) {
+        alert('Selecione primeiro as fotos na fila.');
+        return;
+      }
+      const opName = document.getElementById('linker-op-select').value;
+      const opFolder = getOperatorFolder(opName);
+      const opCards = cards.filter(c => matchOperator(c.operator, opName));
+      let matchedCount = 0;
+
+      for (let i = linkerFiles.length - 1; i >= 0; i--) {
+        const fileObj = linkerFiles[i];
+        const baseNameNoExt = normalizeText(fileObj.name.replace(/\.[^.]+$/, ''));
+        const compactFile = compactText(fileObj.name.replace(/\.[^.]+$/, ''));
+        const candidateCard = opCards.find(c => {
+          if (!c.ref) return false;
+          const refNorm = normalizeText(c.ref);
+          const refComp = compactText(c.ref);
+          return (refNorm.length >= 2 && baseNameNoExt.includes(refNorm)) || (refComp.length >= 2 && compactFile.includes(refComp));
+        });
+        if (candidateCard) {
+          applyPhotoToCardObject(candidateCard, `fotos/${opFolder}/${fileObj.name}`);
+          linkerFiles.splice(i, 1);
+          matchedCount++;
+        }
+      }
+
+      if (linkerCurrentIndex >= linkerFiles.length) linkerCurrentIndex = 0;
+      updateLinkerPreview();
+      renderLinkerCardsItems();
+      updateMissingPhotoCount();
+      renderCatalog();
+      alert(matchedCount > 0 ? `${matchedCount} foto(s) vinculada(s) automaticamente pela referência.` : 'Nenhuma foto da fila bateu com o código/referência dos cartões desta operadora.');
+    }
+
+    function selectLinkerPhoto(index) {
+      if (index < 0 || index >= linkerFiles.length) return;
+      linkerCurrentIndex = index;
+      updateLinkerPreview();
+      renderLinkerCardsItems();
+    }
+
+    function renderLinkerCardsItems() {
+      const opName = document.getElementById('linker-op-select').value;
+      const query = normalizeText(document.getElementById('linker-search-input').value);
+      const onlyMissing = document.getElementById('linker-only-missing').checked;
+      const loadedContainer = document.getElementById('linker-loaded-list');
+      const attachedContainer = document.getElementById('linker-attached-list');
+      const loadedCountEl = document.getElementById('linker-loaded-count');
+      const attachedCountEl = document.getElementById('linker-attached-count');
+
+      let opCards = cards.filter(c => matchOperator(c.operator, opName));
+      if (onlyMissing) opCards = opCards.filter(c => !c.image || c.image.trim() === '' || c.imageHasError);
+      if (query) opCards = opCards.filter(c => normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query));
+
+      document.getElementById('linker-cards-count-badge').innerText = `${opCards.length} cartões`;
+      if (loadedCountEl) loadedCountEl.innerText = `${linkerFiles.length} ${linkerFiles.length === 1 ? 'foto' : 'fotos'}`;
+      if (attachedCountEl) attachedCountEl.innerText = `${opCards.length} ${opCards.length === 1 ? 'cartão' : 'cartões'}`;
+
+      if (loadedContainer) {
+        if (linkerFiles.length === 0) {
+          loadedContainer.innerHTML = `<div class="text-center py-10 text-slate-500 italic text-xs">Nenhuma foto carregada na fila. Clique em "Selecionar Fotos".</div>`;
+        } else {
+          loadedContainer.innerHTML = linkerFiles.map((fileObj, idx) => {
+            const isSelected = idx === linkerCurrentIndex;
+            return `<div onclick="selectLinkerPhoto(${idx})" class="p-2 rounded-xl border cursor-pointer flex items-center justify-between gap-2 transition-all ${isSelected ? 'bg-emerald-950/60 border-emerald-400' : 'bg-brand-card border-brand-border hover:border-slate-500'}"><div class="flex items-center gap-2.5 min-w-0"><img src="${fileObj.url}" class="w-11 h-11 rounded-lg object-contain bg-brand-dark border border-brand-border flex-shrink-0"><div class="min-w-0"><p class="text-white text-xs font-bold truncate">${escapeHtmlAttr(fileObj.name)}</p><p class="text-[10px] ${isSelected ? 'text-emerald-300 font-bold' : 'text-slate-400'}">${isSelected ? 'Selecionada para vincular' : `Posição #${idx + 1}`}</p></div></div><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-brand-dark text-slate-300 flex-shrink-0">#${idx + 1}</span></div>`;
+          }).join('');
+        }
+      }
+
+      if (attachedContainer) {
+        if (opCards.length === 0) {
+          attachedContainer.innerHTML = `<div class="text-center py-10 text-slate-500 italic text-xs">Nenhum cartão encontrado com esses filtros.</div>`;
+        } else {
+          attachedContainer.innerHTML = opCards.map(c => {
+            const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
+            const opFolder = getOperatorFolder(c.operator);
+            const suggestedPath = `fotos/${opFolder}/${c.ref || 'foto'}.JPG`;
+            return `<div class="bg-brand-card p-2.5 rounded-xl border border-brand-border flex items-center justify-between gap-2.5 min-w-0"><div class="flex items-center gap-2.5 overflow-hidden min-w-0"><div class="w-11 h-11 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate min-w-0"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono truncate">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-2.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1 flex-shrink-0"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div>`;
+          }).join('');
+        }
+      }
+    }
+
+    function bindLinkerPhotoToCard(cardId, defaultPath) {
+      const opFolder = getOperatorFolder(document.getElementById('linker-op-select').value);
+      let finalPath = defaultPath;
+      if (linkerFiles.length > 0) {
+        finalPath = `fotos/${opFolder}/${linkerFiles[linkerCurrentIndex].name}`;
+        linkerFiles.splice(linkerCurrentIndex, 1);
+        if (linkerFiles.length > 0) {
+          linkerCurrentIndex = linkerCurrentIndex % linkerFiles.length;
+        } else {
+          linkerCurrentIndex = 0;
+        }
+      }
+      const c = cards.find(item => item.id === cardId);
+      if (c) {
+        applyPhotoToCardObject(c, finalPath);
+      }
+      updateLinkerPreview();
+      renderLinkerCardsItems();
+      updateMissingPhotoCount();
+      renderCatalog();
+    }
+  </script>
+</body>
+
+</html>
