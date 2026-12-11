@@ -802,10 +802,23 @@
         style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));">
         <section id="linker-col-a"
           class="bg-brand-dark/95 border border-emerald-500/30 rounded-2xl p-3.5 flex flex-col min-h-0 overflow-hidden">
-          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-3 flex-shrink-0">
+          <div class="flex items-center justify-between border-b border-brand-border pb-2 mb-2.5 flex-shrink-0">
             <span class="text-xs font-extrabold text-emerald-300 uppercase tracking-wider">A &bull; Fotos
               Carregadas</span>
             <span id="linker-loaded-count" class="text-[11px] font-bold text-slate-400">0 fotos</span>
+          </div>
+          <div class="flex items-center gap-1.5 mb-2.5 flex-shrink-0">
+            <div class="relative flex-grow">
+              <span class="absolute inset-y-0 left-0 flex items-center pl-2.5 pointer-events-none text-slate-400">
+                <i class="fa-solid fa-magnifying-glass text-emerald-400 text-[10px]"></i>
+              </span>
+              <input type="text" id="linker-photo-search-input" oninput="filterLinkerLoadedPhotos(this.value)"
+                placeholder="Buscar nas fotos carregadas (ex: 89FM, Arwen, N04)..."
+                class="w-full pl-7 pr-2 py-1.5 bg-brand-card border border-emerald-500/40 rounded-lg text-white placeholder-slate-500 text-[11px] outline-none focus:border-emerald-300">
+            </div>
+            <button type="button" onclick="clearLinkerLoadedPhotoSearch()"
+              class="px-2.5 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-lg text-[11px] flex-shrink-0"
+              title="Limpar busca das fotos">Limpar</button>
           </div>
           <div id="linker-loaded-list" class="space-y-2 overflow-y-auto pr-1 flex-grow"></div>
         </section>
@@ -990,6 +1003,7 @@
     let isAdminMode = false;
     let linkerFiles = [];
     let linkerCurrentIndex = 0;
+    let linkerLoadedPhotoQuery = '';
 
     function normalizeText(t) { return (t || '').toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
     function compactText(t) { return normalizeText(t).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
@@ -1053,6 +1067,49 @@
     });
     customCards = customCards.filter(c => !hiddenCards.includes(c.id));
     let cards = [...customCards, ...externalCards];
+
+    // Auto-fix permanente para os cartões específicos da Telefônica (Série 108)
+    (function applyFixedSerie108Photos() {
+      const fixedRules = [
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && (normalizeText(c.title).includes('89fm') || normalizeText(c.title).includes('89 fm') || normalizeText(c.ref).includes('89fm')),
+          image: 'fotos/telefonica/108-TEL-FIL-AV.04-89FM.jpg'
+        },
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && (normalizeText(c.ref).includes('108-tel-fil-av.04-n04') || (normalizeText(c.title).includes('alien') && normalizeText(c.title).includes('predador'))),
+          image: 'fotos/telefonica/108-TEL-FIL-AV.04-N04.jpg'
+        },
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && (normalizeText(c.ref).includes('108-tel-fil-av.01e') || normalizeText(c.title).includes('arwen')),
+          image: 'fotos/telefonica/108-TEL-FIL-AV.01E-Arwen.jpg'
+        },
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && (normalizeText(c.ref).includes('108-tel-fil-av.01f') || normalizeText(c.title).includes('gandalf')),
+          image: 'fotos/telefonica/108-TEL-FIL-AV.01F-Gandalf.jpg'
+        }
+      ];
+
+      let changed = false;
+      cards.forEach(c => {
+        for (const rule of fixedRules) {
+          if (rule.match(c)) {
+            c.image = rule.image;
+            c.imageHasError = false;
+            if (externalCards.some(item => item.id === c.id)) {
+              if (!localEdits[c.id]) {
+                localEdits[c.id] = { operator: c.operator, price: c.price, title: c.title, serie: c.serie, ref: c.ref };
+              }
+              localEdits[c.id].image = rule.image;
+              changed = true;
+            }
+            break;
+          }
+        }
+      });
+      if (changed) {
+        try { localStorage.setItem('tc_card_edits', JSON.stringify(localEdits)); } catch (e) {}
+      }
+    })();
 
     function initTeleCards() {
       sessionStorage.removeItem(BASTIDORES_SESSION_KEY);
@@ -1639,7 +1696,8 @@
     function openLinkerModal() {
       populateOperatorSelect();
       if (selectedOp !== 'Todos') { const opSelect = document.getElementById('linker-op-select'); const matchOpt = Array.from(opSelect.options).find(opt => matchOperator(opt.value, selectedOp)); if (matchOpt) opSelect.value = matchOpt.value; }
-      linkerFiles = []; linkerCurrentIndex = 0; document.getElementById('linker-file-input').value = '';
+      linkerFiles = []; linkerCurrentIndex = 0; linkerLoadedPhotoQuery = ''; document.getElementById('linker-file-input').value = '';
+      const photoSearchInp = document.getElementById('linker-photo-search-input'); if (photoSearchInp) photoSearchInp.value = '';
       const kwInput = document.getElementById('linker-keyword-filter');
       if (kwInput) kwInput.value = '';
       updateLinkerPreview(); renderLinkerCardsItems();
@@ -1649,7 +1707,7 @@
     function handleLinkerFiles(event) {
       const files = Array.from(event.target.files || []); if (files.length === 0) return;
       linkerFiles = files.map(file => ({ name: file.name, url: URL.createObjectURL(file) }));
-      linkerCurrentIndex = 0; event.target.value = ''; updateLinkerPreview(); renderLinkerCardsItems();
+      linkerCurrentIndex = 0; linkerLoadedPhotoQuery = ''; const photoSearchInp = document.getElementById('linker-photo-search-input'); if (photoSearchInp) photoSearchInp.value = ''; event.target.value = ''; updateLinkerPreview(); renderLinkerCardsItems();
     }
     function updateLinkerPreview() {
       const container = document.getElementById('linker-preview-container'), counter = document.getElementById('linker-preview-counter');
@@ -1762,6 +1820,64 @@
       renderLinkerCardsItems();
     }
 
+    function filterLinkerLoadedPhotos(val) {
+      linkerLoadedPhotoQuery = val || '';
+      const photoQuery = normalizeText(linkerLoadedPhotoQuery);
+      if (photoQuery && linkerFiles.length > 0) {
+        const firstMatchIdx = linkerFiles.findIndex(f => normalizeText(f.name).includes(photoQuery) || compactText(f.name).includes(compactText(photoQuery)));
+        if (firstMatchIdx !== -1) {
+          linkerCurrentIndex = firstMatchIdx;
+          updateLinkerPreview();
+        }
+      }
+      renderLinkerCardsItems();
+    }
+
+    function clearLinkerLoadedPhotoSearch() {
+      linkerLoadedPhotoQuery = '';
+      const inp = document.getElementById('linker-photo-search-input');
+      if (inp) inp.value = '';
+      renderLinkerCardsItems();
+    }
+
+    function searchLoadedPhotoForCard(cardId) {
+      const card = cards.find(item => item.id === cardId);
+      if (!card) return;
+      const inp = document.getElementById('linker-photo-search-input');
+
+      const candidates = [];
+      if (card.ref && card.ref.trim()) {
+        candidates.push(card.ref.trim());
+        const refParts = card.ref.trim().split('-').map(p => p.trim()).filter(Boolean);
+        if (refParts.length > 1) candidates.push(refParts[refParts.length - 1]);
+      }
+      const stopWords = new Set(['serie', 'completa', 'lote', 'avulso', 'cards', 'cartao', 'cartoes', 'filme', 'filmes', 'de', 'da', 'do', 'dos', 'das', 'e', 'o', 'a', 'os', 'as']);
+      const titleWords = (card.title || '').split(/[\s\-–—/(),.:;]+/).map(w => w.trim()).filter(w => w.length >= 2 && !stopWords.has(normalizeText(w)));
+      candidates.push(...titleWords);
+
+      let chosenTerm = candidates[0] || card.title || '';
+      if (linkerFiles.length > 0) {
+        for (const term of candidates) {
+          const normTerm = normalizeText(term);
+          const compTerm = compactText(term);
+          const foundIdx = linkerFiles.findIndex(f => normalizeText(f.name).includes(normTerm) || (compTerm.length >= 2 && compactText(f.name).includes(compTerm)));
+          if (foundIdx !== -1) {
+            chosenTerm = term;
+            linkerCurrentIndex = foundIdx;
+            updateLinkerPreview();
+            break;
+          }
+        }
+      }
+
+      linkerLoadedPhotoQuery = chosenTerm;
+      if (inp) {
+        inp.value = chosenTerm;
+        inp.focus();
+      }
+      renderLinkerCardsItems();
+    }
+
     function renderLinkerCardsItems() {
       const opName = document.getElementById('linker-op-select').value;
       const query = normalizeText(document.getElementById('linker-search-input').value);
@@ -1782,11 +1898,25 @@
       if (loadedCountEl) loadedCountEl.innerText = `${linkerFiles.length} ${linkerFiles.length === 1 ? 'foto' : 'fotos'}`;
       if (attachedCountEl) attachedCountEl.innerText = `${opCards.length} ${opCards.length === 1 ? 'cartão' : 'cartões'}`;
 
+      const photoQuery = normalizeText(linkerLoadedPhotoQuery);
+      const indexedFiles = linkerFiles.map((fileObj, idx) => ({ fileObj, idx }));
+      const filteredFiles = photoQuery
+        ? indexedFiles.filter(({ fileObj }) => normalizeText(fileObj.name).includes(photoQuery) || compactText(fileObj.name).includes(compactText(photoQuery)))
+        : indexedFiles;
+
+      if (loadedCountEl) {
+        loadedCountEl.innerText = photoQuery
+          ? `${filteredFiles.length} de ${linkerFiles.length} fotos`
+          : `${linkerFiles.length} ${linkerFiles.length === 1 ? 'foto' : 'fotos'}`;
+      }
+
       if (loadedContainer) {
         if (linkerFiles.length === 0) {
           loadedContainer.innerHTML = `<div class="text-center py-10 text-slate-500 italic text-xs">Nenhuma foto carregada na fila. Clique em "Selecionar Fotos".</div>`;
+        } else if (filteredFiles.length === 0) {
+          loadedContainer.innerHTML = `<div class="text-center py-10 text-slate-500 italic text-xs">Nenhuma foto encontrada para "${escapeHtmlAttr(linkerLoadedPhotoQuery)}".</div>`;
         } else {
-          loadedContainer.innerHTML = linkerFiles.map((fileObj, idx) => {
+          loadedContainer.innerHTML = filteredFiles.map(({ fileObj, idx }) => {
             const isSelected = idx === linkerCurrentIndex;
             return `<div onclick="selectLinkerPhoto(${idx})" class="p-2 rounded-xl border cursor-pointer flex items-center justify-between gap-2 transition-all ${isSelected ? 'bg-emerald-950/60 border-emerald-400' : 'bg-brand-card border-brand-border hover:border-slate-500'}"><div class="flex items-center gap-2.5 min-w-0"><img src="${fileObj.url}" class="w-11 h-11 rounded-lg object-contain bg-brand-dark border border-brand-border flex-shrink-0"><div class="min-w-0"><p class="text-white text-xs font-bold truncate">${escapeHtmlAttr(fileObj.name)}</p><p class="text-[10px] ${isSelected ? 'text-emerald-300 font-bold' : 'text-slate-400'}">${isSelected ? 'Selecionada para vincular' : `Posição #${idx + 1}`}</p></div></div><span class="text-[10px] font-mono px-2 py-0.5 rounded bg-brand-dark text-slate-300 flex-shrink-0">#${idx + 1}</span></div>`;
           }).join('');
@@ -1801,7 +1931,7 @@
             const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
             const opFolder = getOperatorFolder(c.operator);
             const suggestedPath = `fotos/${opFolder}/${c.ref || 'foto'}.JPG`;
-            return `<div class="bg-brand-card p-2.5 rounded-xl border border-brand-border flex items-center justify-between gap-2.5 min-w-0"><div class="flex items-center gap-2.5 overflow-hidden min-w-0"><div class="w-11 h-11 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate min-w-0"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono truncate">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-2.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1 flex-shrink-0"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div>`;
+            return `<div class="bg-brand-card p-2.5 rounded-xl border border-brand-border flex items-center justify-between gap-2 min-w-0"><div class="flex items-center gap-2.5 overflow-hidden min-w-0"><div class="w-11 h-11 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate min-w-0"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono truncate">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><div class="flex items-center gap-1.5 flex-shrink-0"><button type="button" onclick="searchLoadedPhotoForCard('${escapeHtmlAttr(c.id)}')" class="px-2.5 py-2 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1" title="Buscar na fila de fotos carregadas a foto correspondente a esta casinha"><i class="fa-solid fa-magnifying-glass text-[10px]"></i> Buscar foto</button><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-2.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div></div>`;
           }).join('');
         }
       }
