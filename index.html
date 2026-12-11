@@ -779,6 +779,18 @@
         <input type="text" id="linker-search-input" oninput="renderLinkerCardsItems()"
           placeholder="Filtrar cartões por nome ou código..."
           class="flex-grow w-full px-3 py-2 bg-brand-dark border border-brand-border rounded-xl text-white placeholder-slate-500 outline-none focus:border-emerald-400">
+        <div class="flex items-center gap-1.5 w-full sm:w-auto">
+          <input type="text" id="linker-keyword-filter" oninput="renderLinkerCardsItems()"
+            placeholder="Palavra/trecho (ex: Frodo, AV.10)..."
+            class="w-full sm:w-52 px-3 py-2 bg-brand-dark border border-amber-400/50 rounded-xl text-white placeholder-slate-500 outline-none focus:border-amber-300">
+          <button type="button" onclick="fillLinkerKeywordFromCurrentPhoto()"
+            class="px-2.5 py-2 bg-amber-600 hover:bg-amber-500 text-white font-bold rounded-xl whitespace-nowrap shadow flex-shrink-0"
+            title="Preencher palavra/código da foto selecionada">Da foto</button>
+          <button type="button" onclick="clearLinkerKeywordFilter()"
+            class="px-2 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold rounded-xl whitespace-nowrap flex-shrink-0"
+            title="Limpar filtro extra">×
+          </button>
+        </div>
         <label class="flex items-center gap-2 text-slate-300 font-bold whitespace-nowrap cursor-pointer"><input
             type="checkbox" id="linker-only-missing" onchange="renderLinkerCardsItems()" class="accent-emerald-500"> Só
           sem foto</label>
@@ -1628,6 +1640,8 @@
       populateOperatorSelect();
       if (selectedOp !== 'Todos') { const opSelect = document.getElementById('linker-op-select'); const matchOpt = Array.from(opSelect.options).find(opt => matchOperator(opt.value, selectedOp)); if (matchOpt) opSelect.value = matchOpt.value; }
       linkerFiles = []; linkerCurrentIndex = 0; document.getElementById('linker-file-input').value = '';
+      const kwInput = document.getElementById('linker-keyword-filter');
+      if (kwInput) kwInput.value = '';
       updateLinkerPreview(); renderLinkerCardsItems();
       const m = document.getElementById('linker-modal'); m.classList.remove('hidden'); m.classList.add('flex');
     }
@@ -1649,7 +1663,19 @@
     function linkerNextPhoto() { if (linkerFiles.length > 0) { linkerCurrentIndex = (linkerCurrentIndex + 1) % linkerFiles.length; updateLinkerPreview(); } }
     function updateLinkerCardsList() { renderLinkerCardsItems(); }
 
+    function normalizeImagePath(p) {
+      if (typeof p !== 'string') return '';
+      let s = p.trim().replace(/\\/g, '/');
+      s = s.replace(/^(?:\.\/)?(?:fotos\/)+/i, 'fotos/');
+      s = s.replace(/(?:\/?telefonica){2,}\//gi, '/telefonica/');
+      s = s.replace(/(?:\/?brasil_telecom){2,}\//gi, '/brasil_telecom/');
+      s = s.replace(/-Capa(?:-Capa)+(?=\.[a-z0-9]+$)/i, '-Capa');
+      s = s.replace(/([^:])\/\//g, '$1/');
+      return s;
+    }
+
     function applyPhotoToCardObject(card, finalPath) {
+      finalPath = normalizeImagePath(finalPath);
       card.image = finalPath;
       card.imageHasError = false;
       if (externalCards.some(item => item.id === card.id)) {
@@ -1709,9 +1735,38 @@
       renderLinkerCardsItems();
     }
 
+    function fillLinkerKeywordFromCurrentPhoto() {
+      const kwInput = document.getElementById('linker-keyword-filter');
+      if (!kwInput) return;
+      if (linkerFiles && linkerFiles[linkerCurrentIndex]) {
+        const rawName = linkerFiles[linkerCurrentIndex].name.replace(/\.[^.]+$/, '');
+        const parts = rawName.split('-').map(p => p.trim()).filter(Boolean);
+        const lastPart = parts.length > 0 ? parts[parts.length - 1] : rawName;
+        const genericWords = ['capa', 'frente', 'verso', 'lote', 'serie', 'filme', 'av'];
+        kwInput.value = genericWords.includes(normalizeText(lastPart)) && parts.length > 1
+          ? parts[parts.length - 2]
+          : lastPart;
+      } else {
+        const counterText = document.getElementById('linker-preview-counter')?.textContent || '';
+        const afterColon = counterText.split(':').pop().trim();
+        const noExt = afterColon.replace(/\.[^.]+$/, '');
+        const parts = noExt.split('-').map(p => p.trim()).filter(Boolean);
+        kwInput.value = parts.length > 0 ? parts[parts.length - 1] : '';
+      }
+      renderLinkerCardsItems();
+    }
+
+    function clearLinkerKeywordFilter() {
+      const kwInput = document.getElementById('linker-keyword-filter');
+      if (kwInput) kwInput.value = '';
+      renderLinkerCardsItems();
+    }
+
     function renderLinkerCardsItems() {
       const opName = document.getElementById('linker-op-select').value;
       const query = normalizeText(document.getElementById('linker-search-input').value);
+      const kwInput = document.getElementById('linker-keyword-filter');
+      const kwQuery = normalizeText(kwInput ? kwInput.value : '');
       const onlyMissing = document.getElementById('linker-only-missing').checked;
       const loadedContainer = document.getElementById('linker-loaded-list');
       const attachedContainer = document.getElementById('linker-attached-list');
@@ -1721,6 +1776,7 @@
       let opCards = cards.filter(c => matchOperator(c.operator, opName));
       if (onlyMissing) opCards = opCards.filter(c => !c.image || c.image.trim() === '' || c.imageHasError);
       if (query) opCards = opCards.filter(c => normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query));
+      if (kwQuery) opCards = opCards.filter(c => normalizeText(c.title).includes(kwQuery) || normalizeText(c.ref).includes(kwQuery) || normalizeText(c.serie).includes(kwQuery) || normalizeText(c.image).includes(kwQuery));
 
       document.getElementById('linker-cards-count-badge').innerText = `${opCards.length} cartões`;
       if (loadedCountEl) loadedCountEl.innerText = `${linkerFiles.length} ${linkerFiles.length === 1 ? 'foto' : 'fotos'}`;
