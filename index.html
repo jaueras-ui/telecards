@@ -1033,7 +1033,22 @@
         if (externalCards.some(existing => existing.id === cardId)) return;
         let price = parseFloat(item.price) || 2.00;
         let opFolder = getOperatorFolder(op);
-        let img = item.image ? item.image.replace(/^fotos\/+/, `fotos/${opFolder}/`) : `fotos/${opFolder}/${ref}.jpg`;
+        let rawImg = (item.image || '').trim().replace(/\\/g, '/');
+        let img = '';
+        if (rawImg) {
+          if (/^(?:data:|blob:|https?:)/i.test(rawImg)) {
+            img = rawImg;
+          } else {
+            let cleaned = rawImg.replace(/^(?:\.\/)?(?:fotos\/)+/i, '');
+            if (cleaned.toLowerCase().startsWith(opFolder.toLowerCase() + '/')) {
+              img = `fotos/${cleaned}`;
+            } else {
+              img = `fotos/${opFolder}/${cleaned}`;
+            }
+          }
+        } else {
+          img = `fotos/${opFolder}/${ref}.jpg`;
+        }
         externalCards.push({ id: cardId, title, serie: item.serie || '', ref, operator: op, price, image: img, type: classifyCardType(title) });
       });
     }
@@ -1050,10 +1065,29 @@
       try { parseExternal(window[prop], opName); } catch (e) { }
     });
 
+    function normalizeImagePath(p, opName) {
+      if (typeof p !== 'string') return '';
+      let s = p.trim().replace(/\\/g, '/');
+      if (!s) return '';
+      if (/^(?:data:|blob:|https?:)/i.test(s)) return s;
+      const opFolder = getOperatorFolder(opName || '');
+      let cleaned = s.replace(/^(?:\.\/)?(?:fotos\/)+/i, '');
+      if (opFolder) {
+        const dupPrefix = new RegExp(`^(?:${opFolder}/)+`, 'i');
+        if (dupPrefix.test(cleaned)) {
+          cleaned = cleaned.replace(dupPrefix, `${opFolder}/`);
+        } else if (!cleaned.includes('/')) {
+          cleaned = `${opFolder}/${cleaned}`;
+        }
+      }
+      return `fotos/${cleaned}`.replace(/([^:])\/\//g, '$1/');
+    }
+
     let uniqueMap = new Map();
     externalCards.forEach(c => uniqueMap.set(c.id, c));
     externalCards = Array.from(uniqueMap.values()).filter(c => !hiddenCards.includes(c.id));
     externalCards.forEach(card => {
+      card.image = normalizeImagePath(card.image, card.operator);
       let edit = localEdits[card.id];
       if (edit) {
         card.operator = edit.operator || card.operator;
@@ -1061,16 +1095,42 @@
         card.title = edit.title || card.title;
         card.serie = edit.serie !== undefined ? edit.serie : card.serie;
         card.ref = edit.ref !== undefined ? edit.ref : card.ref;
-        card.image = edit.image || card.image;
+        if (edit.image && edit.image.trim() !== '') {
+          card.image = normalizeImagePath(edit.image, card.operator);
+        }
+        card.imageHasError = false;
         card.type = classifyCardType(card.title);
       }
     });
-    customCards = customCards.filter(c => !hiddenCards.includes(c.id));
+    customCards = customCards.filter(c => !hiddenCards.includes(c.id)).map(c => ({
+      ...c,
+      image: normalizeImagePath(c.image, c.operator)
+    }));
     let cards = [...customCards, ...externalCards];
 
-    // Auto-fix permanente para os cartões específicos da Telefônica (Série 108)
+    // Auto-fix permanente para cartões específicos da Telefônica (Séries 055 e 108)
     (function applyFixedSerie108Photos() {
       const fixedRules = [
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && normalizeText(c.ref) === '055-tel-89f-av.01-ed',
+          image: 'fotos/telefonica/055-TEL-89F-AV.01 -ED.jpg'
+        },
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && normalizeText(c.ref) === '055-tel-89f-av.01-china',
+          image: 'fotos/telefonica/055-TEL-89F-AV.01-China.jpg'
+        },
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && normalizeText(c.ref) === '055-tel-89f-av.01-hd',
+          image: 'fotos/telefonica/055-TEL-89F-AV.01-Hd.jpg'
+        },
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && normalizeText(c.ref) === '055-tel-89f-av.01-luna',
+          image: 'fotos/telefonica/055-TEL-89F-AV.01-Luna.jpg'
+        },
+        {
+          match: (c) => matchOperator(c.operator, 'Telefonica') && normalizeText(c.ref) === '055-tel-89f-av.01-tika',
+          image: 'fotos/telefonica/055-TEL-89F-AV.01-Tika.jpg'
+        },
         {
           match: (c) => matchOperator(c.operator, 'Telefonica') && (normalizeText(c.title).includes('89fm') || normalizeText(c.title).includes('89 fm') || normalizeText(c.ref).includes('89fm')),
           image: 'fotos/telefonica/108-TEL-FIL-AV.04-89FM.jpg'
@@ -1161,7 +1221,90 @@
 
     function openZoomModal(src, title) { document.getElementById('zoom-modal-img').src = src; document.getElementById('zoom-modal-title').innerText = title; document.getElementById('zoom-modal').classList.remove('hidden'); document.getElementById('zoom-modal').classList.add('flex'); }
     function closeZoomModal() { document.getElementById('zoom-modal').classList.add('hidden'); }
-    window.handleImageError = function (imgEl, cardId) { const card = cards.find(c => c.id === cardId); if (card) card.imageHasError = true; imgEl.onerror = null; imgEl.src = 'https://via.placeholder.com/300?text=Sem+Foto'; updateMissingPhotoCount(); };
+    window.buildImageCandidates = function (rawSrc, card) {
+      const list = [];
+      const add = (p) => { if (p && !list.includes(p)) list.push(p); };
+      const clean = (rawSrc || '').trim().replace(/\\/g, '/');
+      if (clean) add(clean);
+
+      const opFolder = card ? getOperatorFolder(card.operator) : '';
+      const stripDup = clean.replace(/^(?:\.\/)?(?:fotos\/)+/i, 'fotos/');
+      if (opFolder) {
+        const dupRe = new RegExp(`^(fotos/)(?:${opFolder}/)+`, 'i');
+        add(stripDup.replace(dupRe, `$1${opFolder}/`));
+      }
+
+      const bases = [...list];
+      bases.forEach(src => {
+        // Variações de extensão .jpg / .JPG / .jpeg / .png
+        if (/\.jpg$/i.test(src)) {
+          add(src.replace(/\.jpg$/i, '.JPG'));
+          add(src.replace(/\.jpg$/i, '.jpg'));
+        }
+        // Variação de espaço antes do último hífen (ex: AV.01-Ed.jpg <-> AV.01 -ED.jpg)
+        const m = src.match(/^(.*?)([\/-])([^\/-]+)(\.[a-z0-9]+)$/i);
+        if (m) {
+          const [, prefix, sep, tail, ext] = m;
+          if (sep === '-') {
+            add(`${prefix} -${tail}${ext}`);
+            add(`${prefix} -${tail.toUpperCase()}${ext}`);
+            add(`${prefix} -${tail.toLowerCase()}${ext}`);
+            add(`${prefix}-${tail.toUpperCase()}${ext}`);
+            add(`${prefix}-${tail.toLowerCase()}${ext}`);
+          }
+        }
+        // Fallback na raiz fotos/ sem subpasta
+        const fileOnly = src.split('/').pop();
+        if (fileOnly) {
+          add(`fotos/${fileOnly}`);
+          add(`fotos/${fileOnly.replace(/\.jpg$/i, '.JPG')}`);
+          add(`fotos/${fileOnly.replace(/\.JPG$/i, '.jpg')}`);
+        }
+      });
+
+      if (card && card.ref && opFolder) {
+        add(`fotos/${opFolder}/${card.ref}.jpg`);
+        add(`fotos/${opFolder}/${card.ref}.JPG`);
+      }
+      return list;
+    };
+
+    window.handleImageError = function (imgEl, cardId) {
+      const card = cards.find(c => c.id === cardId);
+      const curSrc = imgEl.getAttribute('src') || '';
+      if (!imgEl._candidates) {
+        imgEl._candidates = window.buildImageCandidates(curSrc, card);
+        imgEl._candIdx = 0;
+      }
+      imgEl._candIdx += 1;
+      if (imgEl._candIdx < imgEl._candidates.length) {
+        imgEl.src = imgEl._candidates[imgEl._candIdx];
+        return;
+      }
+      if (card) card.imageHasError = true;
+      imgEl.onerror = null;
+      imgEl.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160"><rect width="240" height="160" fill="%2313131a"/><text x="120" y="86" fill="%23f59e0b" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Sem Foto</text></svg>';
+      updateMissingPhotoCount();
+    };
+
+    window.handleImageLoad = function (imgEl, cardId) {
+      const card = cards.find(c => c.id === cardId);
+      if (!card) return;
+      const loadedSrc = imgEl.getAttribute('src') || '';
+      if (loadedSrc.startsWith('data:image/svg+xml')) return;
+      if (card.imageHasError || (loadedSrc && card.image !== loadedSrc)) {
+        card.image = loadedSrc;
+        card.imageHasError = false;
+        if (externalCards.some(item => item.id === card.id)) {
+          if (!localEdits[card.id]) {
+            localEdits[card.id] = { operator: card.operator, price: card.price, title: card.title, serie: card.serie, ref: card.ref };
+          }
+          localEdits[card.id].image = loadedSrc;
+          try { localStorage.setItem('tc_card_edits', JSON.stringify(localEdits)); } catch (e) {}
+        }
+        updateMissingPhotoCount();
+      }
+    };
 
     const ICON_EDIT_SVG = `<span class="relative inline-flex items-center justify-center w-8 h-8 rounded-full bg-teal-500/35 border border-teal-400/60 overflow-visible shadow-sm"><svg class="w-11 h-11 absolute overflow-visible drop-shadow" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24.2 3.8C25.8 2.2 28.4 2.2 30 3.8L32.2 6C33.8 7.6 33.8 10.2 32.2 11.8L29.2 14.8L21.2 6.8L24.2 3.8Z" fill="#1e293b" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/><path d="M21.2 6.8L29.2 14.8L14.5 29.5L6.5 21.5L21.2 6.8Z" fill="#f97316" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/><path d="M23.6 9.2L26.8 12.4L12.1 27.1L8.9 23.9L23.6 9.2Z" fill="#eab308"/><path d="M6.5 21.5L14.5 29.5L4.2 32.4L6.5 21.5Z" fill="#fef3c7" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/><path d="M4.8 29.2L7.4 31.8L3.6 33L4.8 29.2Z" fill="#0f172a"/></svg></span>`;
     const ICON_HAND_SVG = `<span class="relative inline-flex items-center justify-center w-8 h-8 rounded-full bg-emerald-500/35 border border-emerald-400/60 overflow-visible shadow-sm"><svg class="w-12 h-12 absolute overflow-visible drop-shadow" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 16L8.2 10.2C9 9.3 10.4 9.2 11.3 10L13.5 12L7.5 19.5L4.8 17.5C3.8 16.8 3.6 15.4 4.4 14.4" fill="#38bdf8" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/><path d="M37 16L31.8 10.2C31 9.3 29.6 9.2 28.7 10L26.5 12L32.5 19.5L35.2 17.5C36.2 16.8 36.4 15.4 35.6 14.4" fill="#34d399" stroke="#0f172a" stroke-width="2.2" stroke-linejoin="round"/><path d="M12.5 13L18.5 11.5C20.2 11.1 22 11.5 23.4 12.6L30.8 18.8C31.8 19.7 31.9 21.2 31 22.2C30.1 23.2 28.6 23.3 27.6 22.4L24.5 19.8" fill="#fdba74" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M27.5 13.2L21.5 11.8C19.6 11.4 17.7 12 16.4 13.4L14.2 15.8C13.4 16.7 13.5 18 14.4 18.8C15.3 19.5 16.6 19.4 17.4 18.5L19.5 16.2L28.5 23.5C29.4 24.3 29.5 25.7 28.7 26.6C27.9 27.5 26.5 27.6 25.6 26.8L22.5 24.2" fill="#fed7aa" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 22.5C8.6 21.7 8.5 20.3 9.3 19.4L11.2 17.2C12 16.3 13.4 16.2 14.3 17C15.2 17.8 15.3 19.2 14.5 20.1L12.6 22.3C11.8 23.2 10.4 23.3 9.5 22.5Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/><path d="M12.5 25.2C11.6 24.4 11.5 23 12.3 22.1L14.6 19.5C15.4 18.6 16.8 18.5 17.7 19.3C18.6 20.1 18.7 21.5 17.9 22.4L15.6 25C14.8 25.9 13.4 26 12.5 25.2Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/><path d="M15.8 27.6C14.9 26.8 14.8 25.4 15.6 24.5L17.8 22C18.6 21.1 20 21 20.9 21.8C21.8 22.6 21.9 24 21.1 24.9L18.9 27.4C18.1 28.3 16.7 28.4 15.8 27.6Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/><path d="M19.2 29.4C18.4 28.7 18.3 27.4 19 26.6L20.8 24.6C21.5 23.8 22.8 23.7 23.6 24.4C24.4 25.1 24.5 26.4 23.8 27.2L22 29.2C21.3 30 20 30.1 19.2 29.4Z" fill="#fdba74" stroke="#0f172a" stroke-width="2.1"/></svg></span>`;
@@ -1220,7 +1363,7 @@
             <button type="button" data-action="sold" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action ${isSold ? 'text-emerald-300' : 'text-emerald-400/75 hover:text-emerald-300'}" title="${isSold ? 'Vendido' : 'Marcar como vendido'}">${ICON_HAND_SVG}</button>
             <button type="button" data-action="delete" data-card-id="${escapeHtmlAttr(c.id)}" class="admin-icon-action text-rose-400/75 hover:text-rose-300" title="Excluir">${ICON_TRASH_SVG}</button>
           </div>` : `<button type="button" data-action="cart" data-card-id="${escapeHtmlAttr(c.id)}" class="w-full mt-3 py-2.5 bg-brand-accent hover:bg-rose-600 text-white rounded-xl text-xs font-bold transition-all shadow">${inCart ? 'No Álbum' : 'Adicionar ao Álbum'}</button>`;
-        return `<div id="card-el-${escapeHtmlAttr(c.id)}" class="catalog-card-container ${(!isAdminMode && hasIntention) ? 'border-amber-400/50' : ''}">${statusBanner}<div class="catalog-card-image cursor-pointer" data-action="zoom" data-img="${escapeHtmlAttr(c.image || '')}" data-title="${escapeHtmlAttr(c.title)}">${hasPhoto ? `<img src="${escapeHtmlAttr(c.image)}" class="main-card-img" onerror="window.handleImageError(this, '${escapeHtmlAttr(c.id)}')">` : `<div class="flex flex-col items-center justify-center text-amber-500/60"><i class="fa-solid fa-image text-2xl"></i><span class="text-[10px]">Sem Foto</span></div>`}<div class="card-logo-center"><img src="logo.jpg" onerror="this.src='logo.png'"></div><div class="card-brand-vertical">Jaueras</div></div><div class="space-y-1"><div class="card-ref-text"># ${escapeHtmlAttr(c.ref || 'S/Ref')}</div><div class="card-serie-text">${escapeHtmlAttr(c.serie || c.operator)}</div><div class="card-footer-info"><div class="card-title-row"><div class="card-title-text">${escapeHtmlAttr(c.title)}</div><div class="card-price-text">R$ ${c.price.toFixed(2)}</div></div></div>${actionButtons}</div></div>`;
+        return `<div id="card-el-${escapeHtmlAttr(c.id)}" class="catalog-card-container ${(!isAdminMode && hasIntention) ? 'border-amber-400/50' : ''}">${statusBanner}<div class="catalog-card-image cursor-pointer" data-action="zoom" data-img="${escapeHtmlAttr(c.image || '')}" data-title="${escapeHtmlAttr(c.title)}">${hasPhoto ? `<img src="${escapeHtmlAttr(c.image)}" class="main-card-img" onload="window.handleImageLoad(this, '${escapeHtmlAttr(c.id)}')" onerror="window.handleImageError(this, '${escapeHtmlAttr(c.id)}')">` : `<div class="flex flex-col items-center justify-center text-amber-500/60"><i class="fa-solid fa-image text-2xl"></i><span class="text-[10px]">Sem Foto</span></div>`}<div class="card-logo-center"><img src="logo.jpg" onerror="this.src='logo.png'"></div><div class="card-brand-vertical">Jaueras</div></div><div class="space-y-1"><div class="card-ref-text"># ${escapeHtmlAttr(c.ref || 'S/Ref')}</div><div class="card-serie-text">${escapeHtmlAttr(c.serie || c.operator)}</div><div class="card-footer-info"><div class="card-title-row"><div class="card-title-text">${escapeHtmlAttr(c.title)}</div><div class="card-price-text">R$ ${c.price.toFixed(2)}</div></div></div>${actionButtons}</div></div>`;
       }).join('');
     }
 
@@ -1652,7 +1795,7 @@
 
     function saveCard(event) {
       event.preventDefault();
-      const id = document.getElementById('f-id').value, title = document.getElementById('f-title').value.trim(), serie = document.getElementById('f-serie').value.trim(), ref = document.getElementById('f-ref').value.trim(), operator = document.getElementById('f-operator').value, price = parseFloat(document.getElementById('f-price').value) || 2.00, image = document.getElementById('f-image').value.trim();
+      const id = document.getElementById('f-id').value, title = document.getElementById('f-title').value.trim(), serie = document.getElementById('f-serie').value.trim(), ref = document.getElementById('f-ref').value.trim(), operator = document.getElementById('f-operator').value, price = parseFloat(document.getElementById('f-price').value) || 2.00, image = normalizeImagePath(document.getElementById('f-image').value.trim(), operator);
       if (id) {
         const target = cards.find(c => c.id === id);
         if (target) Object.assign(target, { title, serie, ref, operator, price, image, imageHasError: false, type: classifyCardType(title) });
@@ -1733,7 +1876,7 @@
     }
 
     function applyPhotoToCardObject(card, finalPath) {
-      finalPath = normalizeImagePath(finalPath);
+      finalPath = normalizeImagePath(finalPath, card ? card.operator : '');
       card.image = finalPath;
       card.imageHasError = false;
       if (externalCards.some(item => item.id === card.id)) {
@@ -1931,7 +2074,7 @@
             const hasPhoto = c.image && c.image.trim() !== '' && !c.imageHasError;
             const opFolder = getOperatorFolder(c.operator);
             const suggestedPath = `fotos/${opFolder}/${c.ref || 'foto'}.JPG`;
-            return `<div class="bg-brand-card p-2.5 rounded-xl border border-brand-border flex items-center justify-between gap-2 min-w-0"><div class="flex items-center gap-2.5 overflow-hidden min-w-0"><div class="w-11 h-11 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${c.image}" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate min-w-0"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono truncate">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><div class="flex items-center gap-1.5 flex-shrink-0"><button type="button" onclick="searchLoadedPhotoForCard('${escapeHtmlAttr(c.id)}')" class="px-2.5 py-2 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1" title="Buscar na fila de fotos carregadas a foto correspondente a esta casinha"><i class="fa-solid fa-magnifying-glass text-[10px]"></i> Buscar foto</button><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-2.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div></div>`;
+            return `<div class="bg-brand-card p-2.5 rounded-xl border border-brand-border flex items-center justify-between gap-2 min-w-0"><div class="flex items-center gap-2.5 overflow-hidden min-w-0"><div class="w-11 h-11 rounded-lg bg-brand-dark flex-shrink-0 flex items-center justify-center border border-brand-border overflow-hidden">${hasPhoto ? `<img src="${escapeHtmlAttr(c.image)}" onload="window.handleImageLoad(this, '${escapeHtmlAttr(c.id)}')" onerror="window.handleImageError(this, '${escapeHtmlAttr(c.id)}')" class="w-full h-full object-contain">` : `<span class="text-[9px] text-amber-500 font-bold">Sem Foto</span>`}</div><div class="truncate min-w-0"><h5 class="text-white text-xs font-bold truncate">${escapeHtmlAttr(c.title)}</h5><p class="text-[10px] text-brand-cyan font-mono truncate">${escapeHtmlAttr(c.ref || 'S/Ref')} &bull; <span class="${hasPhoto ? 'text-emerald-400' : 'text-amber-400'}">${hasPhoto ? 'Com Foto' : 'Sem Foto'}</span></p></div></div><div class="flex items-center gap-1.5 flex-shrink-0"><button type="button" onclick="searchLoadedPhotoForCard('${escapeHtmlAttr(c.id)}')" class="px-2.5 py-2 bg-sky-600 hover:bg-sky-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1" title="Buscar na fila de fotos carregadas a foto correspondente a esta casinha"><i class="fa-solid fa-magnifying-glass text-[10px]"></i> Buscar foto</button><button type="button" onclick="bindLinkerPhotoToCard('${escapeHtmlAttr(c.id)}', '${escapeHtmlAttr(suggestedPath)}')" class="px-2.5 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl text-[11px] whitespace-nowrap shadow flex items-center gap-1"><i class="fa-solid fa-link text-[10px]"></i> Vincular JPG</button></div></div>`;
           }).join('');
         }
       }
