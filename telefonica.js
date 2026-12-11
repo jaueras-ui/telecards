@@ -24,7 +24,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.04-Pacote",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04-Pacote.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04-Capa.jpg"
   },
   {
     "id": "custom-1796790500006",
@@ -33,7 +33,7 @@ window.telefonicaData = [
     "ref": "AV.10-FIL-Frodo",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/AV.10-FIL-Frodo.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.10-Frodo.jpg"
   },
   {
     "id": "custom-1796793310121",
@@ -87,7 +87,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.02-N02",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.02-N02.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04-N04.jpg"
   },
   {
     "id": "custom-1796869475929",
@@ -123,7 +123,7 @@ window.telefonicaData = [
     "ref": "055-TEL-89F-AV.01-Ed",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/055-TEL-89F-AV.01-Ed.jpg"
+    "image": "fotos/telefonica/055-TEL-89F-AV.01 -ED.jpg"
   },
   {
     "id": "custom-1796866781348",
@@ -4335,7 +4335,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.01",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.01.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01-Capa.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--6",
