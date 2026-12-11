@@ -6,8 +6,7 @@ window.teleparData = [
     "ref": "001-TPR-PROP-AV.01",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/001-TPR-PROP-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/001-TPR-PROP-AV.01.jpg"
   },
   {
     "id": "001-TPR-PROP-AV.02",
@@ -16,8 +15,7 @@ window.teleparData = [
     "ref": "001-TPR-PROP-AV.02",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/001-TPR-PROP-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/001-TPR-PROP-AV.02.jpg"
   },
   {
     "id": "001-TPR-PROP-AV.03",
@@ -26,8 +24,7 @@ window.teleparData = [
     "ref": "001-TPR-PROP-AV.03",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/001-TPR-PROP-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/001-TPR-PROP-AV.03.jpg"
   },
   {
     "id": "002-TPR-SOL-AV.01",
@@ -36,8 +33,7 @@ window.teleparData = [
     "ref": "002-TPR-SOL-AV.01",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/002-TPR-SOL-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/002-TPR-SOL-AV.01.jpg"
   },
   {
     "id": "002-TPR-SOL-AV.06",
@@ -46,8 +42,7 @@ window.teleparData = [
     "ref": "002-TPR-SOL-AV.06",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/002-TPR-SOL-AV.06.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/002-TPR-SOL-AV.06.jpg"
   },
   {
     "id": "003-TPR-TRA-AV.02",
@@ -56,8 +51,7 @@ window.teleparData = [
     "ref": "003-TPR-TRA-AV.02",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/003-TPR-TRA-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/003-TPR-TRA-AV.02.jpg"
   },
   {
     "id": "003-TPR-TRA-AV.04",
@@ -66,8 +60,7 @@ window.teleparData = [
     "ref": "003-TPR-TRA-AV.04",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/003-TPR-TRA-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/003-TPR-TRA-AV.04.jpg"
   },
   {
     "id": "004-TPR-TRA-AV.01",
@@ -76,8 +69,7 @@ window.teleparData = [
     "ref": "004-TPR-TRA-AV.01",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/004-TPR-TRA-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/004-TPR-TRA-AV.01.jpg"
   },
   {
     "id": "004-TPR-TRA-AV.04",
@@ -86,7 +78,6 @@ window.teleparData = [
     "ref": "004-TPR-TRA-AV.04",
     "operator": "Telepar",
     "price": 0.75,
-    "image": "fotos/telepar/004-TPR-TRA-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/telepar/004-TPR-TRA-AV.04.jpg"
   }
 ];

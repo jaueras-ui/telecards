@@ -6,8 +6,7 @@ window.ceterpData = [
     "ref": "001-CRP-PROP-AV.01",
     "operator": "Ceterp",
     "price": 0.75,
-    "image": "fotos/ceterp/001-CRP-PROP-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/ceterp/001-CRP-PROP-AV.01.jpg"
   },
   {
     "id": "001-CRP-PROP-AV.0202",
@@ -16,8 +15,7 @@ window.ceterpData = [
     "ref": "001-CRP-PROP-AV.02",
     "operator": "CETERP",
     "price": 0.75,
-    "image": "fotos/ceterp/001-CRP-PROP-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/ceterp/001-CRP-PROP-AV.02.jpg"
   },
   {
     "id": "001-CRP-RPR-C.0300",
@@ -26,8 +24,6 @@ window.ceterpData = [
     "ref": "01-CRP-RPR-C.3",
     "operator": "Ceterp",
     "price": 5,
-    "image": "fotos/ceterp/001-CRP-RPR-C.3.jpg",
-    "type": "Completa",
-    "imageHasError": false
+    "image": "fotos/ceterp/001-CRP-RPR-C.3.jpg"
   }
 ];

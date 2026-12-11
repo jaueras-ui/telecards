@@ -6,8 +6,7 @@ window.telescData = [
     "ref": "001-TSC-MAR-AV.04",
     "operator": "Telesc",
     "price": 0.75,
-    "image": "fotos/telesc/001-TSC-MAR-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/telesc/001-TSC-MAR-AV.04.jpg"
   },
   {
     "id": "002-TSC-CAES-AV.12",
@@ -16,8 +15,7 @@ window.telescData = [
     "ref": "002-TSC-CAES-AV.12",
     "operator": "Telesc",
     "price": 0.75,
-    "image": "fotos/telesc/002-TSC-CAES-AV.12.jpg",
-    "type": "Avulso"
+    "image": "fotos/telesc/002-TSC-CAES-AV.12.jpg"
   },
   {
     "id": "003-TSC-PRO-AV.01",
@@ -26,8 +24,7 @@ window.telescData = [
     "ref": "003-TSC-PRO-AV.01",
     "operator": "Telesc",
     "price": 0.75,
-    "image": "fotos/telesc/003-TSC-PRO-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/telesc/003-TSC-PRO-AV.01.jpg"
   },
   {
     "id": "003-TSC-PRO-AV.02",
@@ -36,8 +33,7 @@ window.telescData = [
     "ref": "003-TSC-PRO-AV.02",
     "operator": "Telesc",
     "price": 0.75,
-    "image": "fotos/telesc/003-TSC-PRO-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/telesc/003-TSC-PRO-AV.02.jpg"
   },
   {
     "id": "003-TSC-PRO-AV.03",
@@ -46,8 +42,7 @@ window.telescData = [
     "ref": "003-TSC-PRO-AV.03",
     "operator": "Telesc",
     "price": 0.75,
-    "image": "fotos/telesc/003-TSC-PRO-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/telesc/003-TSC-PRO-AV.03.jpg"
   },
   {
     "id": "003-TSC-PRO-AV.04",
@@ -56,8 +51,7 @@ window.telescData = [
     "ref": "003-TSC-PRO-AV.04",
     "operator": "Telesc",
     "price": 0.75,
-    "image": "fotos/telesc/003-TSC-PRO-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/telesc/003-TSC-PRO-AV.04.jpg"
   },
   {
     "id": "003-TSC-PRO-AV.05",
@@ -66,7 +60,6 @@ window.telescData = [
     "ref": "003-TSC-PRO-AV.05",
     "operator": "Telesc",
     "price": 0.75,
-    "image": "fotos/telesc/003-TSC-PRO-AV.05.jpg",
-    "type": "Avulso"
+    "image": "fotos/telesc/003-TSC-PRO-AV.05.jpg"
   }
 ];

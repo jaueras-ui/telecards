@@ -6,8 +6,7 @@ window.crtData = [
     "ref": "001-CRT-CRT-C.03",
     "operator": "CRT",
     "price": 5,
-    "image": "fotos/crt/001-CRT-CRT-C.03.jpg",
-    "type": "Completa"
+    "image": "fotos/crt/001-CRT-CRT-C.03.jpg"
   },
   {
     "id": "001-CRT-CRT-AV01",
@@ -16,8 +15,7 @@ window.crtData = [
     "ref": "001-CRT-CRT-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/001-CRT-CRT-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/001-CRT-CRT-AV.01.jpg"
   },
   {
     "id": "001-CRT-CRT-AV02",
@@ -26,8 +24,7 @@ window.crtData = [
     "ref": "001-CRT-CRT-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/001-CRT-CRT-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/001-CRT-CRT-AV.02.jpg"
   },
   {
     "id": "002-CRT-BEL-AV01",
@@ -36,8 +33,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.01.jpg"
   },
   {
     "id": "002-CRT-BEL-AV02",
@@ -46,8 +42,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.02.jpg"
   },
   {
     "id": "002-CRT-BEL-AV03",
@@ -56,8 +51,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.03",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.03.jpg"
   },
   {
     "id": "002-CRT-BEL-AV04",
@@ -66,8 +60,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.04",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.04.jpg"
   },
   {
     "id": "002-CRT-BEL-AV05",
@@ -76,8 +69,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV05",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV05.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV05.jpg"
   },
   {
     "id": "002-CRT-BEL-AV06",
@@ -86,8 +78,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.06",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.06.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.06.jpg"
   },
   {
     "id": "002-CRT-BEL-AV07",
@@ -96,8 +87,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.07",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.07.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.07.jpg"
   },
   {
     "id": "002-CRT-BEL-AV08",
@@ -106,8 +96,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.08",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.08.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.08.jpg"
   },
   {
     "id": "002-CRT-BEL-AV09",
@@ -116,8 +105,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.09",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.09.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.09.jpg"
   },
   {
     "id": "002-CRT-BEL-AV10",
@@ -126,8 +114,7 @@ window.crtData = [
     "ref": "002-CRT-BEL-AV.10",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV.10.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/002-CRT-BEL-AV.10.jpg"
   },
   {
     "id": "003-CRT-PROP-AV01",
@@ -136,8 +123,7 @@ window.crtData = [
     "ref": "003-CRT-PROP-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/003-CRT-PROP-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/003-CRT-PROP-AV.01.jpg"
   },
   {
     "id": "003-CRT-PROP-AV02",
@@ -146,8 +132,7 @@ window.crtData = [
     "ref": "003-CRT-PROP-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/003-CRT-PROP-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/003-CRT-PROP-AV.02.jpg"
   },
   {
     "id": "004-CRT-DES-C",
@@ -156,9 +141,7 @@ window.crtData = [
     "ref": "004-CRT-DES-C.06",
     "operator": "CRT",
     "price": 7,
-    "image": "fotos/crt/004-CRT-DES-C.06.jpg",
-    "type": "Completa",
-    "imageHasError": false
+    "image": "fotos/crt/004-CRT-DES-C.06.jpg"
   },
   {
     "id": "004-CRT-DES-AV03",
@@ -167,8 +150,7 @@ window.crtData = [
     "ref": "004-CRT-DES-AV.03",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/004-CRT-DES-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/004-CRT-DES-AV.03.jpg"
   },
   {
     "id": "004-CRT-DES-AV06",
@@ -177,8 +159,7 @@ window.crtData = [
     "ref": "004-CRT-DES-AV.06",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/004-CRT-DES-AV.06.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/004-CRT-DES-AV.06.jpg"
   },
   {
     "id": "005-CRT-CID-AV01",
@@ -187,8 +168,7 @@ window.crtData = [
     "ref": "005-CRT-CID-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/005-CRT-CID-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/005-CRT-CID-AV.01.jpg"
   },
   {
     "id": "006-CRT-PRE-AV10",
@@ -197,8 +177,7 @@ window.crtData = [
     "ref": "006-CRT-PRE-AV.10",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/006-CRT-PRE-AV.10.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/006-CRT-PRE-AV.10.jpg"
   },
   {
     "id": "006-CRT-PRE-AV07",
@@ -207,8 +186,7 @@ window.crtData = [
     "ref": "006-CRT-PRE-AV.07",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/006-CRT-PRE-AV.07.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/006-CRT-PRE-AV.07.jpg"
   },
   {
     "id": "007-CRT-TOR-AV05",
@@ -217,8 +195,7 @@ window.crtData = [
     "ref": "007-CRT-TOR-AV.05",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/007-CRT-TOR-AV.05.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/007-CRT-TOR-AV.05.jpg"
   },
   {
     "id": "008-CRT-TEC-AV04",
@@ -227,8 +204,7 @@ window.crtData = [
     "ref": "008-CRT-TEC-AV.04",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/008-CRT-TEC-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/008-CRT-TEC-AV.04.jpg"
   },
   {
     "id": "008-CRT-TEC-AV05",
@@ -237,8 +213,7 @@ window.crtData = [
     "ref": "008-CRT-TEC-AV.05",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/008-CRT-TEC-AV.05.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/008-CRT-TEC-AV.05.jpg"
   },
   {
     "id": "009-CRT-CAES-AV02",
@@ -247,8 +222,7 @@ window.crtData = [
     "ref": "009-CRT-CAES-AV02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/009-CRT-CAES-AV02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/009-CRT-CAES-AV02.jpg"
   },
   {
     "id": "010-CRT-SLE-AV01",
@@ -257,8 +231,7 @@ window.crtData = [
     "ref": "010-CRT-SLE-AV01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/010-CRT-SLE-AV01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/010-CRT-SLE-AV01.jpg"
   },
   {
     "id": "011-CRT-AVI-AV01",
@@ -267,8 +240,7 @@ window.crtData = [
     "ref": "011-CRT-AVI-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/011-CRT-AVI-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/011-CRT-AVI-AV.01.jpg"
   },
   {
     "id": "012-CRT-INT-AV01",
@@ -277,8 +249,7 @@ window.crtData = [
     "ref": "012-CRT-INT-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/012-CRT-INT-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/012-CRT-INT-AV.01.jpg"
   },
   {
     "id": "012-CRT-INT-AV02",
@@ -287,8 +258,7 @@ window.crtData = [
     "ref": "012-CRT-INT-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/012-CRT-INT-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/012-CRT-INT-AV.02.jpg"
   },
   {
     "id": "012-CRT-INT-AV03",
@@ -297,8 +267,7 @@ window.crtData = [
     "ref": "012-CRT-INT-AV.03",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/012-CRT-INT-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/012-CRT-INT-AV.03.jpg"
   },
   {
     "id": "012-CRT-INT-AV04",
@@ -307,8 +276,7 @@ window.crtData = [
     "ref": "012-CRT-INT-AV.04",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/012-CRT-INT-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/012-CRT-INT-AV.04.jpg"
   },
   {
     "id": "012A-CRT-INT-AV04",
@@ -317,8 +285,7 @@ window.crtData = [
     "ref": "012A-CRT-INT-AV.04",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/012A-CRT-INT-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/012A-CRT-INT-AV.04.jpg"
   },
   {
     "id": "012A-CRT-INT-AV05",
@@ -327,8 +294,7 @@ window.crtData = [
     "ref": "012A-CRT-INT-AV.05",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/012A-CRT-INT-AV.05.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/012A-CRT-INT-AV.05.jpg"
   },
   {
     "id": "012A-CRT-INT-AV07",
@@ -337,8 +303,7 @@ window.crtData = [
     "ref": "012A-CRT-INT-AV.07",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/012A-CRT-INT-AV.07.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/012A-CRT-INT-AV.07.jpg"
   },
   {
     "id": "013-CRT-EST-AV03",
@@ -347,8 +312,7 @@ window.crtData = [
     "ref": "013-CRT-EST-AV.03",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/013-CRT-EST-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/013-CRT-EST-AV.03.jpg"
   },
   {
     "id": "014-CRT-CID-AV04",
@@ -357,8 +321,7 @@ window.crtData = [
     "ref": "014-CRT-CID-AV.04",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/014-CRT-CID-AV.04.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/014-CRT-CID-AV.04.jpg"
   },
   {
     "id": "015-CRT-PRA-AV05",
@@ -367,8 +330,7 @@ window.crtData = [
     "ref": "015-CRT-PRA-AV.05",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/015-CRT-PRA-AV.05.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/015-CRT-PRA-AV.05.jpg"
   },
   {
     "id": "016-CRT-CAR-AV01",
@@ -377,8 +339,7 @@ window.crtData = [
     "ref": "016-CRT-CAR-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/016-CRT-CAR-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/016-CRT-CAR-AV.01.jpg"
   },
   {
     "id": "016-CRT-CAR-AV02",
@@ -387,8 +348,7 @@ window.crtData = [
     "ref": "016-CRT-CAR-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/016-CRT-CAR-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/016-CRT-CAR-AV.02.jpg"
   },
   {
     "id": "017-CRT-500-AV01",
@@ -397,8 +357,7 @@ window.crtData = [
     "ref": "017-CRT-500-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/017-CRT-500-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/017-CRT-500-AV.01.jpg"
   },
   {
     "id": "017-CRT-500-AV03",
@@ -407,8 +366,7 @@ window.crtData = [
     "ref": "017-CRT-500-AV.03",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/017-CRT-500-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/017-CRT-500-AV.03.jpg"
   },
   {
     "id": "017-CRT-500-AV05",
@@ -417,8 +375,7 @@ window.crtData = [
     "ref": "017-CRT-500-AV.05",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/017-CRT-500-AV.05.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/017-CRT-500-AV.05.jpg"
   },
   {
     "id": "017-CRT-500-AV06",
@@ -427,8 +384,7 @@ window.crtData = [
     "ref": "017-CRT-500-AV.06",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/017-CRT-500-AV.06.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/017-CRT-500-AV.06.jpg"
   },
   {
     "id": "017-CRT-500-AV07",
@@ -437,8 +393,7 @@ window.crtData = [
     "ref": "017-CRT-500-AV.07",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/017-CRT-500-AV.07.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/017-CRT-500-AV.07.jpg"
   },
   {
     "id": "017-CRT-500-AV08",
@@ -447,8 +402,7 @@ window.crtData = [
     "ref": "017-CRT-500-AV.08",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/017-CRT-500-AV.08.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/017-CRT-500-AV.08.jpg"
   },
   {
     "id": "018-CRT-NAM-AV01",
@@ -457,8 +411,7 @@ window.crtData = [
     "ref": "018-CRT-NAM-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/018-CRT-NAM-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/018-CRT-NAM-AV.01.jpg"
   },
   {
     "id": "019-CRT-FAC-AV01",
@@ -467,8 +420,7 @@ window.crtData = [
     "ref": "019-CRT-FAC-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/019-CRT-FAC-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/019-CRT-FAC-AV.01.jpg"
   },
   {
     "id": "019-CRT-FAC-AV02",
@@ -477,8 +429,7 @@ window.crtData = [
     "ref": "019-CRT-FAC-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/019-CRT-FAC-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/019-CRT-FAC-AV.02.jpg"
   },
   {
     "id": "020-CRT-USE-AV01",
@@ -487,8 +438,7 @@ window.crtData = [
     "ref": "020-CRT-USE-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/020-CRT-USE-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/020-CRT-USE-AV.01.jpg"
   },
   {
     "id": "020-CRT-USE-AV02",
@@ -497,8 +447,7 @@ window.crtData = [
     "ref": "020-CRT-USE-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/020-CRT-USE-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/020-CRT-USE-AV.02.jpg"
   },
   {
     "id": "021-CRT-GRE-AV01",
@@ -507,8 +456,7 @@ window.crtData = [
     "ref": "021-CRT-GRE-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/021-CRT-GRE-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/021-CRT-GRE-AV.01.jpg"
   },
   {
     "id": "021-CRT-GRE-AV02",
@@ -517,8 +465,7 @@ window.crtData = [
     "ref": "021-CRT-GRE-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/021-CRT-GRE-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/021-CRT-GRE-AV.02.jpg"
   },
   {
     "id": "021A-CRT-GRE-AV10",
@@ -527,8 +474,7 @@ window.crtData = [
     "ref": "021A-CRT-GRE-AV.10",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/021A-CRT-GRE-AV.10.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/021A-CRT-GRE-AV.10.jpg"
   },
   {
     "id": "022-CRT-SER-AV26",
@@ -537,8 +483,7 @@ window.crtData = [
     "ref": "022-CRT-SER-AV26",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/022-CRT-SER-AV.26.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/022-CRT-SER-AV.26.jpg"
   },
   {
     "id": "022-CRT-SER-AV27",
@@ -547,8 +492,7 @@ window.crtData = [
     "ref": "022-CRT-SER-AV.27",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/022-CRT-SER-AV.27.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/022-CRT-SER-AV.27.jpg"
   },
   {
     "id": "023-CRT-TPU-AV01",
@@ -557,8 +501,7 @@ window.crtData = [
     "ref": "023-CRT-TPU-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/023-CRT-TPU-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/023-CRT-TPU-AV.01.jpg"
   },
   {
     "id": "023-CRT-TPU-AV02",
@@ -567,8 +510,7 @@ window.crtData = [
     "ref": "023-CRT-TPU-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/023-CRT-TPU-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/023-CRT-TPU-AV.02.jpg"
   },
   {
     "id": "023-CRT-TPU-AV03",
@@ -577,8 +519,7 @@ window.crtData = [
     "ref": "023-CRT-TPU-AV.03",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/023-CRT-TPU-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/023-CRT-TPU-AV.03.jpg"
   },
   {
     "id": "024-CRT-PRO-AV01",
@@ -587,8 +528,7 @@ window.crtData = [
     "ref": "024-CRT-PRO-AV.01",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/024-CRT-PRO-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/024-CRT-PRO-AV.01.jpg"
   },
   {
     "id": "024-CRT-PRO-AV02",
@@ -597,7 +537,6 @@ window.crtData = [
     "ref": "024-CRT-PRO-AV.02",
     "operator": "CRT",
     "price": 0.75,
-    "image": "fotos/crt/024-CRT-PRO-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/crt/024-CRT-PRO-AV.02.jpg"
   }
 ];

@@ -6,7 +6,6 @@ window.sercomtelData = [
     "ref": "001-SERC-PRO-AV.01",
     "operator": "SERCOMTEL",
     "price": 0.75,
-    "image": "fotos/sercomtel/001-SERC-PRO-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/sercomtel/001-SERC-PRO-AV.01.jpg"
   }
 ];

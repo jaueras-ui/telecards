@@ -6,8 +6,7 @@ window.telegoiasData = [
     "ref": "001-TGO-PRO-AV.01",
     "operator": "Telegoias",
     "price": 0.75,
-    "image": "fotos/telegoias/001-TGO-PRO-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/telegoias/001-TGO-PRO-AV.01.jpg"
   },
   {
     "id": "001-TGO-PRO-AV.02",
@@ -16,8 +15,7 @@ window.telegoiasData = [
     "ref": "002-TGO-LIT-AV.03",
     "operator": "Telegoias",
     "price": 0.75,
-    "image": "fotos/telegoias/002-TGO-LIT-AV.03.jpg",
-    "type": "Avulso"
+    "image": "fotos/telegoias/002-TGO-LIT-AV.03.jpg"
   },
   {
     "id": "002-TGO-LIT-AV.03",
@@ -26,8 +24,7 @@ window.telegoiasData = [
     "ref": "001-TGO-PRO-AV.02",
     "operator": "Telegoias",
     "price": 0.75,
-    "image": "fotos/telegoias/001-TGO-PRO-AV.02.jpg",
-    "type": "Avulso"
+    "image": "fotos/telegoias/001-TGO-PRO-AV.02.jpg"
   },
   {
     "id": "002-TGO-LIT-AV.06",
@@ -36,7 +33,6 @@ window.telegoiasData = [
     "ref": "002-TGO-LIT-AV.06",
     "operator": "Telegoias",
     "price": 0.75,
-    "image": "fotos/telegoias/002-TGO-LIT-AV.06.jpg",
-    "type": "Avulso"
+    "image": "fotos/telegoias/002-TGO-LIT-AV.06.jpg"
   }
 ];

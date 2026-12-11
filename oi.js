@@ -6,8 +6,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-C",
     "operator": "Oi",
     "price": 7,
-    "image": "fotos/oi/001-OI-AZUL-C.jpg",
-    "type": "Completa"
+    "image": "fotos/oi/001-OI-AZUL-C.jpg"
   },
   {
     "id": "001-OI-AZUL-AV01",
@@ -16,8 +15,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV01",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV01.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/001-OI-AZUL-AV01.jpg"
   },
   {
     "id": "001-OI-AZUL-AV02",
@@ -26,8 +24,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV02",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV02.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/001-OI-AZUL-AV02.jpg"
   },
   {
     "id": "001-OI-AZUL-AV03",
@@ -36,8 +33,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV03",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV03.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/001-OI-AZUL-AV03.jpg"
   },
   {
     "id": "001-OI-AZUL-AV04",
@@ -46,8 +42,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV04",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV04.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/001-OI-AZUL-AV04.jpg"
   },
   {
     "id": "001-OI-AZUL-AV05",
@@ -56,8 +51,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV05",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV05.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/001-OI-AZUL-AV05.jpg"
   },
   {
     "id": "001-OI-AZUL-AV06",
@@ -66,8 +60,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV06",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV06.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/001-OI-AZUL-AV06.jpg"
   },
   {
     "id": "002-OI-VERDE-C",
@@ -76,9 +69,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-C",
     "operator": "Oi",
     "price": 3.5,
-    "image": "fotos/oi/002-OI-VERDE-C.jpg",
-    "type": "Completa",
-    "imageHasError": false
+    "image": "fotos/oi/002-OI-VERDE-C.jpg"
   },
   {
     "id": "002-OI-VERDE-AV01",
@@ -87,8 +78,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV01",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV01.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/002-OI-VERDE-AV01.jpg"
   },
   {
     "id": "002-OI-VERDE-AV02",
@@ -97,8 +87,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV02",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV02.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/002-OI-VERDE-AV02.jpg"
   },
   {
     "id": "002-OI-VERDE-AV03",
@@ -107,8 +96,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV03",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV03.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/002-OI-VERDE-AV03.jpg"
   },
   {
     "id": "002-OI-VERDE-AV04",
@@ -117,8 +105,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV04",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV04.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/002-OI-VERDE-AV04.jpg"
   },
   {
     "id": "003-OI-LAR-C",
@@ -127,8 +114,7 @@ window.oiData = [
     "ref": "003-OI-LAR-C",
     "operator": "Oi",
     "price": 13,
-    "image": "fotos/oi/003-OI-LAR-C.jpg",
-    "type": "Completa"
+    "image": "fotos/oi/003-OI-LAR-C.jpg"
   },
   {
     "id": "003-OI-LAR-AV01",
@@ -137,8 +123,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV01",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV01.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV01.jpg"
   },
   {
     "id": "003-OI-LAR-AV02",
@@ -147,8 +132,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV02",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV02.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV02.jpg"
   },
   {
     "id": "003-OI-LAR-AV03",
@@ -157,8 +141,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV03",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV03.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV03.jpg"
   },
   {
     "id": "003-OI-LAR-AV04",
@@ -167,8 +150,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV04",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV04.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV04.jpg"
   },
   {
     "id": "003-OI-LAR-AV05",
@@ -177,8 +159,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV05",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV05.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV05.jpg"
   },
   {
     "id": "003-OI-LAR-AV06",
@@ -187,8 +168,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV06",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV06.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV06.jpg"
   },
   {
     "id": "003-OI-LAR-AV07",
@@ -197,8 +177,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV07",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV07.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV07.jpg"
   },
   {
     "id": "003-OI-LAR-AV08",
@@ -207,8 +186,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV08",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV08.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV08.jpg"
   },
   {
     "id": "003-OI-LAR-AV09",
@@ -217,9 +195,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV09",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV09.jpg",
-    "type": "Completa",
-    "imageHasError": false
+    "image": "fotos/oi/003-OI-LAR-AV09.jpg"
   },
   {
     "id": "003-OI-LAR-AV10",
@@ -228,7 +204,6 @@ window.oiData = [
     "ref": "003-OI-LAR-AV10",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV10.jpg",
-    "type": "Avulso"
+    "image": "fotos/oi/003-OI-LAR-AV10.jpg"
   }
 ];

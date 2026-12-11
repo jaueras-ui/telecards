@@ -6,7 +6,6 @@ window.telerjData = [
     "ref": "001-RJ-PRO-AV.01",
     "operator": "TELERJ",
     "price": 0.75,
-    "image": "fotos/telerj/001-RJ-PRO-AV.01.jpg",
-    "type": "Avulso"
+    "image": "fotos/telerj/001-RJ-PRO-AV.01.jpg"
   }
 ];
