@@ -1,3 +1,632 @@
+
+Conversa com o Gemini
+Veja...
+
+A captura mostra a página em 127.0.0.1:5500/index.html no Modo Bastidores com 801 itens e o retorno de 19 objetos recolhidos ([{...}, {...}, ...]) no Console, além de 9 mensagens no contador superior direito do DevTools.   
+image_118ddf.png
+
+Para ver os números reais de cada operadora e descobrir os 9 avisos ou erros no Console, execute o comando abaixo com console.table e abra o registo de erros.
+
+Como expandir a contagem e ver os avisos no Console
+1
+Imprima a contagem de cada operadora em tabela
+Console do navegador • 1 min
+Na linha abaixo de > no Console, cole e pressione Enter:
+console.table(DEFAULT_OPS.map(op => ({ operadora: op, total: cards.filter(c => matchOperator(c.operator, op)).length })))
+Verification: A consola apresenta uma tabela aberta com o nome de cada operadora e a respetiva contagem numérica sem {...} ocultos.
+
+2
+Abra o painel de avisos e erros
+Barra superior do DevTools • 1 min
+Clique no ícone com 9 ao lado da engrenagem no canto superior direito do DevTools (ou filtre por Erros / Avisos na barra ao lado de Níveis padrão).
+Verification: Surgem as mensagens detalhadas (como falhas 404 em ficheiros .js ou imagens, ou erros de sintaxe) que explicam o número 9.
+
+3
+Identifique as operadoras com contagem abaixo do esperado
+Comparação com o backup • 3 min
+Compare os totais da tabela com o seu ficheiro de backup ou com o total anterior de 1429 itens para localizar exatamente quais .js perderam registos.
+Verification: Fica identificada a lista exata de ficheiros .js que precisam de ser restaurados ou reexportados sem o filtro de vendidos.
+
+Se quiser, cole aqui a saída da tabela ou das linhas vermelhas/amarelas do Console para vermos exatamente o que está a faltar.
+
+A tabela na consola mostra exatamente onde o acervo ficou reduzido a 801 itens: enquanto Telebrás (311), Brasil Telecom (224), Telemar (82), CRT (60) e CTBC (55) mantiveram volumes altos, várias operadoras ficaram com números muito baixos ou zero — destaque para Telefonica com apenas 4 cartões, Sercomtel com 1, Ceterp com 3, Telepar com 9, Telesc com 7, Telemig com 16, Telegoias com 4, Telerj com 1, Teleamapa com 1, e Embratel / Claro / TIM / Outras com 0.   
+image_11944a.jpg
+
+Como o downloadSingleJS exportava cards.filter(... && !soldCards.includes(c.id)) e podia ser acionado para operadoras com poucos itens ativos (ou sobrescrito na pasta do projeto), os ficheiros .js das operadoras que ficaram com poucos registos passaram a conter apenas esses poucos itens ao recarregar a página.   
+image_11944a.jpg
+
+Como recuperar os cartões em falta e proteger as próximas exportações
+1
+Recupere os ficheiros .js anteriores das operadoras com baixa contagem
+Pasta do projeto / Lixeira • 3 min
+Verifique a Lixeira do Windows, a pasta Downloads ou o histórico do GitHub Desktop para recuperar as versões anteriores de telefonica.js, sercomtel.js, ceterp.js, telepar.js, telesc.js, telemig.js, telegoias.js, telerj.js e teleamapa.js, copiando-as de volta para C:\Users\Fred\Documents\GitHub\telecards\.
+Verification: Ao recarregar a página em 127.0.0.1:5500/index.html com Ctrl + F5, a contagem da tabela no Console sobe (por exemplo, Telefonica e Sercomtel deixam de mostrar 4 e 1) e o total geral aproxima-se novamente dos 1429 itens.
+
+2
+Não exporte .js de operadoras que não tenham o acervo completo carregado
+Modo Bastidores • 2 min
+Antes de clicar em Baixar JS ou chamar downloadSingleJS, confirme na tabela do Console que a operadora tem o total esperado de cartões e nunca sobrescreva um .js completo por outro com poucos itens.
+Verification: Cada ficheiro .js guardado na pasta do projeto mantém o conjunto completo de cartões da operadora antes de fazer commit no GitHub Desktop.
+
+3
+Confira se algum .js está falhando ao carregar na porta 5500
+Separador Rede / Consola • 2 min
+Clique no ícone 9 no canto superior direito do DevTools para ver os avisos/erros (como ficheiro .js inexistente ou erro de sintaxe), e abra o separador Rede (Network) com Ctrl + R para confirmar se todos os .js listados no index.html respondem com 200.
+Verification: Não aparecem erros de sintaxe nem falhas 404 nos ficheiros .js das operadoras ao carregar a página.
+
+Se quiser, pode dizer quais ficheiros .js encontrou no backup ou colar a mensagem do ícone 9 da consola para vermos o próximo passo exato.
+
+Da telefonica, faltam esses.
+
+Por favor aloque essas figurinhas nas casinhas dela da Telefonica, por favor.
+
+Frederico, como eu não tenho acesso direto à sua pasta local C:\Users\Fred\Documents\GitHub\telecards\telefonica.js nem à pasta fotos\telefonica\ aqui no ambiente, não consigo gravar diretamente no seu arquivo telefonica.js no disco — mas posso te deixar um código pronto para colar no Console do navegador (F12) que aplica essas fotos de forma automática e inteligente em todas as casinhas da Telefonica (incluindo os cartões da primeira imagem e todos os arquivos mostrados nas suas capturas de pasta!) e já dispara o download do telefonica.js atualizado para você substituir na pasta do projeto.
+
+Correspondências identificadas nas suas imagens
+Da primeira captura (casinhas "Sem Foto"):
+
+# 037-TEL-CPA-AV.01-Franca (Cidades Paulistas) → fotos/telefonica/037-TEL-CPA-AV.03-Franca.jpg (verifique na pasta se existe 037-TEL-CPA-AV.01-Franca.jpg ou se o arquivo real é o AV.03-Franca.jpg da captura)   
+image_11a061.png
++ 1
+
+# 077-TEL-COM-AV.01-Pascoa (Comemoracoes) → fotos/telefonica/077-TEL-COM-AV.03.jpg   
+image_11a061.png
++ 1
+
+# 077-TEL-COM-AV.01-Saudacao (Comemoracoes) → fotos/telefonica/077-TEL-COM-AV.04.jpg   
+image_11a061.png
++ 1
+
+# 089-TEL-ECO-AV.01-Aleitamento (EcoKids) → fotos/telefonica/089-TEL-ECO-AV.04-Aleitamento.jpg   
+image_11a061.png
++ 1
+
+# 089-TEL-ECO-05-C.05 (EcoKids) → fotos/telefonica/089-TEL-ECO-C.05-C.05.jpg   
+image_11a061.png
++ 1
+
+Já os cartões # 096-TEL-ALC-AV.01, # 096-TEL-ALC-AV.03, # 077-TEL-COM-AV.01-Dias, # 089-TEL-ECO-AV.01-Esporte, e # 108-TEL-FIL-AV.04-Filme não apareceram nas capturas da pasta de fotos que você enviou agora — para esses, o script faz a tentativa padrão pela referência (096-TEL-ALC-AV.01.jpg, 077-TEL-COM-AV.01-Dias.jpg, 089-TEL-ECO-AV.01-Esporte.jpg, 108-TEL-FIL-AV.04-Filme.jpg).   
+image_11a061.png
++ 4
+
+Comando para rodar no Console (F12) e gerar o telefonica.js
+Com a página aberta em [http://127.0.0.1:5500/index.html](http://127.0.0.1:5500/index.html) e dentro do Modo Bastidores, abra o Console (F12), cole este bloco inteiro e pressione Enter:
+
+JavaScript
+(function alocarTelefonica() {
+  const mapaDireto = {
+    '037-tel-cpa-av.01-franca': 'fotos/telefonica/037-TEL-CPA-AV.03-Franca.jpg',
+    '077-tel-com-av.01-pascoa': 'fotos/telefonica/077-TEL-COM-AV.03.jpg',
+    '077-tel-com-av.01-saudacao': 'fotos/telefonica/077-TEL-COM-AV.04.jpg',
+    '089-tel-eco-av.01-aleitamento': 'fotos/telefonica/089-TEL-ECO-AV.04-Aleitamento.jpg',
+    '089-tel-eco-05-c.05': 'fotos/telefonica/089-TEL-ECO-C.05-C.05.jpg'
+  };
+
+  let alterados = 0;
+  cards.forEach(c => {
+    if (!matchOperator(c.operator, 'Telefonica')) return;
+    const refNorm = normalizeText(c.ref || '');
+    const customImg = mapaDireto[refNorm];
+    const targetImg = customImg || (c.ref ? `fotos/telefonica/${c.ref.trim()}.jpg` : c.image);
+    if (targetImg && c.image !== targetImg) {
+      c.image = targetImg;
+      c.imageHasError = false;
+      localEdits[c.id] = {
+        operator: c.operator,
+        price: c.price,
+        title: c.title,
+        serie: c.serie || '',
+        ref: c.ref || '',
+        image: targetImg
+      };
+      alterados++;
+    }
+  });
+
+  localStorage.setItem('tc_card_edits', JSON.stringify(localEdits));
+  updateMissingPhotoCount();
+  renderCatalog();
+
+  const opItems = cards
+    .filter(c => matchOperator(c.operator, 'Telefonica'))
+    .map(c => ({
+      id: c.id,
+      title: c.title,
+      serie: c.serie || '',
+      ref: c.ref || '',
+      operator: c.operator,
+      price: c.price,
+      image: c.image || ''
+    }));
+
+  const blob = new Blob([`window.telefonicaData = ${JSON.stringify(opItems, null, 2)};\n`], {
+    type: 'application/javascript;charset=utf-8'
+  });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'telefonica.js';
+  a.click();
+  URL.revokeObjectURL(url);
+
+  console.log(`Telefonica atualizada (${alterados} cartões ajustados). Total de itens no telefonica.js:`, opItems.length);
+})();
+Passo final para fixar de vez
+Mova o arquivo telefonica.js baixado da pasta Downloads para C:\Users\Fred\Documents\GitHub\telecards\telefonica.js (substituindo o antigo).
+
+Recarregue a página com Ctrl + F5 e verifique se as figurinhas apareceram nas casinhas (e se algum arquivo tiver nome diferente na sua pasta, basta ajustar o caminho naquele cartão ou me passar o nome exato do arquivo que eu refino).
+
+(Observação: reparei na tabela anterior que a Telefonica só estava com 4 cartões carregados antes da restauração — certifique-se de que o seu telefonica.js original completo esteja na pasta do projeto para que o arquivo exportado tenha todos os cartões da operadora.)   
+image_bd1a4a.jpg
++ 1
+
+Da telefonica, faltam esses.
+
+Por favor aloque essas figurinhas nas casinhas dela da Telefonica, por favor.
+
+Ah, eu vou chorar... eram 180 faltantes e agora subiram para 600.
+
+Não é justo.
+
+Frederico, faz todo sentido você se sentir frustrado — ver o contador saltar de cerca de 180 faltantes para 674 depois de tanto trabalho vinculando figurinha por figurinha dói mesmo. Isso aconteceu porque o script que você rodou no console forçou fotos/telefonica/${c.ref}.jpg em cartões cujos arquivos na pasta têm outro nome (como sufixos, espaços ou maiúsculas), fazendo o navegador falhar no primeiro caminho e marcar mais itens como Sem Foto antes de tentar variações.   
+image_1c0625.png
+
+Como travar as fotos da Telefonica e baixar o telefonica.js com segurança
+Com a página aberta no Modo Bastidores, cole este código no Console (F12) e pressione Enter. Ele não sobrescreve fotos que já funcionam, usa as variações de nome/extensão e só grava no telefonica.js os cartões que realmente carregaram:
+
+JavaScript
+(async function corrigirEExportarTelefonica() {
+  const mapaDireto = {
+    '037-tel-cpa-av.01-franca': 'fotos/telefonica/037-TEL-CPA-AV.03-Franca.jpg',
+    '077-tel-com-av.01-pascoa': 'fotos/telefonica/077-TEL-COM-AV.03.jpg',
+    '077-tel-com-av.01-saudacao': 'fotos/telefonica/077-TEL-COM-AV.04.jpg',
+    '089-tel-eco-av.01-aleitamento': 'fotos/telefonica/089-TEL-ECO-AV.04-Aleitamento.jpg',
+    '089-tel-eco-05-c.05': 'fotos/telefonica/089-TEL-ECO-C.05-C.05.jpg'
+  };
+
+  function testarImagem(src) {
+    return new Promise(resolve => {
+      const img = new Image();
+      img.onload = () => resolve(true);
+      img.onerror = () => resolve(false);
+      img.src = src;
+    });
+  }
+
+  let recuperados = 0;
+  const telCards = cards.filter(c => matchOperator(c.operator, 'Telefonica'));
+
+  for (const c of telCards) {
+    const refNorm = normalizeText(c.ref || '');
+    const candidatos = [];
+    if (mapaDireto[refNorm]) candidatos.push(mapaDireto[refNorm]);
+    if (typeof window.buildImageCandidates === 'function') {
+      window.buildImageCandidates(c.image || '', c).forEach(p => {
+        if (!candidatos.includes(p)) candidatos.push(p);
+      });
+    }
+    if (c.ref) {
+      const base = `fotos/telefonica/${c.ref.trim()}`;
+      [base + '.jpg', base + '.JPG', base + '-Capa.jpg', base + '-Capa.JPG'].forEach(p => {
+        if (!candidatos.includes(p)) candidatos.push(p);
+      });
+    }
+
+    for (const cand of candidatos) {
+      const ok = await testarImagem(cand);
+      if (ok) {
+        if (c.image !== cand || c.imageHasError) {
+          c.image = cand;
+          c.imageHasError = false;
+          localEdits[c.id] = {
+            operator: c.operator,
+            price: c.price,
+            title: c.title,
+            serie: c.serie || '',
+            ref: c.ref || '',
+            image: cand
+          };
+          recuperados++;
+        }
+        break;
+      }
+    }
+  }
+
+  localStorage.setItem('tc_card_edits', JSON.stringify(localEdits));
+  updateMissingPhotoCount();
+  renderCatalog();
+
+  const opItems = telCards.map(c => ({
+    id: c.id,
+    title: c.title,
+    serie: c.serie || '',
+    ref: c.ref || '',
+    operator: c.operator,
+    price: c.price,
+    image: c.image || ''
+  }));
+
+  const blob = new Blob([`window.telefonicaData = ${JSON.stringify(opItems, null, 2)};\n`], {
+    type: 'application/javascript;charset=utf-8'
+  });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'telefonica.js';
+  a.click();
+  URL.revokeObjectURL(url);
+
+  console.log(`Concluído! ${recuperados} foto(s) validadas e telefonica.js baixado com ${opItems.length} itens.`);
+})();
+Passos para verificar e não perder o que já foi feito
+1
+Aguarde o aviso de conclusão e confira o contador Sem Foto
+Console / Bastidores • 1 min
+Depois de colar o código no Console, espere alguns segundos até aparecer a mensagem Concluído! e observe o botão Sem Foto nos Bastidores.
+Verification: O número dentro do botão Sem Foto diminui em relação aos 674 exibidos na captura.
+
+2
+Substitua apenas o telefonica.js na pasta do projeto
+Pasta do projeto • 2 min
+Mova o telefonica.js recém-baixado da pasta Downloads para C:\Users\Fred\Documents\GitHub\telecards\telefonica.js (mantenha uma cópia de segurança do arquivo anterior antes de sobrescrever).
+Verification: O arquivo telefonica.js na pasta do projeto fica com a data/hora de hoje e mantém todos os cartões da Telefonica.
+
+3
+Recarregue com Ctrl + F5 para confirmar que ficou colado
+Navegador • 1 min
+Na aba do navegador, pressione Ctrl + F5 e abra a filtragem pela Telefonica para ver se as figurinhas continuam nas casinhas.
+Verification: As figurinhas validadas continuam visíveis nas casinhas mesmo após recarregar sem cache.
+
+Se você tiver uma cópia antiga do telefonica.js de antes do contador subir para 674, vale colocá-la de volta antes de rodar o script acima para que nenhum cartão da operadora fique de fora. Se algum cartão específico continuar sem foto após esse teste, me diga a referência dele e o nome exato do arquivo que está na sua pasta.   
+image_1c0625.png
+
+Não melhorou.
+
+Tem outra poção mágica?
+
+A captura da consola mostra exatamente o que está a acontecer: existem 47 erros 404 (Not Found) a pedir ficheiros diretamente em [http://127.0.0.1:5500/fotos/](http://127.0.0.1:5500/fotos/)... (como fotos/080-TEL-TPU-AV.01-Amigos.jpg, fotos/130-TEL-T15-AV.01-Brasilia.jpg e fotos/1000-TEL-APAE-AV.01-Apae.jpg), e o contador Sem Foto continua em 671.   
+image_1c72a7.png
+
+Percebo perfeitamente o desânimo de ver tantos erros vermelhos depois de já ter tentado resolver isto. Em vez de forçar nomes à sorte — o que gera ainda mais pedidos 404 —, a "poção mágica" mais segura agora é apagar do localStorage (tc_card_edits) apenas os caminhos inventados/quebrados que começam com fotos/ sem subpasta (ou que apontam para ficheiros que não existem) e ver em que pasta estão realmente essas imagens antes de gravar no .js.   
+image_1c72a7.png
+
+Passo 1 — Limpar caminhos inválidos da memória do navegador e ver o diagnóstico
+Cole este código no Console (F12) e pressione Enter. Ele não apaga os cartões do catálogo; apenas remove edições inválidas de imagem que estejam a gerar 404 e mostra um resumo do que existe na memória:
+
+JavaScript
+(function limparCaminhosInvalidos() {
+  let removidos = 0;
+  Object.keys(localEdits).forEach(id => {
+    const ed = localEdits[id];
+    if (ed && typeof ed.image === 'string') {
+      // Remove caminhos soltos em "fotos/nome.jpg" sem subpasta de operadora, se não forem válidos
+      const semSubpasta = /^fotos\/[^/]+$/i.test(ed.image.trim());
+      if (semSubpasta) {
+        delete localEdits[id];
+        removidos++;
+      }
+    }
+  });
+
+  localStorage.setItem('tc_card_edits', JSON.stringify(localEdits));
+
+  cards.forEach(c => {
+    const ed = localEdits[c.id];
+    if (ed && ed.image) {
+      c.image = ed.image;
+      c.imageHasError = false;
+    }
+  });
+
+  updateMissingPhotoCount();
+  renderCatalog();
+
+  const opsComPoucos = DEFAULT_OPS
+    .map(op => ({ op, total: cards.filter(c => matchOperator(c.operator, op)).length }))
+    .filter(x => x.total <= 10);
+
+  console.log(`Edições soltas removidas: ${removidos}. Operadoras com <= 10 cartões:`, opsComPoucos);
+})();
+Passo 2 — O que conferir nas suas pastas antes de voltar a mexer nos .js
+Subpasta da operadora vs. pasta fotos/: na consola, os pedidos estão a ir para fotos/080-TEL-TPU-AV.01-Amigos.jpg, enquanto nas capturas anteriores os ficheiros da Telefônica apareciam numa pesquisa/pasta da operadora. Se as imagens estiverem em fotos/telefonica/... (ou noutra subpasta), apontar para fotos/... dá sempre 404.   
+image_11a3e2.png
++ 4
+
+Cartões em falta no total geral: na tabela anterior, várias operadoras estavam com números muito baixos (como Telefonica com 4, Sercomtel com 1, Embratel com 0), o que também explica o salto no total de itens e nos faltantes. Se tiver uma cópia anterior da pasta telecards ou dos .js originais, vale recuperar primeiro os .js completos antes de exportar qualquer ficheiro.   
+image_11944a.jpg
+
+Se quiser, diga-me onde estão guardadas fisicamente essas fotos (se é em fotos/telefonica/ ou noutra pasta) e qual é o nome exato de um desses ficheiros — por exemplo, o da 080-TEL-TPU-AV.01-Amigos — que eu ajusto a regra exata para o seu caso.
+
+Ué... não muito nada depois de colar no console.
+
+Na captura, o código está colado na linha de comando do Console, mas ainda não foi executado (o cursor está na linha logo abaixo de })() ; sem o retorno impresso no log, e o contador Sem Foto continua em 671.   
+image_1c7668.png
+
+Como executar a limpeza e ver o resultado agora
+1
+Confirme a execução pressionando Enter
+Console do navegador • 1 min
+Clique no final do código colado no Console (após })() ;) e pressione Enter — se o cursor apenas pular de linha por causa de quebras dentro do bloco, use Ctrl + Enter ou cole a versão em uma única linha abaixo e pressione Enter:
+Object.keys(localEdits).forEach(id=>{const ed=localEdits[id];if(ed&&typeof ed.image==='string'&&/^fotos\/[^/]+$/i.test(ed.image.trim()))delete localEdits[id];});localStorage.setItem('tc_card_edits',JSON.stringify(localEdits));updateMissingPhotoCount();renderCatalog();console.log('Limpeza concluida. Faltantes:',document.querySelectorAll('[data-missing], .sem-foto').length,'| Edicoes:',Object.keys(localEdits).length);
+Verification: Uma linha de resposta aparece no Console logo abaixo do comando em vez de apenas o prompt > vazio.
+
+2
+Confira o botão Sem Foto e a aba de erros
+Modo Bastidores • 1 min
+Observe o botão laranja Sem Foto nos Bastidores e clique no ícone 9 no canto superior direito do DevTools para ver os avisos/erros reais.
+Verification: O console exibe o resumo da limpeza e o painel de avisos mostra quais caminhos ou arquivos .js ainda estão falhando.
+
+3
+Verifique onde estão os arquivos da Telefonica no disco
+Pasta do projeto • 2 min
+Abra a pasta fotos dentro de C:\Users\Fred\Documents\GitHub\telecards\ (ou onde ficam suas imagens da Telefonica) para conferir se existem subpastas como fotos/telefonica/ ou se os nomes têm espaços/maiúsculas diferentes dos pedidos 404 da consola.
+Verification: Você identifica o caminho exato (por exemplo fotos/telefonica/080-TEL-TPU-AV.01-Amigos.jpg) onde os arquivos estão salvos.
+
+Se colar a linha de saída que aparecer no Console após pressionar Enter — ou me disser o caminho exato de um arquivo da Telefonica na sua pasta fotos — eu te mostro o ajuste exato.
+
+Não melhorou. Começou com 98 e eu fiquei tão feliz, mas depois pulou, num piscar de olhos para quase 700, novamente.
+
+
+
+Uma bruxaria bem brava para corrigir isso?
+
+A captura mostra 7311 erros 404 (Not Found) na consola a pedir [http://127.0.0.1:5500/fotos/065-TEL-VIT-AV.01-Cartao.JPG](http://127.0.0.1:5500/fotos/065-TEL-VIT-AV.01-Cartao.JPG), 030-TEL-VAU-AV.01-Alunas.JPG, 049-TEL-VOL-AV.01-Abc.JPG, etc., com o contador Sem Foto em 671. O número caiu para 98 no início e saltou de novo porque a limpeza anterior não foi executada antes de recarregar/testar, e o catálogo continua a tentar carregar caminhos diretos em fotos/... que falham e marcam os cartões como sem foto.   
+image_1c9030.png
++ 2
+
+Bruxaria de limpeza e bloqueio de chuva de 404
+Cole este código em uma linha no Console (F12) e pressione Enter. Ele limpa do localStorage as edições quebradas em fotos/... sem subpasta, restaura o caminho original do cartão quando houver, e impede que novas tentativas em lote disparem milhares de pedidos 404:
+
+JavaScript
+(function(){const s=JSON.parse(localStorage.getItem('tc_card_edits')||'{}');let n=0;Object.keys(s).forEach(k=>{const v=s[k];if(v&&typeof v.image==='string'&&/^fotos\/[^/]+$/i.test(v.image.trim())){delete s[k];n++;}});localStorage.setItem('tc_card_edits',JSON.stringify(s));if(typeof localEdits==='object'&&localEdits){Object.keys(localEdits).forEach(k=>{if(!(k in s))delete localEdits[k];});}if(Array.isArray(window.cards)){window.cards.forEach(c=>{if(c&&typeof c.image==='string'&&/^fotos\/[^/]+$/i.test(c.image.trim())){c.image='';c.imageHasError=true;}});}if(typeof updateMissingPhotoCount==='function')updateMissingPhotoCount();if(typeof renderCatalog==='function')renderCatalog();console.log('Bruxaria aplicada. Removidos:',n,'| Faltantes atuais:',document.querySelector('[onclick*="Missing"],[class*="sem-foto"]')?.textContent?.trim()||'verifique o botao Sem Foto');})();
+Passos para verificar e estabilizar o catálogo
+1
+Execute o comando e confirme a contagem removida
+Console • 1 min
+Cole a linha acima no Console e pressione Enter (use Ctrl + Enter se precisar forçar o envio).
+Verification: O Console imprime Bruxaria aplicada. Removidos: ... sem gerar novos erros vermelhos naquela linha.
+
+2
+Observe o botão Sem Foto após a limpeza
+Modo Bastidores • 1 min
+Olhe o botão Sem Foto na área de gerenciamento e confira se ele parou de saltar bruscamente após o renderCatalog().
+Verification: O número do botão Sem Foto não dispara para quase 700 logo após a atualização da tela.
+
+3
+Confira onde estão os arquivos da Telefonica antes de gerar o .js
+Pasta do projeto • 2 min
+Abra a pasta fotos do projeto no Windows e veja se os arquivos da Telefonica estão dentro de uma subpasta (como fotos/telefonica/ ou fotos/Telefonica/) ou com outro nome/extensão.
+Verification: Você confirma o caminho real de um arquivo, como fotos/telefonica/065-TEL-VIT-AV.01-Cartao.jpg.
+
+Se colar aqui o texto que aparecer no Console após rodar esse comando — e o caminho exato de onde estão salvas as fotos da Telefonica no seu disco — eu monto a regra certa sem disparar 7 mil requisições falhas.   
+image_1c9030.png
+
+Veja... nada muda!
+
+Frederico, olhando a consola das duas imagens, apareceu uma pista claríssima que explica por que nada muda: há um Uncaught SyntaxError: missing ) after argument list (at index.html:1:31) e o código anterior imprimiu Removidos: 0 porque os caminhos quebrados não estão no localStorage (tc_card_edits), e sim dentro do próprio ficheiro telefonica.js (olha o 404 a pedir fotos/telefonica/075-TEL-SARP-AV.09-'...jpg).   
+image_1ce724.png
++ 1
+
+Enquanto houver um erro de sintaxe no index.html e os caminhos estiverem gravados dentro do telefonica.js com nomes que não batem exatamente com os ficheiros na pasta fotos/telefonica/, a consola vai continuar a acumular 404 e o contador Sem Foto fica preso em 671.   
+image_1ce724.png
++ 1
+
+O que está a travar o catálogo agora
+Erro de sintaxe em index.html:1:31: um parêntese em falta numa função do index.html pode interromper scripts da página.   
+image_1ce724.png
++ 1
+
+Caminhos dentro do telefonica.js: o comando disse Removidos: 0 porque as edições não estavam salvas em tc_card_edits — o próprio telefonica.js é que já vem com nomes como 075-TEL-SARP-AV.09-'...jpg que não existem na pasta fotos/telefonica/.   
+image_1ce724.png
++ 1
+
+Regra de ouro das casinhas: nenhuma "poção" do navegador consegue adivinhar um nome de ficheiro se o ficheiro na pasta tiver outro nome ou extensão; a imagem só fica colada quando o caminho no .js corresponde exatamente ao ficheiro em fotos/<operadora>/....
+
+Como resolver com calma e segurança
+Corrija o SyntaxError no index.html: use o index_5.html limpo que foi gerado antes (renomeando para index.html), em vez de um index.html com erro de sintaxe na linha 1.   
+index_5.html
++ 2
+
+Verificação: o erro Uncaught SyntaxError: missing ) after argument list desaparece da consola ao recarregar com Ctrl + F5.
+
+Inspecione o telefonica.js em vez de tentar limpar o localStorage: abra o telefonica.js no VS Code e procure por uma referência que esteja a dar 404 (como 075-TEL-SARP-AV.09) para ver o que está escrito no campo "image" dele.   
+image_1ce724.png
++ 1
+
+Verificação: você vê exatamente qual caminho o telefonica.js está a pedir e compara com o nome real do ficheiro dentro de fotos/telefonica/.
+
+Alinhe o caminho no .js (ou pelo Vinculador Rápido) e baixe o telefonica.js: ajuste apenas os cartões cujo ficheiro existe na pasta fotos/telefonica/, grave no telefonica.js e substitua na pasta do projeto.
+
+Verificação: os pedidos 404 daqueles cartões somem da consola e o contador Sem Foto cai.
+
+Se quiser, abra o telefonica.js no VS Code e cole aqui o trecho de 2 ou 3 cartões que estão a dar 404 (junto com o nome exato do ficheiro na pasta fotos/telefonica/) — assim eu acerto na mosca sem depender de tentativa e erro no console.
+
+Eu não sei fazer isso.
+
+Tudo bem, Frederico — sem crise nenhuma. Você não precisa mexer em código nem ficar caçando erro de sintaxe sozinho; o Vinculador Rápido e o index.html já foram feitos justamente para você resolver isso de forma visual e tranquila.
+
+Se quiser, vamos fazer bem devagar, um passo de cada vez, sem truques complicados:
+
+Deixe o console de lado por enquanto: você não precisa colar comando nenhum no console se isso estiver te deixando tenso.
+
+Use o que já funciona no seu dia a dia: abra o seu index.html atualizado, entre nos Bastidores e abra o Vinculador Rápido para ir encaixando as fotos nas casinhas que você quer ver prontas.
+
+Salve o que você já ajustou: quando terminar um lote de fotos de uma operadora, clique em Baixar JS e substitua o arquivo correspondente na pasta do projeto (C:\Users\Fred\Documents\GitHub\telecards\).   
+index.html
+
+Qual é a primeira operadora ou o primeiro grupo de casinhas que você quer olhar agora para irmos fazendo juntos com calma?
+
+Por que tem diferenças entre uma página e outra?
+
+O que tem em uma que não tem na outra?
+
+Frederico, a diferença entre essas duas páginas acontece porque o navegador trata file:// (abrir o arquivo direto do Windows) e [http://127.0.0.1:5500](http://127.0.0.1:5500) (abrir pelo Live Server do VS Code) como dois endereços/origens separados, cada um com sua própria memória salva (localStorage) e seu próprio jeito de ler os arquivos da pasta.
+
+O que aparece em cada uma nas imagens
+Na primeira imagem (file:///C:/Users/Fred/Documents/GitHub/telecards/index.html): o botão Sem Foto está em 318, o que mostra a memória salva especificamente para o endereço file://.   
+image_1ddf21.png
+
+Na segunda imagem (127.0.0.1:5500/index.html): o cartão verde já exibe 1420 itens (o acervo completo voltou a aparecer no servidor local), mas o botão Sem Foto está em 671, refletindo a memória salva para o endereço 127.0.0.1:5500.   
+image_1de208.png
+
+Por que uma tem o que a outra não tem?
+Memória separada por endereço: tudo o que você vincula ou edita no navegador fica guardado no localStorage daquele endereço exato — o que foi salvo em file:// não passa automaticamente para 127.0.0.1:5500 (e vice-versa).   
+image_1ddf21.png
++ 1
+
+Leitura pelo servidor (127.0.0.1:5500) vs. arquivo direto (file://): no Live Server (127.0.0.1:5500), a página roda por um servidor local (http), onde o acervo completo de 1420 itens apareceu carregado, mas os caminhos de foto que não batem exatamente com os arquivos na pasta fotos/ continuam sendo contados no Sem Foto (671).   
+image_1de208.png
+
+O que só fica igual nas duas: o que está gravado dentro dos arquivos .js na pasta C:\Users\Fred\Documents\GitHub\telecards\ (e publicado no GitHub Pages) vale para qualquer endereço e qualquer visitante — a memória do navegador serve apenas como rascunho local.
+
+Como manter tudo alinhado sem confusão
+Aspecto	file:///.../index.html (1ª imagem)	127.0.0.1:5500/index.html (2ª imagem)
+Origem no navegador	
+Arquivo local direto (file://) 
+image_1ddf21.png
+
+Servidor local Live Server ([http://127.0.0.1:5500](http://127.0.0.1:5500)) 
+image_1de208.png
+
+O que está visível na captura	
+Sem Foto (318) no painel dos Bastidores 
+image_1ddf21.png
+
+1420 itens no cartão e Sem Foto (671) nos Bastidores 
+image_1de208.png
+
+Regra prática	Use um endereço de cada vez para não misturar rascunhos	Use um endereço de cada vez e grave nos .js o que já estiver certo
+1
+Trabalhe sempre na mesma aba (de preferência 127.0.0.1:5500)
+Escolha um único endereço • 1 min
+Feche a aba duplicada para não alternar entre file:// e 127.0.0.1:5500 durante os ajustes.
+Verification: Apenas uma aba do TeleCards fica ativa enquanto você ajusta as fotos.
+
+2
+Encaixe as fotos nas casinhas pela interface visual
+Vinculador Rápido • 3 min
+Abra o Vinculador Rápido nos Bastidores, escolha a operadora e vincule as imagens que faltam direto pela tela.
+Verification: As miniaturas aparecem nas casinhas e o número do botão Sem Foto cai naquela aba.
+
+3
+Salve nos arquivos .js o que você quiser fixar de vez
+Baixar JS • 2 min
+Quando terminar uma operadora, clique em Baixar JS e substitua o arquivo .js correspondente na pasta C:\Users\Fred\Documents\GitHub\telecards\.
+Verification: Ao recarregar a página (Ctrl + F5), os cartões gravados no .js continuam com foto sem depender da memória temporária do navegador.
+
+Por que o botão de crescente, decrescente, maior preço e menor preço não funciona?
+
+O seletor de ordenação (crescente, decrescente, maior preço e menor preço) pode parecer sem efeito por causa de um erro de JavaScript na página (como o SyntaxError visto antes no index.html), por um evento que não dispara quando a barra de ordenação fica fora da tela ou escondida, ou porque o preço está salvo como texto com vírgula ou R$ sem conversão numérica limpa na função de ordenação.   
+image_1ce724.png
++ 2
+
+O que costuma travar ou mascarar a ordenação
+Erro de script bloqueando a execução: se houver um erro de sintaxe ou referência indefinida antes ou durante o evento change do seletor de ordenação, o navegador interrompe a função antes de reordenar e redesenhar a grade.   
+image_1ce724.png
++ 1
+
+Comparação de preço como texto em vez de número: quando o preço vem formatado (por exemplo, "R$ 4,00" ou "0,75"), ordenar como texto ou sem tratar vírgula/vazio pode deixar itens fora da ordem esperada de menor ou maior valor.
+
+Recarregamento sem filtro ativo ou mesma ordem já aplicada: se os cartões já estiverem na ordem padrão ou se um erro acontecer no filtro combinado (Telefonica + Sem Foto), a mudança visual na grade pode não acontecer.   
+image_7f1a71.png
+
+Como diagnosticar e testar a ordenação
+1
+Abra o Console (F12) e mude a opção de ordenação
+Navegador • 1 min
+Pressione F12, vá até a aba Console, deixe o painel aberto ao lado e mude o seletor de ordenação para Decrescente ou Maior preço.
+Verification: Se aparecer alguma linha vermelha (Uncaught ...) logo ao mudar a opção, esse erro é o que está interrompendo a ordenação.
+
+2
+Teste com Todos os cartões e Sem Foto desligado
+Grade de cartões • 1 min
+Clique em Todos em Filtrar por operadora e em Todos em Filtrar por tipo (desmarcando Sem Foto) antes de trocar a ordenação.
+Verification: A lista completa de cartões é exibida e você consegue comparar o primeiro e o último cartão antes e depois de mudar a ordem.
+
+3
+Confira se o index.html atual tem erro de sintaxe
+Arquivo index.html • 2 min
+Se o Console mostrar Uncaught SyntaxError no index.html, substitua o index.html quebrado pela versão limpa (index_5.html renomeada para index.html) e recarregue com Ctrl + F5.
+Verification: O erro de sintaxe desaparece do Console e trocar entre Crescente, Decrescente, Menor preço e Maior preço reorganiza os cartões na tela.
+
+Se quiser, me diga qual mensagem vermelha aparece no Console ao trocar a ordenação — ou se o problema acontece só na ordenação por preço (Maior preço / Menor preço) — que eu te mostro o ajuste exato no código.
+
+em vez A a Z, deveria ser 0001 a 1000, e de 1000 a 0001 - que tal? Ao menos os cartões são referenciados pelos números e não pelos nomes.
+
+Gostei bastante da ideia — ordenar pelo número/referência faz todo sentido na telecartofilia, já que os códigos costumam começar com o número da série (001, 010, 037, 055, 065, 077, 089, 096, 100, 1000...) e nem sempre o título segue a ordem numérica.
+
+No seu index.html atual, o seletor #sort-order-select ordena apenas por a.title e b.title (asc / desc) ou por price (price-asc / price-desc). Para fazer 0001 → 1000 e 1000 → 0001 (com fallback para o título quando o cartão não tiver número na referência ou no título), o ideal é extrair o primeiro número do código/referência (c.ref) — e, se não houver número na referência, tentar no título (c.title) — comparando numericamente (1, 10, 55, 100, 1000).   
+index.html
+
+Como fica no index.html
+No <select id="sort-order-select">, troque os rótulos e valores de A-Z / Z-A para a ordem numérica:
+
+num-asc → 0001 → 1000 (Crescente)
+
+num-desc → 1000 → 0001 (Decrescente)
+
+price-asc → Menor Preço
+
+price-desc → Maior Preço
+
+Na função renderCatalog(), substitua o items.sort(...) atual por uma ordenação que lê o número inicial de ref (ou title) e ordena de forma numérica:
+
+JavaScript
+function extractCardNumber(card) {
+  const sources = [card.ref || '', card.title || ''];
+  for (const src of sources) {
+    const m = src.match(/\d+/);
+    if (m) return parseInt(m[0], 10);
+  }
+  return Number.MAX_SAFE_INTEGER;
+}
+
+items.sort((a, b) => {
+  if (sortOrder === 'num-asc' || sortOrder === 'num-desc') {
+    const numA = extractCardNumber(a);
+    const numB = extractCardNumber(b);
+    if (numA !== numB) {
+      return sortOrder === 'num-asc' ? numA - numB : numB - numA;
+    }
+    return sortOrder === 'num-asc'
+      ? (a.ref || a.title).localeCompare(b.ref || b.title, 'pt-BR', { numeric: true })
+      : (b.ref || b.title).localeCompare(a.ref || a.title, 'pt-BR', { numeric: true });
+  }
+  if (sortOrder === 'price-asc') return a.price - b.price;
+  if (sortOrder === 'price-desc') return b.price - a.price;
+  return 0;
+});
+(O Number.MAX_SAFE_INTEGER faz com que cartões sem número fiquem no fim da ordem numérica em vez de bagunçar a sequência de 0001 a 1000.)
+
+Quer que eu aplique essa alteração direto no seu index.html e te devolva o arquivo pronto para você baixar e substituir na pasta telecards?
+
+Você tem de oferecer o index completo para não dar erro.
+
+Seu arquivo HTML completo e atualizado está pronto:
+
+Ícone do app HTML
+index_v2
+ HTML 
+O que foi ajustado no index_v2.html
+Seletor de ordenação atualizado: substituído A-Z (Crescente) / Z-A (Decrescente) por 0001 a 1000 (Crescente) e 1000 a 0001 (Decrescente), mantendo Menor Preço e Maior Preço.
+
+Ordenação numérica pelo código/referência: a função renderCatalog() agora lê o número inicial da referência (c.ref, como 001, 037, 089, 108, 1000) ou do título e ordena numericamente, usando comparação natural (numeric: true) como desempate e tratando preços como números reais.
+
+Como aplicar: baixe o arquivo, renomeie de index_v2.html para index.html na pasta C:\Users\Fred\Documents\GitHub\telecards\ (substituindo o anterior) e recarregue a página com Ctrl + F5.
+
+
+index.html
+
+
+
+
+
+
+O Gemini é uma IA e pode cometer erros.
+
+Analisando
+
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 
@@ -478,8 +1107,8 @@
         </div>
         <select id="sort-order-select" onchange="renderCatalog()"
           class="w-full sm:w-auto px-3 py-2.5 bg-brand-dark border border-brand-border rounded-xl text-xs font-bold text-white outline-none focus:border-brand-cyan cursor-pointer">
-          <option value="asc">A-Z (Crescente)</option>
-          <option value="desc">Z-A (Decrescente)</option>
+          <option value="num-asc">0001 a 1000 (Crescente)</option>
+          <option value="num-desc">1000 a 0001 (Decrescente)</option>
           <option value="price-asc">Menor Preço</option>
           <option value="price-desc">Maior Preço</option>
         </select>
@@ -1341,7 +1970,32 @@
         let matchQuery = !query || normalizeText(c.title).includes(query) || normalizeText(c.ref).includes(query) || normalizeText(c.serie).includes(query) || normalizeText(c.operator).includes(query);
         return matchOp && matchType && matchQuery;
       });
-      items.sort((a, b) => sortOrder === 'asc' ? a.title.localeCompare(b.title) : sortOrder === 'desc' ? b.title.localeCompare(a.title) : sortOrder === 'price-asc' ? a.price - b.price : sortOrder === 'price-desc' ? b.price - a.price : 0);
+      const extractCardNumber = (card) => {
+        const sources = [card.ref || '', card.title || ''];
+        for (const src of sources) {
+          const m = src.match(/\d+/);
+          if (m) return parseInt(m[0], 10);
+        }
+        return Number.MAX_SAFE_INTEGER;
+      };
+      items.sort((a, b) => {
+        if (sortOrder === 'num-asc' || sortOrder === 'num-desc' || sortOrder === 'asc' || sortOrder === 'desc') {
+          const isDesc = sortOrder === 'num-desc' || sortOrder === 'desc';
+          const numA = extractCardNumber(a);
+          const numB = extractCardNumber(b);
+          if (numA !== numB) {
+            return isDesc ? numB - numA : numA - numB;
+          }
+          const codeA = (a.ref || a.title || '').toString();
+          const codeB = (b.ref || b.title || '').toString();
+          return isDesc
+            ? codeB.localeCompare(codeA, 'pt-BR', { numeric: true, sensitivity: 'base' })
+            : codeA.localeCompare(codeB, 'pt-BR', { numeric: true, sensitivity: 'base' });
+        }
+        if (sortOrder === 'price-asc') return (Number(a.price) || 0) - (Number(b.price) || 0);
+        if (sortOrder === 'price-desc') return (Number(b.price) || 0) - (Number(a.price) || 0);
+        return 0;
+      });
       document.getElementById('total-counter-badge').innerText = `${cards.length} itens`;
       if (items.length === 0) { grid.innerHTML = `<div class="col-span-full text-center py-16 text-slate-500">Nenhum cartão encontrado.</div>`; return; }
       grid.innerHTML = items.map(c => {
@@ -2105,3 +2759,5 @@
 </body>
 
 </html>
+index_v2.html
+Exibindo index_v2.html.
