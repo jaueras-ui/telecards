@@ -321,6 +321,33 @@
       box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.45), 0 16px 32px rgba(251, 191, 36, 0.25) !important;
       transition: all 0.35s ease;
     }
+
+    #undo-toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      z-index: 99999;
+      background: #13131a;
+      color: #f8fafc;
+      border: 1px solid rgba(0, 242, 254, 0.45);
+      border-radius: 14px;
+      padding: 10px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    #undo-toast.visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
   </style>
   <script src="sercomtel.js"></script>
   <script src="telefonica.js"></script>
@@ -361,6 +388,11 @@
     </div>
     <span class="btn-scroll-label">(para baixo)</span>
   </button>
+
+  <div id="undo-toast" role="status" aria-live="polite">
+    <i class="fa-solid fa-rotate-left text-brand-cyan"></i>
+    <span id="undo-toast-text"></span>
+  </div>
 
   <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-brand-border">
     <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between shadow-sm">
@@ -980,13 +1012,6 @@
       setViewMode('visitor');
     }
 
-    document.addEventListener('keydown', function (e) {
-      if (e.ctrlKey && e.altKey && (e.key === 'b' || e.key === 'B' || e.code === 'KeyB')) {
-        e.preventDefault();
-        openBastidoresPasswordModal();
-      }
-    });
-
     function toggleCardFlip() { document.body.classList.toggle('card-flipped'); }
 
     const DEFAULT_OPS = ["Sercomtel", "Telefonica", "Telebrás", "Brasil Telecom", "Embratel", "CRT", "Oi", "Telemar", "Ceterp", "CTBC", "Telepar", "Telesc", "Telemig", "Telegoias", "Telerj", "Claro", "TIM", "Teleamapa", "Outras"];
@@ -1004,6 +1029,78 @@
     let linkerFiles = [];
     let linkerCurrentIndex = 0;
     let linkerLoadedPhotoQuery = '';
+    const undoStack = [];
+    let undoToastTimer = null;
+
+    function showUndoToast(message) {
+      const toast = document.getElementById('undo-toast');
+      const textEl = document.getElementById('undo-toast-text');
+      if (!toast || !textEl) return;
+      textEl.textContent = message;
+      toast.classList.add('visible');
+      clearTimeout(undoToastTimer);
+      undoToastTimer = setTimeout(() => {
+        toast.classList.remove('visible');
+      }, 2600);
+    }
+
+    function pushUndoSnapshot(label) {
+      undoStack.push({
+        label: label || 'Ação',
+        cards: JSON.parse(JSON.stringify(cards)),
+        customCards: JSON.parse(JSON.stringify(customCards)),
+        hiddenCards: JSON.parse(JSON.stringify(hiddenCards)),
+        localEdits: JSON.parse(JSON.stringify(localEdits)),
+        soldCards: JSON.parse(JSON.stringify(soldCards)),
+        soldRecords: JSON.parse(JSON.stringify(soldRecords)),
+        purchaseIntentions: JSON.parse(JSON.stringify(purchaseIntentions))
+      });
+      if (undoStack.length > 30) undoStack.shift();
+    }
+
+    function undoLastAction() {
+      const snap = undoStack.pop();
+      if (!snap) {
+        showUndoToast('Nada para desfazer.');
+        return;
+      }
+      cards = snap.cards;
+      customCards = snap.customCards;
+      hiddenCards = snap.hiddenCards;
+      localEdits = snap.localEdits;
+      soldCards = snap.soldCards;
+      soldRecords = snap.soldRecords;
+      purchaseIntentions = snap.purchaseIntentions;
+
+      try {
+        localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
+        localStorage.setItem('tc_hidden_cards', JSON.stringify(hiddenCards));
+        localStorage.setItem('tc_card_edits', JSON.stringify(localEdits));
+        localStorage.setItem('tc_sold_cards', JSON.stringify(soldCards));
+        localStorage.setItem('tc_sold_records', JSON.stringify(soldRecords));
+        localStorage.setItem('tc_purchase_intentions', JSON.stringify(purchaseIntentions));
+      } catch (e) { }
+
+      renderCatalog();
+      renderSoldList();
+      renderIntentionsList();
+      updateMissingPhotoCount();
+      showUndoToast(`Desfeito: ${snap.label}`);
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.ctrlKey && e.altKey && (e.key === 'b' || e.key === 'B' || e.code === 'KeyB')) {
+        e.preventDefault();
+        openBastidoresPasswordModal();
+        return;
+      }
+      const tag = e.target && e.target.tagName ? e.target.tagName.toLowerCase() : '';
+      const isEditingText = tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable);
+      if (!isEditingText && (e.ctrlKey || e.metaKey) && !e.shiftKey && (e.key === 'z' || e.key === 'Z' || e.code === 'KeyZ')) {
+        e.preventDefault();
+        undoLastAction();
+      }
+    });
 
     function normalizeText(t) { return (t || '').toString().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim(); }
     function compactText(t) { return normalizeText(t).replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim(); }
@@ -1331,6 +1428,7 @@
     function duplicateCard(id) {
       const source = cards.find(c => c.id === id);
       if (!source) return;
+      pushUndoSnapshot(`Duplicação de "${source.title}"`);
       const newCard = {
         id: 'custom-' + Date.now() + '-' + Math.random().toString(36).slice(2, 5),
         title: source.title,
@@ -1720,6 +1818,7 @@
     function confirmIntentionAsSale(intentionId) {
       const intent = purchaseIntentions.find(i => i.id === intentionId);
       if (!intent) return;
+      pushUndoSnapshot(`Venda para ${intent.buyer}`);
       const saleDate = new Date().toLocaleDateString('pt-BR');
       const entries = Array.isArray(intent.entries) && intent.entries.length > 0 ? intent.entries : [{ date: intent.date || saleDate, items: intent.items || [] }];
       const cardIds = Array.from(new Set(entries.flatMap(en => (en.items || []).map(it => it.cardId).filter(Boolean))));
@@ -1763,6 +1862,7 @@
     }
 
     function restoreSaleRecord(recordId) {
+      pushUndoSnapshot('Restauração de venda');
       const rec = soldRecords.find(r => r.id === recordId);
       if (rec) {
         const idsToRestore = Array.isArray(rec.cardIds) ? rec.cardIds.filter(Boolean) : [];
@@ -1781,6 +1881,7 @@
     }
 
     function toggleSold(id) {
+      pushUndoSnapshot(soldCards.includes(id) ? 'Retorno de cópia' : 'Marcação de vendido');
       if (soldCards.includes(id)) {
         returnCopyToVisitors(id);
         return;
@@ -1802,10 +1903,13 @@
 
     function deleteCard(id) {
       if (!confirm('Deseja realmente remover este cartão da visualização?')) return;
+      const targetCard = cards.find(c => c.id === id);
+      pushUndoSnapshot(`Exclusão de "${targetCard ? targetCard.title : 'cartão'}"`);
       if (!hiddenCards.includes(id)) hiddenCards.push(id);
       localStorage.setItem('tc_hidden_cards', JSON.stringify(hiddenCards));
       customCards = customCards.filter(c => c.id !== id); localStorage.setItem('tc_custom_items', JSON.stringify(customCards));
       cards = cards.filter(c => c.id !== id); renderCatalog(); renderSoldList(); updateMissingPhotoCount();
+      showUndoToast('Cartão removido. Pressione Ctrl+Z para desfazer.');
     }
 
     function populateOperatorSelect() {
@@ -1843,6 +1947,7 @@
     function saveCard(event) {
       event.preventDefault();
       const id = document.getElementById('f-id').value, title = document.getElementById('f-title').value.trim(), serie = document.getElementById('f-serie').value.trim(), ref = document.getElementById('f-ref').value.trim(), operator = document.getElementById('f-operator').value, price = parseFloat(document.getElementById('f-price').value) || 2.00, image = normalizeImagePath(document.getElementById('f-image').value.trim(), operator);
+      pushUndoSnapshot(id ? `Edição de "${title}"` : `Criação de "${title}"`);
       if (id) {
         const target = cards.find(c => c.id === id);
         if (target) Object.assign(target, { title, serie, ref, operator, price, image, imageHasError: false, type: classifyCardType(title) });
