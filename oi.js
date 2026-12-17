@@ -6,7 +6,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-C",
     "operator": "Oi",
     "price": 7,
-    "image": "fotos/oi/001-OI-AZUL-C.jpg"
+    "image": "fotos/oi/001-OI-AZUL-C.JPG"
   },
   {
     "id": "001-OI-AZUL-AV01",
@@ -15,7 +15,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV01",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV01.jpg"
+    "image": "fotos/oi/001-OI-AZUL-AV01.JPG"
   },
   {
     "id": "001-OI-AZUL-AV02",
@@ -24,7 +24,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV02",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV02.jpg"
+    "image": "fotos/oi/001-OI-AZUL-AV02.JPG"
   },
   {
     "id": "001-OI-AZUL-AV03",
@@ -33,7 +33,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV03",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV03.jpg"
+    "image": "fotos/oi/001-OI-AZUL-AV03.JPG"
   },
   {
     "id": "001-OI-AZUL-AV04",
@@ -42,7 +42,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV04",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV04.jpg"
+    "image": "fotos/oi/001-OI-AZUL-AV04.JPG"
   },
   {
     "id": "001-OI-AZUL-AV05",
@@ -51,7 +51,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV05",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV05.jpg"
+    "image": "fotos/oi/001-OI-AZUL-AV05.JPG"
   },
   {
     "id": "001-OI-AZUL-AV06",
@@ -60,7 +60,7 @@ window.oiData = [
     "ref": "001-OI-AZUL-AV06",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/001-OI-AZUL-AV06.jpg"
+    "image": "fotos/oi/001-OI-AZUL-AV06.JPG"
   },
   {
     "id": "002-OI-VERDE-C",
@@ -69,7 +69,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-C",
     "operator": "Oi",
     "price": 3.5,
-    "image": "fotos/oi/002-OI-VERDE-C.jpg"
+    "image": "fotos/oi/002-OI-VERDE-C.JPG"
   },
   {
     "id": "002-OI-VERDE-AV01",
@@ -78,7 +78,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV01",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV01.jpg"
+    "image": "fotos/oi/002-OI-VERDE-AV01.JPG"
   },
   {
     "id": "002-OI-VERDE-AV02",
@@ -87,7 +87,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV02",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV02.jpg"
+    "image": "fotos/oi/002-OI-VERDE-AV02.JPG"
   },
   {
     "id": "002-OI-VERDE-AV03",
@@ -96,7 +96,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV03",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV03.jpg"
+    "image": "fotos/oi/002-OI-VERDE-AV03.JPG"
   },
   {
     "id": "002-OI-VERDE-AV04",
@@ -105,7 +105,7 @@ window.oiData = [
     "ref": "002-OI-VERDE-AV04",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/002-OI-VERDE-AV04.jpg"
+    "image": "fotos/oi/002-OI-VERDE-AV04.JPG"
   },
   {
     "id": "003-OI-LAR-C",
@@ -114,7 +114,7 @@ window.oiData = [
     "ref": "003-OI-LAR-C",
     "operator": "Oi",
     "price": 13,
-    "image": "fotos/oi/003-OI-LAR-C.jpg"
+    "image": "fotos/oi/003-OI-LAR-C.JPG"
   },
   {
     "id": "003-OI-LAR-AV01",
@@ -123,7 +123,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV01",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV01.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV01.JPG"
   },
   {
     "id": "003-OI-LAR-AV02",
@@ -132,7 +132,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV02",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV02.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV02.JPG"
   },
   {
     "id": "003-OI-LAR-AV03",
@@ -141,7 +141,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV03",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV03.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV03.JPG"
   },
   {
     "id": "003-OI-LAR-AV04",
@@ -150,7 +150,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV04",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV04.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV04.JPG"
   },
   {
     "id": "003-OI-LAR-AV05",
@@ -159,7 +159,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV05",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV05.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV05.JPG"
   },
   {
     "id": "003-OI-LAR-AV06",
@@ -168,7 +168,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV06",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV06.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV06.JPG"
   },
   {
     "id": "003-OI-LAR-AV07",
@@ -177,7 +177,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV07",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV07.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV07.JPG"
   },
   {
     "id": "003-OI-LAR-AV08",
@@ -186,7 +186,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV08",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV08.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV08.JPG"
   },
   {
     "id": "003-OI-LAR-AV09",
@@ -195,7 +195,7 @@ window.oiData = [
     "ref": "003-OI-LAR-AV09",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV09.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV09.JPG"
   },
   {
     "id": "003-OI-LAR-AV10",
@@ -204,6 +204,6 @@ window.oiData = [
     "ref": "003-OI-LAR-AV10",
     "operator": "Oi",
     "price": 0.75,
-    "image": "fotos/oi/003-OI-LAR-AV10.jpg"
+    "image": "fotos/oi/003-OI-LAR-AV10.JPG"
   }
 ];

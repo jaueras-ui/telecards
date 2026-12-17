@@ -1,5 +1,104 @@
 window.telefonicaData = [
   {
+    "id": "custom-1796873380585",
+    "title": "Alien x Predador - N04 - Predador",
+    "serie": "Alien x Predador",
+    "ref": "108-TEL-FIL-AV.04-N04",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04-N04.jpg"
+  },
+  {
+    "id": "custom-1796872458371",
+    "title": "Sociedade do Anel, A - Gandalf",
+    "serie": "Sociedade do Anel, A",
+    "ref": "108-TEL-FIL-AV.01F-Gandalf",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01F-Gandalf.jpg"
+  },
+  {
+    "id": "custom-1796872350172",
+    "title": "Sociedade do Anel, A - Arwen",
+    "serie": "Sociedade do Anel, A",
+    "ref": "108-TEL-FIL-AV.01E-Arwen",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01E-Arwen.jpg"
+  },
+  {
+    "id": "custom-1796869475929",
+    "title": "89 FM - Tika",
+    "serie": "89 FM",
+    "ref": "055-TEL-89F-AV.01-Tika",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/055-TEL-89F-AV.01-Tika.jpg"
+  },
+  {
+    "id": "custom-1796869427825",
+    "title": "89 FM - Luna",
+    "serie": "89 FM",
+    "ref": "055-TEL-89F-AV.01-Luna",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/055-TEL-89F-AV.01-Luna.jpg"
+  },
+  {
+    "id": "custom-1796869377726",
+    "title": "89 FM - China",
+    "serie": "89 FM",
+    "ref": "055-TEL-89F-AV.01-China",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/055-TEL-89F-AV.01-China.jpg"
+  },
+  {
+    "id": "custom-1796868902028",
+    "title": "89 FM - Ed",
+    "serie": "89 FM",
+    "ref": "055-TEL-89F-AV.01-Ed",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/055-TEL-89F-AV.01 -ED.jpg"
+  },
+  {
+    "id": "custom-1796866781348",
+    "title": "Evento 1ºMaio - Linha interurbana, 1ºMaio",
+    "serie": "Evento 1ºMaio",
+    "ref": "091-TEL-1MA-AV.04-Linha",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/091-TEL-1MA-AV.04-Instacalacao.jpg"
+  },
+  {
+    "id": "custom-1796843351960",
+    "title": "Igrejas - N.Senhora do Ó, Igreja",
+    "serie": "Igrejas",
+    "ref": "008-TEL-IGR-AV.07-N.Senhora",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/008-TEL-IGR-AV.07-N.Senhora.jpg"
+  },
+  {
+    "id": "custom-1796839429390",
+    "title": "Folclore - Casamento na roca",
+    "serie": "Folclore",
+    "ref": "006-TEL-FOL-AV.01-Casamento",
+    "operator": "Telefonica",
+    "price": 2,
+    "image": "fotos/telefonica/006-TEL-FOL-AV.01-Casamento.jpg"
+  },
+  {
+    "id": "custom-1794685380192",
+    "title": "Dia dos Namorados - Cupido",
+    "serie": "Série Dia dos Namorados",
+    "ref": "137-TEL-NAM-AV05",
+    "operator": "Telefonica",
+    "price": 0.5,
+    "image": "fotos/telefonica/137-TEL-NAM-AV05.jpg"
+  },
+  {
     "id": "custom-1797224227125-605",
     "title": "Telefonica-Super 15 - C.06",
     "serie": "Telefonica-Super 15",
@@ -51,7 +150,7 @@ window.telefonicaData = [
     "ref": "118-TEL-CIR-AV.05-Palhacos",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/18-TEL-CIR-AV.05.jpg"
+    "image": "fotos/telefonica/118-TEL-CIR-AV.05.jpg"
   },
   {
     "id": "custom-1797193675909-5m1",
@@ -204,7 +303,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.01",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV01.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV01.jpg"
   },
   {
     "id": "034-TB-TEL-AV.02-02",
@@ -213,7 +312,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.02",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV02.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV02.jpg"
   },
   {
     "id": "034-TB-TEL-AV.03-03",
@@ -222,7 +321,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.03",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV03.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV03.jpg"
   },
   {
     "id": "034-TB-TEL-AV.04-04",
@@ -231,7 +330,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.04",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV04.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV04.jpg"
   },
   {
     "id": "034-TB-TEL-AV.05-05",
@@ -240,7 +339,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.05",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV05.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV05.jpg"
   },
   {
     "id": "034-TB-TEL-AV.06-06",
@@ -249,7 +348,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.06",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV06.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV06.jpg"
   },
   {
     "id": "034-TB-TEL-AV.07-07",
@@ -258,7 +357,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.07",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV07.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV07.jpg"
   },
   {
     "id": "034-TB-TEL-AV.08-08",
@@ -267,7 +366,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.08",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV08.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV08.jpg"
   },
   {
     "id": "034-TB-TEL-AV.09-09",
@@ -276,7 +375,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.09",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV09.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV09.jpg"
   },
   {
     "id": "034-TB-TEL-AV.10-10",
@@ -285,7 +384,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.10",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV10.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV10.jpg"
   },
   {
     "id": "034-TB-TEL-AV.11-11",
@@ -294,7 +393,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.11",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV11.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV11.jpg"
   },
   {
     "id": "034-TB-TEL-AV.12-12",
@@ -303,7 +402,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.12",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV12.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV12.jpg"
   },
   {
     "id": "034-TB-TEL-AV.13-13",
@@ -312,7 +411,7 @@ window.telefonicaData = [
     "ref": "034-TB-TEL-AV.13",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV13.jpg"
+    "image": "fotos/telefonica/034-TB-TEL-AV13.jpg"
   },
   {
     "id": "034A-TB-TEL-AV.01-01",
@@ -321,7 +420,7 @@ window.telefonicaData = [
     "ref": "034A-TB-TEL-AV.01",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV01.jpg"
+    "image": "fotos/telefonica/034A-TB-TEL-AV01.jpg"
   },
   {
     "id": "034A-TB-TEL-AV.02-02",
@@ -330,7 +429,7 @@ window.telefonicaData = [
     "ref": "034A-TB-TEL-AV.02",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV02.jpg"
+    "image": "fotos/telefonica/034A-TB-TEL-AV02.jpg"
   },
   {
     "id": "034A-TB-TEL-AV.03-03",
@@ -339,7 +438,7 @@ window.telefonicaData = [
     "ref": "034A-TB-TEL-AV.03",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV03.jpg"
+    "image": "fotos/telefonica/034A-TB-TEL-AV03.jpg"
   },
   {
     "id": "034A-TB-TEL-AV.04-04",
@@ -348,7 +447,7 @@ window.telefonicaData = [
     "ref": "034A-TB-TEL-AV.04",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV04.jpg"
+    "image": "fotos/telefonica/034A-TB-TEL-AV04.jpg"
   },
   {
     "id": "034A-TB-TEL-AV.05-05",
@@ -357,7 +456,7 @@ window.telefonicaData = [
     "ref": "034A-TB-TEL-AV.05",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV05.jpg"
+    "image": "fotos/telefonica/034A-TB-TEL-AV05.jpg"
   },
   {
     "id": "034A-TB-TEL-AV.06-06",
@@ -366,61 +465,7 @@ window.telefonicaData = [
     "ref": "034A-TB-TEL-AV.06",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV06.jpg"
-  },
-  {
-    "id": "001-BT-TEL-INC.06",
-    "title": "Telefones - INC.06",
-    "serie": "Telefones",
-    "ref": "001-BT-TEL-INC.06",
-    "operator": "Telefonica",
-    "price": 3,
-    "image": "fotos/brasil_telecom/001-BT-TEL-INC.06.jpg"
-  },
-  {
-    "id": "001-BT-TEL-AV.06",
-    "title": "Telefones - AV.06",
-    "serie": "Telefones",
-    "ref": "001-BT-TEL-AV.06",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/brasil_telecom/001-BT-TEL-AV06.jpg"
-  },
-  {
-    "id": "001-BT-TEL-AV.07",
-    "title": "Telefones - AV.07",
-    "serie": "Telefones",
-    "ref": "001-BT-TEL-AV.07",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/brasil_telecom/001-BT-TEL-AV07.jpg"
-  },
-  {
-    "id": "001-BT-TEL-AV.08",
-    "title": "Telefones - AV.08",
-    "serie": "Telefones",
-    "ref": "001-BT-TEL-AV.08",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/brasil_telecom/001-BT-TEL-AV08.jpg"
-  },
-  {
-    "id": "001-BT-TEL-AV.09",
-    "title": "Telefones - AV.09",
-    "serie": "Telefones",
-    "ref": "001-BT-TEL-AV.09",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/brasil_telecom/001-BT-TEL-AV09.jpg"
-  },
-  {
-    "id": "001-BT-TEL-AV.10",
-    "title": "Telefones - AV.10",
-    "serie": "Telefones",
-    "ref": "001-BT-TEL-AV.10",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/brasil_telecom/001-BT-TEL-AV10.jpg"
+    "image": "fotos/telefonica/034A-TB-TEL-AV06.jpg"
   },
   {
     "id": "046-TEL-PAS-AV.01-Corrupiao",
@@ -438,7 +483,7 @@ window.telefonicaData = [
     "ref": "118-TEL-CIR-AV.01-Equilibrista",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/18-TEL-CIR-AV.01.jpg"
+    "image": "fotos/telefonica/118-TEL-CIR-AV.01.jpg"
   },
   {
     "id": "081-TEL-ENA-AV.01-Adrenalina",
@@ -483,7 +528,7 @@ window.telefonicaData = [
     "ref": "081-TEL-ENA-AV.05-Sem",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/081-TEL-ENA-AV.05-Sem.jpg"
+    "image": "fotos/telefonica/081-TEL-ENA-AV.05-Limites,.jpg"
   },
   {
     "id": "081-TEL-ENA-AV.01-Ski",
@@ -495,22 +540,13 @@ window.telefonicaData = [
     "image": "fotos/telefonica/081-TEL-ENA-AV.10-Ski.jpg"
   },
   {
-    "id": "100-TEL-OLI-AV.03-Maratona",
-    "title": "Historia dasOlimpiadas - AV.03-OLI-Maratona",
-    "serie": "Historia dasOlimpiadas",
-    "ref": "110-TEL-OLI-AV.03-Maratona",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/110-TEL-OLI-AV.03-Maratona.jpg"
-  },
-  {
     "id": "110-TEL-OLI-AV.04-Nº04",
     "title": "Historia das Olimpíadas - Tocha olimpica",
     "serie": "Historia das Olimpíadas",
     "ref": "110-TEL-OLI-AV.04 - Tocha",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/10-TEL-OLI-AV.04.jpg"
+    "image": "fotos/telefonica/110-TEL-OLI-AV.04.jpg"
   },
   {
     "id": "118-TEL-CIR-AV.01",
@@ -519,16 +555,16 @@ window.telefonicaData = [
     "ref": "118-TEL-CIR-AV.06-Magico",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/18-TEL-CIR-AV.06.jpg"
+    "image": "fotos/telefonica/118-TEL-CIR-AV.06.jpg"
   },
   {
     "id": "custom-1794950180582",
-    "title": "Comemoracoes - Feliz Ano Novo",
-    "serie": "Comemoracoes",
-    "ref": "077-TEL-COM-AV.04",
+    "title": "Dias Comemorativos - Ano Novo, Um alo para",
+    "serie": "Dias Comemorativos",
+    "ref": "010-TEL-DIA-AV.07-Ano",
     "operator": "Telefonica",
     "price": 0.5,
-    "image": "fotos/telefonica/077-TEL-COM-AV.04.jpg"
+    "image": "fotos/telefonica/010-TEL-DIA-AV.07-Ano.jpg"
   },
   {
     "id": "custom-1794950416130",
@@ -537,16 +573,16 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.04A-Looney",
     "operator": "Telefonica",
     "price": 0.5,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04A-Looney.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04C-Pernalonga.jpg"
   },
   {
     "id": "custom-1794950681444",
-    "title": "Filme -Leonardo",
-    "serie": "Filme",
-    "ref": "108-TEL-FIL-AV.18",
+    "title": "Leonardo - Show - Palco",
+    "serie": "Leonardo",
+    "ref": "108-TEL-FIL-AV.18-Show",
     "operator": "Telefonica",
-    "price": 0.5,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.18.jpg"
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.18-Show.jpg"
   },
   {
     "id": "custom-1794949648641",
@@ -559,12 +595,12 @@ window.telefonicaData = [
   },
   {
     "id": "085-TEL-1SO-AV.01",
-    "title": "1º Socorros - AV.01-1SO",
+    "title": "1º Socorros - Vitima dentro de veiculo",
     "serie": "1º Socorros",
-    "ref": "085-TEL-1SO-AV.01",
+    "ref": "085-TEL-1SO-AV.01-Vitima",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/085-TEL-1SO-AV.01.jpg"
+    "image": "fotos/telefonica/085-TEL-1SO-AV.01-Vitima.jpg"
   },
   {
     "id": "086-TEL-NES-AV.01--Nestle-1-10--3",
@@ -598,9 +634,9 @@ window.telefonicaData = [
     "title": "Nestle 1-10 - AV.01-NES",
     "serie": "Nestle 1-10",
     "ref": "086-TEL-NES-AV.01",
-    "operator": "Telefonica",
+    "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/086-TEL-NES-AV.01.jpg"
+    "image": "fotos/telefonica/086-TEL-NES-AV.01.JPG"
   },
   {
     "id": "086-TEL-NES-AV.01--Nestle-11-20--11",
@@ -676,27 +712,27 @@ window.telefonicaData = [
   },
   {
     "id": "096-TEL-ALC-AV.01",
-    "title": "Alcool - Alcool como causa mais comum de acidentes",
+    "title": "Alcool - Causa de acidentes",
     "serie": "Alcool",
-    "ref": "096-TEL-ALC-AV.01-Causa",
+    "ref": "096-TEL-ALC-AV.03-Causa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/096-TEL-ALC-AV.01-Acidentes.jpg"
+    "image": "fotos/telefonica/096-TEL-ALC-AV.03-Causa.jpg"
   },
   {
     "id": "1000-TEL-USE-AV.04-C.04",
-    "title": "Telefonica-Use Orelhão - C.06",
+    "title": "Telefonica-Use Orelhão - C.06-USE",
     "serie": "Telefonica-Use Orelhão",
     "ref": "1000-TEL-USE-C.06",
     "operator": "Telefonica",
-    "price": 5,
+    "price": 3,
     "image": "fotos/telefonica/1000-TEL-USE-C.06.jpg"
   },
   {
     "id": "1000-TEL-USE-AV.03-Acabaram",
-    "title": "Telefonica-Use Orelhão - Acabaram os creditos",
+    "title": "Telefonica-Use Orelhão - AV.03-USE-Acabaram",
     "serie": "Telefonica-Use Orelhão",
-    "ref": "1000-TEL-USE-AV.01A-Acabaram",
+    "ref": "1000-TEL-USE-AV.03-Acabaram",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-USE-AV.03-Acabaram (1).jpg"
@@ -706,9 +742,9 @@ window.telefonicaData = [
     "title": "Filme - Fred x Jason - AV.01-FIL-Capa",
     "serie": "Filme - Fred x Jason",
     "ref": "108-TEL-FIL-AV.01-Capa",
-    "operator": "Telefonica",
+    "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.01-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01-Capa.JPG"
   },
   {
     "id": "108-TEL-FIL-AV.45-Capa",
@@ -717,7 +753,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.45-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.45-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.15-Novela.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.46-Capa",
@@ -726,7 +762,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.46-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.46-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.11-Novela (2).jpg"
   },
   {
     "id": "118-TEL-CIR-AV.03",
@@ -735,16 +771,16 @@ window.telefonicaData = [
     "ref": "118-TEL-CIR-AV.03-Trapezistas",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/18-TEL-CIR-AV.03.jpg"
+    "image": "fotos/telefonica/118-TEL-CIR-AV.03.jpg"
   },
   {
     "id": "118-TEL-CIR-AV.04",
     "title": "Dia Internacional do Circo - Malabarismo",
     "serie": "Dia Internacional do Circo",
     "ref": "118-TEL-CIR-AV.04-Malabarismo",
-    "operator": "Telefonica",
+    "operator": "TELEFÓNICA",
     "price": 0.75,
-    "image": "fotos/telefonica/18-TEL-CIR-AV.04.jpg"
+    "image": "fotos/telefonica/118-TEL-CIR-AV.04.JPG"
   },
   {
     "id": "118-TEL-CIR-AV.05",
@@ -757,16 +793,16 @@ window.telefonicaData = [
   },
   {
     "id": "001-TEL-CMG-AV.03-Mariana",
-    "title": "Série Cidades Hist. MG - AV.03-CMG-Mariana",
+    "title": "AV.03-CMG-Mariana",
     "serie": "Série Cidades Hist. MG",
-    "ref": "001-TEL-CMG-AV.03-Mariana",
+    "ref": "Cidades Hist. MG - Mariana",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/001-TEL-CMG-AV.03-Mariana.jpg"
   },
   {
     "id": "001-TEL-CMG-AV.04-S.Tome",
-    "title": "Série Cidades Hist. MG - AV.04-CMG-S.Tome",
+    "title": "Cidades Hist. MG - S.Tome",
     "serie": "Série Cidades Hist. MG",
     "ref": "001-TEL-CMG-AV.04-S.Tome",
     "operator": "Telefonica",
@@ -775,7 +811,7 @@ window.telefonicaData = [
   },
   {
     "id": "001-TEL-CMG-AV.05-Tiradentes",
-    "title": "Série Cidades Hist. MG - AV.05-CMG-Tiradentes",
+    "title": "Cidades Hist. MG - Tiradentes",
     "serie": "Série Cidades Hist. MG",
     "ref": "001-TEL-CMG-AV.05-Tiradentes",
     "operator": "Telefonica",
@@ -784,7 +820,7 @@ window.telefonicaData = [
   },
   {
     "id": "001-TEL-CMG-AV.06-Congonhas",
-    "title": "Série Cidades Hist. MG - AV.06-CMG-Congonhas",
+    "title": "Cidades Hist. MG - Congonhas",
     "serie": "Série Cidades Hist. MG",
     "ref": "001-TEL-CMG-AV.06-Congonhas",
     "operator": "Telefonica",
@@ -793,7 +829,7 @@ window.telefonicaData = [
   },
   {
     "id": "001-TEL-CMG-AV.07-Diamantina",
-    "title": "Série Cidades Hist. MG - AV.07-CMG-Diamantina",
+    "title": "Cidades Hist. MG - Diamantina",
     "serie": "Série Cidades Hist. MG",
     "ref": "001-TEL-CMG-AV.07-Diamantina",
     "operator": "Telefonica",
@@ -802,7 +838,7 @@ window.telefonicaData = [
   },
   {
     "id": "001-TEL-CMG-AV.09-S.Joao",
-    "title": "Série Cidades Hist. MG - AV.09-CMG-S.Joao",
+    "title": "AV.09-CMG-S.Joao",
     "serie": "Série Cidades Hist. MG",
     "ref": "001-TEL-CMG-AV.09-S.Joao",
     "operator": "Telefonica",
@@ -820,7 +856,7 @@ window.telefonicaData = [
   },
   {
     "id": "002-TEL-AVE-AV.07-C.07",
-    "title": "Série Aves do Brasil - C.07-AVE",
+    "title": "Aves do Brasil - C.07",
     "serie": "Série Aves do Brasil",
     "ref": "002-TEL-AVE-AV.07-C.07",
     "operator": "Telefonica",
@@ -829,25 +865,25 @@ window.telefonicaData = [
   },
   {
     "id": "003-TEL-ANV-AV.01-2001",
-    "title": "Ano Novo 2001 - AV.02-ANV-2001",
+    "title": "Ano Novo 2001 - 2001 - 2001",
     "serie": "Ano Novo 2001",
-    "ref": "003-TEL-ANV-AV.02-2001",
+    "ref": "003-TEL-ANV-AV.01-2001",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/003-TEL-ANV-AV.01-2001.jpg"
+  },
+  {
+    "id": "003-TEL-ANV-AV.01-Feliz",
+    "title": "Ano Novo 2001 - 2001 - Feliz",
+    "serie": "Ano Novo 2001",
+    "ref": "003-TEL-ANV-AV.02-Feliz",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/003-TEL-ANV-AV.02-Feliz.jpg"
   },
   {
-    "id": "003-TEL-ANV-AV.01-Feliz",
-    "title": "Ano Novo 2001 - AV.03-ANV-Feliz",
-    "serie": "Ano Novo 2001",
-    "ref": "003-TEL-ANV-AV.03-Feliz",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/003-TEL-ANV-AV.03-Feliz.jpg"
-  },
-  {
     "id": "004-TEL-FRU-AV.01-Laranjas",
-    "title": "Alimentos - Frutas - AV.01-FRU-Laranjas",
+    "title": "Alimentos - Frutas - Laranjas",
     "serie": "Alimentos - Frutas",
     "ref": "004-TEL-FRU-AV.01-Laranjas",
     "operator": "Telefonica",
@@ -856,7 +892,7 @@ window.telefonicaData = [
   },
   {
     "id": "004-TEL-FRU-AV.05-C.05",
-    "title": "Alimentos - Frutas - C.05-FRU",
+    "title": "Alimentos - Frutas - C.05",
     "serie": "Alimentos - Frutas",
     "ref": "004-TEL-FRU-AV.05-C.05",
     "operator": "Telefonica",
@@ -865,25 +901,7 @@ window.telefonicaData = [
   },
   {
     "id": "005-TEL-TRA-AV.01-Cosmos,",
-    "title": "Transportes - AV.02-TRA-Cosmos, 2000",
-    "serie": "Transportes",
-    "ref": "005-TEL-TRA-AV.02-Cosmos,",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/005-TEL-TRA-AV.02-Cosmos,.jpg"
-  },
-  {
-    "id": "005-TEL-TRA-AV.01-Escolar,",
-    "title": "Transportes - AV.03-TRA-Escolar, 1999",
-    "serie": "Transportes",
-    "ref": "005-TEL-TRA-AV.03-Escolar,",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/005-TEL-TRA-AV.03.jpg"
-  },
-  {
-    "id": "005-TEL-TRA-AV.01-Conteiner,",
-    "title": "Transportes - AV.01-TRA-Conteiner, 2001",
+    "title": "Transportes - Conteiner 2001",
     "serie": "Transportes",
     "ref": "005-TEL-TRA-AV.06-Conteiner,",
     "operator": "Telefonica",
@@ -891,8 +909,8 @@ window.telefonicaData = [
     "image": "fotos/telefonica/005-TEL-TRA-AV.06.jpg"
   },
   {
-    "id": "005-TEL-TRA-AV.01-Urbano,",
-    "title": "Transportes - AV.08-TRA-Urbano, 1998",
+    "id": "005-TEL-TRA-AV.01-Escolar,",
+    "title": "Transportes - Urbano 1998",
     "serie": "Transportes",
     "ref": "005-TEL-TRA-AV.08-Urbano,",
     "operator": "Telefonica",
@@ -900,8 +918,17 @@ window.telefonicaData = [
     "image": "fotos/telefonica/005-TEL-TRA-AV.08.jpg"
   },
   {
-    "id": "005-TEL-TRA-AV.01-Abandono,",
-    "title": "Transportes - AV.09-TRA-Abandono, 1997",
+    "id": "005-TEL-TRA-AV.01-Conteiner,",
+    "title": "Transportes - Escolar 1999",
+    "serie": "Transportes",
+    "ref": "005-TEL-TRA-AV.03-Escolar,",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/005-TEL-TRA-AV.03.jpg"
+  },
+  {
+    "id": "005-TEL-TRA-AV.01-Urbano,",
+    "title": "Transportes - Abandono 1997",
     "serie": "Transportes",
     "ref": "005-TEL-TRA-AV.09-Abandono,",
     "operator": "Telefonica",
@@ -909,17 +936,26 @@ window.telefonicaData = [
     "image": "fotos/telefonica/005-TEL-TRA-AV.09.jpg"
   },
   {
+    "id": "005-TEL-TRA-AV.01-Abandono,",
+    "title": "Transportes - Cosmos 2000",
+    "serie": "Transportes",
+    "ref": "005-TEL-TRA-AV.02-Cosmos,",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/005-TEL-TRA-AV.02-Cosmos,.jpg"
+  },
+  {
     "id": "006-TEL-FOL-AV.01-Passeio",
-    "title": "Folclore - AV.04-FOL-Passeio no campo",
+    "title": "Folclore - Passeio no campo",
     "serie": "Folclore",
-    "ref": "006-TEL-FOL-AV.04-Passeio",
+    "ref": "006-TEL-FOL-C.04-Passeio",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/006-TEL-FOL-C.04-Passeio.jpg"
   },
   {
     "id": "006-TEL-FOL-AV.01-Casinha",
-    "title": "Folclore - AV.02-FOL-Casinha colorida",
+    "title": "Folclore - Casinha colorida",
     "serie": "Folclore",
     "ref": "006-TEL-FOL-AV.02-Casinha",
     "operator": "Telefonica",
@@ -928,9 +964,9 @@ window.telefonicaData = [
   },
   {
     "id": "006-TEL-FOL-AV.01-Carnaval",
-    "title": "Folclore - AV.03-FOL-Carnaval em MG",
+    "title": "Folclore - Carnaval em MG",
     "serie": "Folclore",
-    "ref": "006-TEL-FOL-AV.03-Carnaval",
+    "ref": "006-TEL-FOL-C.03-Carnaval",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/006-TEL-FOL-C.03-Carnaval.jpg"
@@ -946,16 +982,16 @@ window.telefonicaData = [
   },
   {
     "id": "007-TEL-IDO-AV.01-Tarefa",
-    "title": "Respeito aos Idosos - AV.01-IDO-Tarefa diarias",
+    "title": "Respeito aos Idosos - Tarefas Diarias",
     "serie": "Respeito aos Idosos",
-    "ref": "007-TEL-IDO-AV.01-Tarefa",
+    "ref": "007-TEL-IDO-AV.01-Tarefas",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/007-TEL-IDO-AV.01-Tarefas.jpg"
   },
   {
     "id": "007-TEL-IDO-AV.01-Convicencia",
-    "title": "Respeito aos Idosos - AV.02-IDO-Convivencia segura",
+    "title": "Respeito aos Idosos - Convivencia",
     "serie": "Respeito aos Idosos",
     "ref": "007-TEL-IDO-AV.02-Convivencia",
     "operator": "Telefonica",
@@ -964,7 +1000,7 @@ window.telefonicaData = [
   },
   {
     "id": "007-TEL-IDO-AV.01-Descer",
-    "title": "Respeito aos Idosos - AV.03-IDO-Descer as escadas",
+    "title": "Respeito aos Idosos - Descer escadas",
     "serie": "Respeito aos Idosos",
     "ref": "007-TEL-IDO-AV.03-Descer",
     "operator": "Telefonica",
@@ -973,26 +1009,26 @@ window.telefonicaData = [
   },
   {
     "id": "007-TEL-IDO-AV.01-Boa",
-    "title": "Respeito aos Idosos - AV.06-IDO-Atividade alimentacao",
+    "title": "Respeito aos Idosos - Boa alimentacao",
     "serie": "Respeito aos Idosos",
-    "ref": "007-TEL-IDO-AV.06-Atividade",
+    "ref": "007-TEL-IDO-AV.04-Boa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/007-TEL-IDO-AV.06-Atividade.jpg"
+    "image": "fotos/telefonica/007-TEL-IDO-AV.04-Boa.jpg"
   },
   {
     "id": "007-TEL-IDO-AV.01-Atividade",
-    "title": "Respeito aos Idosos - AV.06-IDO-Atividade fisicas",
+    "title": "Respeito aos Idosos - Atividade fisica",
     "serie": "Respeito aos Idosos",
-    "ref": "007-TEL-IDO-AV.06-Atividade",
+    "ref": "007-TEL-IDO-AV.01-Atividade",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/007-TEL-IDO-AV.06-Atividade.jpg"
   },
   {
     "id": "008-TEL-IGR-AV.01-S.Pedro",
-    "title": "Igrejas - Basilica de S.Pedro dos Clerigos",
-    "serie": "Igrejas - Basilica de S.Pedro dos Clerigos",
+    "title": "Igrejas - S.Pedro dos clérigos, Basilica de",
+    "serie": "Igrejas",
     "ref": "008-TEL-IGR-AV.03-S.Pedro",
     "operator": "Telefonica",
     "price": 0.75,
@@ -1000,17 +1036,17 @@ window.telefonicaData = [
   },
   {
     "id": "008-TEL-IGR-AV.01-Bom",
-    "title": "Igrejas - Igreja do Bom Jesus de Matosinhos",
+    "title": "Igrejas - S.Bom Jesus de Matosinhos, Igreja",
     "serie": "Igrejas",
-    "ref": "008-TEL-IGR-AV.09-Bom",
+    "ref": "008-TEL-EVE-AV.09-S.Bom",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/008-TEL-IGR-AV.09-Bom.jpg"
   },
   {
     "id": "008-TEL-IGR-AV.01-N.Sra",
-    "title": "Igrejas - Igreja de N.Sra da Conceicao",
-    "serie": "Igrejas - Igreja de N.Sra da Conceicao",
+    "title": "Igrejas - N.Sra da Conceicao, Igreja",
+    "serie": "Igrejas",
     "ref": "008-TEL-IGR-AV.04-N.Sra",
     "operator": "Telefonica",
     "price": 0.75,
@@ -1018,8 +1054,8 @@ window.telefonicaData = [
   },
   {
     "id": "009-TEL-EVE-AV.01-Mostra",
-    "title": "Eventos - Mostra de 50a de Ismenia Coaracy - AV.01-EVE-Mostra",
-    "serie": "Eventos - Mostra de 50a de Ismenia Coaracy",
+    "title": "Eventos - Mostra de 50a de Arte de Ismenia Coaracy",
+    "serie": "Eventos",
     "ref": "009-TEL-EVE-AV.01-Mostra",
     "operator": "Telefonica",
     "price": 0.75,
@@ -1027,9 +1063,9 @@ window.telefonicaData = [
   },
   {
     "id": "010-TEL-DIA-AV.01-Pintor,",
-    "title": "Pintor, Dia do",
-    "serie": "Série Dias Comemorativos",
-    "ref": "010-TEL-DIA-AV.01-Pintor,",
+    "title": "Dias Comemorativos - Pintor, Dia do",
+    "serie": "Dias Comemorativos",
+    "ref": "010-TEL-DIA-AV.03-Pintor",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/010-TEL-DIA-AV.01-Pintor.jpg"
@@ -1090,7 +1126,7 @@ window.telefonicaData = [
   },
   {
     "id": "014-TEL-ALI-AV.01-Pimenta",
-    "title": "Pimenta e Pimentoes",
+    "title": "Alimentos - Pimenta e pimentoes",
     "serie": "Alimentos",
     "ref": "014-TEL-ALI-AV.01-Pimenta",
     "operator": "Telefonica",
@@ -1099,9 +1135,9 @@ window.telefonicaData = [
   },
   {
     "id": "014-TEL-ALI-AV.01-Tomate",
-    "title": "Tomate",
+    "title": "Alimentos - Tomate",
     "serie": "Alimentos",
-    "ref": "014-TEL-ALI-AV.01A-Tomate",
+    "ref": "014-TEL-ALI-AV.01-Tomate",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/014-TEL-ALI-AV.01A-Tomate.jpg"
@@ -1338,7 +1374,7 @@ window.telefonicaData = [
     "ref": "027-TEL-VID-AV.01-Programa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/027-TEL-VID-AV.01-Programa.jpg"
+    "image": "fotos/telefonica/027-TEL-VID-AV.02.jpg"
   },
   {
     "id": "028-TEL-SSO-AV.01-Plutao",
@@ -1419,11 +1455,11 @@ window.telefonicaData = [
     "ref": "032-TEL-AMI-AV.01-Amiga",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/outras/032-TEL-AMI-AV.01.jpg"
+    "image": "fotos/telefonica/032-TEL-AMI-AV.01.jpg"
   },
   {
     "id": "033-TEL-ANO-AV.01-Tradicoes",
-    "title": "Tradicoes de ano novo",
+    "title": "Ano Novo 2004 - AV.01-ANO-Tradicoes",
     "serie": "Ano Novo 2004",
     "ref": "033-TEL-ANO-AV.01-Tradicoes",
     "operator": "Telefonica",
@@ -1581,7 +1617,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.07-Morro",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/outras/040-TEL-CID-AV.07.jpg"
+    "image": "fotos/telefonica/040-TEL-CID-AV.07.jpg"
   },
   {
     "id": "040-TEL-CID-AV.01-Visconde",
@@ -1590,7 +1626,7 @@ window.telefonicaData = [
     "ref": "040-TEL-CID-AV.08-Visconde",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/outras/040-TEL-CID-AV.08.jpg"
+    "image": "fotos/telefonica/040-TEL-CID-AV.08.jpg"
   },
   {
     "id": "042-TEL-DRI-AV.01-Ceu",
@@ -2251,109 +2287,109 @@ window.telefonicaData = [
   },
   {
     "id": "071-TEL-ANI-AV.08-01,02,03,04,05,06,09,10",
-    "title": "Animais/Animais silvestres - 01 a 10 - LOTE 08",
+    "title": "Animais/Animais silvestres - 01 a 10 - LOT.08-ANI-0102030405060910",
     "serie": "Animais/Animais silvestres - 01 a 10",
-    "ref": "071-TEL-ANI-LOT.08-01,02,03,04,05,06,09,10",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.08-01,02,03,04,05,06,09,10",
+    "operator": "Telefônica",
     "price": 4,
     "image": "fotos/telefonica/071-TEL-ANI-01a10-INC.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.09-11,12,13,14,15,16,17,19,20",
-    "title": "Animais/Animais silvestres - 11 a 20 - LOTE 09",
+    "title": "Animais/Animais silvestres - 11 a 20 - LOT.09-ANI-111213141516171920",
     "serie": "Animais/Animais silvestres - 11 a 20",
-    "ref": "071-TEL-ANI-LOT.09-11,12,13,14,15,16,17,19,20",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.09-11,12,13,14,15,16,17,19,20",
+    "operator": "Telefônica",
     "price": 5,
     "image": "fotos/telefonica/071-TEL-ANI-11a20-INC.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.05-21,22,23,24,25",
-    "title": "Animais/Animais silvestres - LOT.05",
+    "title": "Animais/Animais silvestres - LOT.05-ANI-2122232425",
     "serie": "Animais/Animais silvestres",
     "ref": "071-TEL-ANI-AV.05-21,22,23,24,25",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 3,
     "image": "fotos/telefonica/071-TEL-ANI-21a25-INC.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Paraguacu",
-    "title": "Animais/Animais silvestres - Paraguacu",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Paraguacu",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.05-Paraguacu",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Paraguacu",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.05.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Elefante",
-    "title": "Animais/Animais silvestres - Elefante indiano",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Elefante",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.05-Elefante",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Elefante",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.08.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Onca",
-    "title": "Animais/Animais silvestres - Onca",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Onca",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.13-Onca",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Onca",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.13.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Veado",
-    "title": "Animais/Animais silvestres - Veado campeiro",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Veado",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.16-Veado",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Veado",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.16.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Gato",
-    "title": "Animais/Animais silvestres - Gato do mato",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Gato",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.19-Gato",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Gato",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.19.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Tamdandua",
-    "title": "Animais/Animais silvestres  -Tamandua mirim",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Tamdandua",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.21-Tamdandua",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Tamdandua",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.21.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Lontra",
-    "title": "Animais/Animais silvestres - Lontra",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Lontra",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.22-Lontra",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Lontra",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.22.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Cachorrodomato",
-    "title": "Animais/Animais silvestres - Cachorro do mato",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Cachorrodomato",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.23-Cachorro",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Cachorrodomato",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.23.jpg"
   },
   {
     "id": "071-TEL-ANI-AV.01-Aguia",
-    "title": "Animais/Animais silvestres - Aguia cinzeta",
+    "title": "Animais/Animais silvestres - AV.01-ANI-Aguia",
     "serie": "Animais/Animais silvestres",
-    "ref": "071-TEL-ANI-AV.25-Aguia",
-    "operator": "Telefonica",
+    "ref": "071-TEL-ANI-AV.01-Aguia",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/071-TEL-ANI-AV.25.jpg"
   },
@@ -2395,7 +2431,7 @@ window.telefonicaData = [
   },
   {
     "id": "073-TEL-ASE-AV.01-Lobo",
-    "title": "Animais Selvagens - Lobo",
+    "title": "Animais Selvagens - AV.01-ASE-Lobo",
     "serie": "Animais Selvagens",
     "ref": "073-TEL-ASE-AV.01-Lobo",
     "operator": "Telefonica",
@@ -2404,9 +2440,9 @@ window.telefonicaData = [
   },
   {
     "id": "073-TEL-ASE-AV.01-Leao",
-    "title": "Animais Selvagens - Leao",
+    "title": "Animais Selvagens - AV.01-ASE-Leao",
     "serie": "Animais Selvagens",
-    "ref": "073-TEL-ASE-AV.02-Leao",
+    "ref": "073-TEL-ASE-AV.01-Leao",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/073-TEL-ASE-AV.02.jpg"
@@ -2584,16 +2620,16 @@ window.telefonicaData = [
   },
   {
     "id": "077-TEL-COM-AV.01-Saudacao",
-    "title": "Comemoracoes - AV.01-COM-Saudacao",
-    "serie": "Comemoracoes",
-    "ref": "077-TEL-COM-AV.01-Saudacao",
+    "title": "Dias Comemorativos - Saudacao ao Brasil 500a",
+    "serie": "Dias Comemorativos",
+    "ref": "010-TEL-DIA-AV.06-Saudacao",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/077-TEL-COM-AV.04.jpg"
+    "image": "fotos/telefonica/010-TEL-DIA-AV.06-Saudacao.jpg"
   },
   {
     "id": "077-TEL-COM-AV.01-Dias",
-    "title": "Dia dos Namorados",
+    "title": "Dias Comemorativos - Namorados, Dia dos",
     "serie": "Dias Comemorativos",
     "ref": "010-TEL-DIA-AV.05-Namorados",
     "operator": "Telefonica",
@@ -2602,12 +2638,12 @@ window.telefonicaData = [
   },
   {
     "id": "077-TEL-COM-AV.01-Pascoa",
-    "title": "Comemoracoes - AV.01-COM-Pascoa",
-    "serie": "Dias comemorativos",
-    "ref": "077-TEL-COM-AV.01-Pascoa",
+    "title": "Dias Comemorativos - Pascoa, Feliz",
+    "serie": "Dias Comemorativos",
+    "ref": "010-TEL-DIA-AV.04-Pascoa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/077-TEL-COM-AV.03.jpg"
+    "image": "fotos/telefonica/010-TEL-DIA-AV.04-Pascoa.jpg"
   },
   {
     "id": "077-TEL-COM-AV.01-Feliz",
@@ -2622,17 +2658,17 @@ window.telefonicaData = [
     "id": "077-TEL-COM-AV.12-C.12",
     "title": "Comemoracoes - C.12-COM",
     "serie": "Comemoracoes",
-    "ref": "077-TEL-COM-AV.12-C.12",
+    "ref": "077-TEL-COM-C.12",
     "operator": "Telefonica",
     "price": 7,
     "image": "fotos/telefonica/077-TEL-COM-AV0.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-A",
-    "title": "ART-MARLES - A licao",
+    "title": "ART-MARLES - AV.01-ART-A",
     "serie": "ART-MARLES",
-    "ref": "078-TEL-ART-AV.01-Licao",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-A",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.01-MARL-01.jpg"
   },
@@ -2641,7 +2677,7 @@ window.telefonicaData = [
     "title": "ART-M.PARRA - AV.01-ART-Cubismo",
     "serie": "ART-M.PARRA",
     "ref": "078-TEL-ART-AV.01-Cubismo",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.02-PARR-01.jpg"
   },
@@ -2650,7 +2686,7 @@ window.telefonicaData = [
     "title": "ART-IRACI - AV.01-ART-Destaque",
     "serie": "ART-IRACI",
     "ref": "078-TEL-ART-AV.01-Destaque",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.03-IRAC-01.jpg"
   },
@@ -2659,25 +2695,25 @@ window.telefonicaData = [
     "title": "ART-LUCAS - AV.01-ART-Furia",
     "serie": "ART-LUCAS",
     "ref": "078-TEL-ART-AV.01-Furia",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.04-LUCA-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-O",
-    "title": "ART-CHIAZ - O profeta Joel vai a Ouro Preto",
+    "title": "ART-CHIAZ - AV.01-ART-O",
     "serie": "ART-CHIAZ",
-    "ref": "078-TEL-ART-AV.02A-Profeta",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-O",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.12.1-SCHIAZ-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-A--ART-CHIAZ",
-    "title": "ART-CHIAZ - A linha do horizonte me distrai",
+    "title": "ART-CHIAZ - AV.01-ART-A",
     "serie": "ART-CHIAZ",
-    "ref": "078-TEL-ART-AV.02-Linha",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-A",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.12.1-SCHIAZ-02.jpg"
   },
@@ -2686,7 +2722,7 @@ window.telefonicaData = [
     "title": "ART-T.PASSO - AV.01-ART-Peixe",
     "serie": "ART-T.PASSO",
     "ref": "078-TEL-ART-AV.01-Peixe",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.13.1-PASSOS-01.jpg"
   },
@@ -2695,7 +2731,7 @@ window.telefonicaData = [
     "title": "ART-T.PASSO - AV.01-ART-Cavalo",
     "serie": "ART-T.PASSO",
     "ref": "078-TEL-ART-AV.01-Cavalo",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.13.1-PASSOS-02.jpg"
   },
@@ -2704,7 +2740,7 @@ window.telefonicaData = [
     "title": "ART-A.STEIN - AV.01-ART-Tocando",
     "serie": "ART-A.STEIN",
     "ref": "078-TEL-ART-AV.01-Tocando",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.14-A.STE-01.jpg"
   },
@@ -2713,7 +2749,7 @@ window.telefonicaData = [
     "title": "ART-T.BENATI - AV.01-ART-Por",
     "serie": "ART-T.BENATI",
     "ref": "078-TEL-ART-AV.01-Por",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.15-T.BENATI-01.jpg"
   },
@@ -2722,7 +2758,7 @@ window.telefonicaData = [
     "title": "ART-HIDEAKI - AV.01-ART-Palhaco",
     "serie": "ART-HIDEAKI",
     "ref": "078-TEL-ART-AV.01-Palhaco",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.30-HIDEA.jpg"
   },
@@ -2731,72 +2767,72 @@ window.telefonicaData = [
     "title": "ART-D.OLLINDA - AV.01-ART-O",
     "serie": "ART-D.OLLINDA",
     "ref": "078-TEL-ART-AV.01-O",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV.31-D.OLLI-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.12-12",
-    "title": "ART-SARRO - LOTE.12",
+    "title": "ART-SARRO - LOT.12-ART-12",
     "serie": "ART-SARRO",
-    "ref": "078-TEL-ART-LOT.12",
-    "operator": "Telefonica",
-    "price": 8,
+    "ref": "078-TEL-ART-AV.12-12",
+    "operator": "Telefônica",
+    "price": 6,
     "image": "fotos/telefonica/078-TEL-ART-AV-05-SARR-12.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Cacau",
-    "title": "ART-SARRO - Cacau",
+    "title": "ART-SARRO - AV.01-ART-Cacau",
     "serie": "ART-SARRO",
-    "ref": "078-TEL-ART-AV.07A-Cacau",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Cacau",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-5.1-SARR-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Cores",
-    "title": "ART-SARRO - Cores da melodia",
+    "title": "ART-SARRO - AV.01-ART-Cores",
     "serie": "ART-SARRO",
-    "ref": "078-TEL-ART-AV.07B-Cores",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Cores",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-5.2-SARR-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Arte",
-    "title": "ART-B.Y COUTO - Arte mistica",
+    "title": "ART-B.Y COUTO - AV.01-ART-Arte",
     "serie": "ART-B.Y COUTO",
-    "ref": "078-TEL-ART-AV.03C-Brasil",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Arte",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/078-TEL-ART-AV6.1-BLAN.jpg"
+    "image": "fotos/telefonica/078-TEL-ART-AV6.3-BLAN.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Anturios",
-    "title": "ART-B.Y COUTO - Viagem",
+    "title": "ART-B.Y COUTO - AV.01-ART-Anturios",
     "serie": "ART-B.Y COUTO",
-    "ref": "078-TEL-ART-AV.01A-Viagem",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Anturios",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/078-TEL-ART-AV6.3-BLAN.jpg"
+    "image": "fotos/telefonica/078-TEL-ART-AV6.2-BLAN.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Viagem",
     "title": "ART-B.Y COUTO - AV.01-ART-Viagem",
     "serie": "ART-B.Y COUTO",
     "ref": "078-TEL-ART-AV.01-Viagem",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV6.4-BLAN.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Brasil",
-    "title": "ART-B.Y COUTO - Anturios contemporaneos",
+    "title": "ART-B.Y COUTO - AV.01-ART-Brasil",
     "serie": "ART-B.Y COUTO",
-    "ref": "078-TEL-ART-AV.01B-Anturios",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Brasil",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/078-TEL-ART-AV6.2-BLAN.jpg"
+    "image": "fotos/telefonica/078-TEL-ART-AV6.1-BLAN.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Sub",
@@ -2812,7 +2848,7 @@ window.telefonicaData = [
     "title": "ART-ACHILLES - AV.01-ART-Sax",
     "serie": "ART-ACHILLES",
     "ref": "078-TEL-ART-AV.01-Sax",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-7.2-ACHIL-01.jpg"
   },
@@ -2821,16 +2857,16 @@ window.telefonicaData = [
     "title": "ART-ACHILLES - LOT.06-ART-C.06",
     "serie": "ART-ACHILLES",
     "ref": "078-TEL-ART-AV.06-C.06",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 3,
     "image": "fotos/telefonica/078-TEL-ART-AV-7-ACHIL-06.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Sambistas",
-    "title": "ART-FERRACIOLI - AV.02-ART-Sambistas",
+    "title": "ART-FERRACIOLI - AV.01-ART-Sambistas",
     "serie": "ART-FERRACIOLI",
-    "ref": "078-TEL-ART-AV.02-Sambistas",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Sambistas",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-8.1-FERR-01.jpg"
   },
@@ -2839,25 +2875,25 @@ window.telefonicaData = [
     "title": "ART-FERRACIOLI - AV.01-ART-Retrato",
     "serie": "ART-FERRACIOLI",
     "ref": "078-TEL-ART-AV.01-Retrato",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-8.2-FERR-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-C",
-    "title": "ART-VERGAMINI -Maternidade",
+    "title": "ART-VERGAMINI - AV.01-ART-C",
     "serie": "ART-VERGAMINI",
-    "ref": "078-TEL-ART-AV.06-Maternidade",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-C",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-9.1-VERG-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Familias",
-    "title": "ART-VERGAMINI - Familias em Pereiras",
+    "title": "ART-VERGAMINI - AV.01-ART-Familias",
     "serie": "ART-VERGAMINI",
-    "ref": "078-TEL-ART-AV.06A-Familias",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Familias",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-9.2-VERG-01.jpg"
   },
@@ -2866,7 +2902,7 @@ window.telefonicaData = [
     "title": "ART-ROSA - AV.01-ART-Pantanal",
     "serie": "ART-ROSA",
     "ref": "078-TEL-ART-AV.01-Pantanal",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-10.1-ROSA-01.jpg"
   },
@@ -2875,7 +2911,7 @@ window.telefonicaData = [
     "title": "ART-ROSA - AV.01-ART-Colheita",
     "serie": "ART-ROSA",
     "ref": "078-TEL-ART-AV.01-Colheita",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-10.2-ROSA-01.jpg"
   },
@@ -2884,61 +2920,61 @@ window.telefonicaData = [
     "title": "ART-D.ESTEVES - LOT.05-ART-C.05",
     "serie": "ART-D.ESTEVES",
     "ref": "078-TEL-ART-AV.05-C.05",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 3,
     "image": "fotos/telefonica/078-TEL-ART-AV-11-D.EST-05.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Saxofone",
-    "title": "ART-V.WEINGRILL - Saxofone",
+    "title": "ART-V.WEINGRILL - AV.01-ART-Saxofone",
     "serie": "ART-V.WEINGRILL",
-    "ref": "078-TEL-ART-AV.07C-Saxofone",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Saxofone",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-16.1-WEIN-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Flores",
-    "title": "ART-V.WEINGRILL - Flores",
+    "title": "ART-V.WEINGRILL - AV.01-ART-Flores",
     "serie": "ART-V.WEINGRILL",
-    "ref": "078-TEL-ART-AV.07B-Flores",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Flores",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-16.2-WEIN-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Campo",
-    "title": "ART-V.WEINGRILL - Campo de lavanda",
+    "title": "ART-V.WEINGRILL - AV.01-ART-Campo",
     "serie": "ART-V.WEINGRILL",
-    "ref": "078-TEL-ART-AV.07A-Campo",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Campo",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-16.3-WEIN-01.jpg"
   },
   {
     "id": "078-TEL-ART-AV.05-C.05--ART-V.WEINGRILL",
-    "title": "ART-V.WEINGRILL - LOT.05",
+    "title": "ART-V.WEINGRILL - LOT.05-ART-C.05",
     "serie": "ART-V.WEINGRILL",
-    "ref": "078-TEL-ART-LOT.05",
-    "operator": "Telefonica",
-    "price": 4,
-    "image": "fotos/telefonica/078-TEL-ART-AV-16-WEIN-05.jpg"
+    "ref": "078-TEL-ART-AV.05-C.05",
+    "operator": "Telefônica",
+    "price": 3,
+    "image": "fotos/telefonica/078-TEL-ART-AV.05-C.05.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Arvore",
-    "title": "ART-B.DIAS - Arvore magica",
+    "title": "ART-B.DIAS - AV.01-ART-Arvore",
     "serie": "ART-B.DIAS",
-    "ref": "078-TEL-ART-AV.05A-Arvore",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Arvore",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-17.1-BDIAS.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Explorador",
-    "title": "ART-B.DIAS - Explorador",
+    "title": "ART-B.DIAS - AV.01-ART-Explorador",
     "serie": "ART-B.DIAS",
-    "ref": "078-TEL-ART-AV.05B-Explorador",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Explorador",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-17.2-BDIAS.jpg"
   },
@@ -2947,7 +2983,7 @@ window.telefonicaData = [
     "title": "ART-MARIO M - AV.01-ART-O",
     "serie": "ART-MARIO M",
     "ref": "078-TEL-ART-AV.01-O",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-18-MARIO.jpg"
   },
@@ -2956,7 +2992,7 @@ window.telefonicaData = [
     "title": "ART-AUREA - AV.01-ART-Veleiros",
     "serie": "ART-AUREA",
     "ref": "078-TEL-ART-AV.01-Veleiros",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-19.1-AUREA.jpg"
   },
@@ -2965,7 +3001,7 @@ window.telefonicaData = [
     "title": "ART-AUREA - LOT.05-ART-C05",
     "serie": "ART-AUREA",
     "ref": "078-TEL-ART-AV.05-C05",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 3,
     "image": "fotos/telefonica/078-TEL-ART-AV-19-AUREA.jpg"
   },
@@ -2974,34 +3010,34 @@ window.telefonicaData = [
     "title": "ART-STELLA - AV.01-ART-Floresta",
     "serie": "ART-STELLA",
     "ref": "078-TEL-ART-AV.01-Floresta",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-20.1-STELLA.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Floresta--ART-STELLA",
-    "title": "ART-STELLA - AV.01-ART-FlorestaII",
+    "title": "ART-STELLA - AV.01-ART-Floresta",
     "serie": "ART-STELLA",
-    "ref": "078-TEL-ART-C.02-Floresta",
-    "operator": "Telefonica",
-    "price": 1.5,
+    "ref": "078-TEL-ART-AV.01-Floresta",
+    "operator": "Telefônica",
+    "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-20.2-STELLA.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Feira",
-    "title": "ART-T.ELSAS - Feira NA PRAIA",
+    "title": "ART-T.ELSAS - AV.01-ART-Feira",
     "serie": "ART-T.ELSAS",
-    "ref": "078-TEL-ART-AV.08-Feira",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Feira",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-21.1-T.ELSAS.jpg"
   },
   {
     "id": "078-TEL-ART-AV.01-Capoeira",
-    "title": "ART-T.ELSAS - Capoeira",
+    "title": "ART-T.ELSAS - AV.01-ART-Capoeira",
     "serie": "ART-T.ELSAS",
-    "ref": "078-TEL-ART-AV.08A-Capoeira",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.01-Capoeira",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-21.2-T.ELSAS.jpg"
   },
@@ -3010,7 +3046,7 @@ window.telefonicaData = [
     "title": "ART-YUJI A. - AV.01-ART-Tradicao",
     "serie": "ART-YUJI A.",
     "ref": "078-TEL-ART-AV.01-Tradicao",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-22.1-YUJI'.jpg"
   },
@@ -3019,7 +3055,7 @@ window.telefonicaData = [
     "title": "ART-YUJI A. - AV.01-ART-Tradicao",
     "serie": "ART-YUJI A.",
     "ref": "078-TEL-ART-AV.01-Tradicao",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-22.2-YUJI'.jpg"
   },
@@ -3028,7 +3064,7 @@ window.telefonicaData = [
     "title": "ART-RAOUL - AV.01-ART-Masp",
     "serie": "ART-RAOUL",
     "ref": "078-TEL-ART-AV.01-Masp",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-23-RAOUL.jpg"
   },
@@ -3037,7 +3073,7 @@ window.telefonicaData = [
     "title": "ART-M.BRITO - AV.01-ART-Vida",
     "serie": "ART-M.BRITO",
     "ref": "078-TEL-ART-AV.01-Vida",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-24.1-M.BRI.jpg"
   },
@@ -3046,7 +3082,7 @@ window.telefonicaData = [
     "title": "ART-M.BRITO - AV.01-ART-Carrosel",
     "serie": "ART-M.BRITO",
     "ref": "078-TEL-ART-AV.01-Carrosel",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-24.2-M.BRI.jpg"
   },
@@ -3055,7 +3091,7 @@ window.telefonicaData = [
     "title": "ART-NERIVAL - AV.01-ART-Festa",
     "serie": "ART-NERIVAL",
     "ref": "078-TEL-ART-AV.01-Festa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-25-NERIV.jpg"
   },
@@ -3064,7 +3100,7 @@ window.telefonicaData = [
     "title": "ART-D.VITOR - AV.01-ART-Girassois",
     "serie": "ART-D.VITOR",
     "ref": "078-TEL-ART-AV.01-Girassois",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/078-TEL-ART-AV-26-D.VITOR.jpg"
   },
@@ -3073,7 +3109,7 @@ window.telefonicaData = [
     "title": "ART-J.NEGREIROS - LOT.03-ART-C.03",
     "serie": "ART-J.NEGREIROS",
     "ref": "078-TEL-ART-AV.03-C.03",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 2,
     "image": "fotos/telefonica/078-TEL-ART-AV-27-J.NEGR.jpg"
   },
@@ -3082,16 +3118,16 @@ window.telefonicaData = [
     "title": "ART-M.RICARDO - LOT.02-ART-C.02",
     "serie": "ART-M.RICARDO",
     "ref": "078-TEL-ART-AV.02-C.02",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/sercomtel/078-TEL-ART-AV-28-M.RIC.jpg"
+    "operator": "Telefônica",
+    "price": 1,
+    "image": "fotos/telefonica/078-TEL-ART-AV-28-M.RIC.jpg"
   },
   {
     "id": "078-TEL-ART-AV.02-C.02--ART-BELINHA",
     "title": "ART-BELINHA - LOT.02-ART-C.02",
     "serie": "ART-BELINHA",
-    "ref": "078-TEL-ART-C.02",
-    "operator": "Telefonica",
+    "ref": "078-TEL-ART-AV.02-C.02",
+    "operator": "Telefônica",
     "price": 1,
     "image": "fotos/telefonica/078-TEL-ART-BEL.C.jpg"
   },
@@ -3138,7 +3174,7 @@ window.telefonicaData = [
     "ref": "080-TEL-TPU-AV.01-Dia",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/080-TEL-TPU-AV.01-Dia.jpg"
+    "image": "fotos/telefonica/080-TEL-TPU-AV.01.jpg"
   },
   {
     "id": "080-TEL-TPU-AV.10-C.10",
@@ -3156,7 +3192,7 @@ window.telefonicaData = [
     "ref": "082-TEL-SPA-AV.01-Padre",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/082-TEL-SPA-AV.01-Padre.jpg"
+    "image": "fotos/telefonica/082-TEL-SPA-AV.01.jpg"
   },
   {
     "id": "082-TEL-SPA-AV.01-Parque",
@@ -3165,7 +3201,7 @@ window.telefonicaData = [
     "ref": "082-TEL-SPA-AV.01-Parque",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/082-TEL-SPA-AV.01-Parque.jpg"
+    "image": "fotos/telefonica/082-TEL-SPA-AV.02.jpg"
   },
   {
     "id": "082-TEL-SPA-AV.01-Avenida",
@@ -3174,7 +3210,7 @@ window.telefonicaData = [
     "ref": "082-TEL-SPA-AV.01-Avenida",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/082-TEL-SPA-AV.01-Avenida.jpg"
+    "image": "fotos/telefonica/082-TEL-SPA-AV.03.jpg"
   },
   {
     "id": "082-TEL-SPA-AV.05-C.05",
@@ -3183,7 +3219,7 @@ window.telefonicaData = [
     "ref": "082-TEL-SPA-AV.05-C.05",
     "operator": "Telefonica",
     "price": 4,
-    "image": "fotos/telefonica/082-TEL-SPA-AV.05-C.05.jpg"
+    "image": "fotos/telefonica/082-TEL-SPA-C.jpg"
   },
   {
     "id": "083-TEL-PAS-AV.01-Coelho",
@@ -3192,7 +3228,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.01-Coelho",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.01-Coelho.jpg"
+    "image": "fotos/telefonica/083-TEL-PAS-AV.01.jpg"
   },
   {
     "id": "083-TEL-PAS-AV.01-Coelho--Pascoa-2003",
@@ -3201,7 +3237,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.01-Coelho",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.01-Coelho.jpg"
+    "image": "fotos/telefonica/083-TEL-PAS-AV.02.jpg"
   },
   {
     "id": "083-TEL-PAS-AV.01-Coelho--Pascoa-2003--3",
@@ -3210,7 +3246,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.01-Coelho",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.01-Coelho.jpg"
+    "image": "fotos/telefonica/083-TEL-PAS-AV.03.jpg"
   },
   {
     "id": "083-TEL-PAS-AV.01-Familia",
@@ -3219,7 +3255,7 @@ window.telefonicaData = [
     "ref": "083-TEL-PAS-AV.01-Familia",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/083-TEL-PAS-AV.01-Familia.jpg"
+    "image": "fotos/telefonica/083-TEL-PAS-AV.06.jpg"
   },
   {
     "id": "084-TEL-CAC-AV.01-Cachoeira",
@@ -3255,7 +3291,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.04-Bananal",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/outras/084-TEL-CAC-AV.04.jpg"
+    "image": "fotos/telefonica/084-TEL-CAC-AV.04.jpg"
   },
   {
     "id": "084-TEL-CAC-AV.01-Cachoeira--Cachoeiras--5",
@@ -3273,7 +3309,7 @@ window.telefonicaData = [
     "ref": "084-TEL-CAC-AV.06-Mimoso II",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/outras/084-TEL-CAC-AV.06.jpg"
+    "image": "fotos/telefonica/084-TEL-CAC-AV.06.jpg"
   },
   {
     "id": "084-TEL-CAC-AV.01-Cachoeira--Cachoeiras--7",
@@ -3345,7 +3381,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.01-Orquideas",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.01-Orquideas.jpg"
+    "image": "fotos/telefonica/088-TEL-PRI-AV.01.jpg"
   },
   {
     "id": "088-TEL-PRI-AV.01-Botoes",
@@ -3354,7 +3390,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.01-Botoes",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.01-Botoes.jpg"
+    "image": "fotos/telefonica/088-TEL-PRI-AV.03.jpg"
   },
   {
     "id": "088-TEL-PRI-AV.01-Lirios",
@@ -3363,7 +3399,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.01-Lirios",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.01-Lirios.jpg"
+    "image": "fotos/telefonica/088-TEL-PRI-AV.01.jpg"
   },
   {
     "id": "088-TEL-PRI-AV.01-Falena",
@@ -3372,7 +3408,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.01-Falena",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.01-Falena.jpg"
+    "image": "fotos/telefonica/088-TEL-PRI-AV.06.jpg"
   },
   {
     "id": "088-TEL-PRI-AV.01-Maragaridas",
@@ -3390,7 +3426,7 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.01-Botao",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.01-Botao.jpg"
+    "image": "fotos/telefonica/088-TEL-PRI-AV.10.jpg"
   },
   {
     "id": "088-TEL-PRI-AV.10-C.10",
@@ -3399,34 +3435,34 @@ window.telefonicaData = [
     "ref": "088-TEL-PRI-AV.10-C.10",
     "operator": "Telefonica",
     "price": 6,
-    "image": "fotos/telefonica/088-TEL-PRI-AV.10-C.10.jpg"
+    "image": "fotos/telefonica/088-TEL-PRI-C.jpg"
   },
   {
     "id": "089-TEL-ECO-AV.01-Esporte,",
-    "title": "EcoKids - AV.01-ECO-Esporte",
+    "title": "EcoKids - Direito nao e brincadeira",
     "serie": "EcoKids",
-    "ref": "089-TEL-ECO-AV.01-Esporte,",
+    "ref": "089-TEL-ECO-AV.03-Direito",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/089-TEL-ECO-AV.01-Esporte,.jpg"
+    "image": "fotos/telefonica/089-TEL-ECO-AV.03-Direito.jpg"
   },
   {
     "id": "089-TEL-ECO-AV.01-Aleitamento",
-    "title": "EcoKids - AV.01-ECO-Aleitamento",
+    "title": "EcoKids - Aleitamento materno",
     "serie": "EcoKids",
-    "ref": "089-TEL-ECO-AV.01-Aleitamento",
+    "ref": "089-TEL-ECO-AV.04-Aleitamento",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/089-TEL-ECO-AV.04-Aleitamento.jpg"
   },
   {
     "id": "089-TEL-ECO-AV.05-C.05",
-    "title": "EcoKids - C.05-ECO",
+    "title": "EcoKids - C.05",
     "serie": "EcoKids",
-    "ref": "089-TEL-ECO-AV.05-C.05",
+    "ref": "089-TEL-ECO-C.05-C.05",
     "operator": "Telefonica",
     "price": 4,
-    "image": "fotos/telefonica/1000-TEL-FMA-C.jpg"
+    "image": "fotos/telefonica/089-TEL-ECO-C.05-C.05.jpg"
   },
   {
     "id": "090-TEL-MAE-AV.05-1,2,3,4,5",
@@ -3439,8 +3475,8 @@ window.telefonicaData = [
   },
   {
     "id": "091-TEL-1MA-AV.01-Posto",
-    "title": "Evento 1ºMaio - Posto de servico",
-    "serie": "1º Maio",
+    "title": "Evento 1ºMaio - Posto de servico, 1ºMaio",
+    "serie": "Evento 1ºMaio",
     "ref": "091-TEL-1MA-AV.03-Posto",
     "operator": "Telefonica",
     "price": 0.75,
@@ -3448,26 +3484,26 @@ window.telefonicaData = [
   },
   {
     "id": "091-TEL-1MA-AV.01-Instalacao",
-    "title": "Evento 1ºMaio - Instalacao de cabos",
-    "serie": "1º Maio",
-    "ref": "091-TEL-1MA-AV.05-Instalacao",
+    "title": "Evento 1ºMaio - Instalacao de cabos, 1ºMaio",
+    "serie": "Evento 1ºMaio",
+    "ref": "091-TEL-1MA-AV.04-Instalacao",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/091-TEL-1MA-AV.05-Instacalacao.jpg"
   },
   {
     "id": "091-TEL-1MA-AV.01-Linha",
-    "title": "1º Maio - AV.01-1MA-Linha",
-    "serie": "1º Maio",
-    "ref": "091-TEL-1MA-AV.01-Linha",
+    "title": "Evento 1ºMaio - Instalacao de cabos, 1ºMaio",
+    "serie": "Evento 1ºMaio",
+    "ref": "091-TEL-1MA-AV.05-Instacalacao",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/091-TEL-1MA-AV.05.jpg"
+    "image": "fotos/telefonica/091-TEL-1MA-AV.05-Instacalacao.jpg"
   },
   {
     "id": "091-TEL-1MA-AV.01-Ceos",
-    "title": "1º Maio - Ceos",
-    "serie": "1º Maio",
+    "title": "Evento 1ºMaio - CEOS - 1ºMaio",
+    "serie": "Evento 1ºMaio",
     "ref": "091-TEL-1MA-AV.07-Ceos",
     "operator": "Telefonica",
     "price": 0.75,
@@ -3673,10 +3709,10 @@ window.telefonicaData = [
   },
   {
     "id": "100-TEL-F1-AV.01-Circuito",
-    "title": "Formula 1 2001 - F1-Circuito",
+    "title": "Formula 1 2001 - AV.01-F1-Circuito",
     "serie": "Formula 1 2001",
-    "ref": "100-TEL-F1-AV.02-Circuito",
-    "operator": "Telefonica",
+    "ref": "100-TEL-F1-AV.01-Circuito",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/100-TEL-F1-AV.02.jpg"
   },
@@ -3903,7 +3939,7 @@ window.telefonicaData = [
     "ref": "107-TEL-PRO-AV.08-Silvia",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/outras/107-TEL-PRO-AV.08.jpg"
+    "image": "fotos/telefonica/107-TEL-PRO-AV.08.jpg"
   },
   {
     "id": "107-TEL-PRO-AV.01-Joaquim",
@@ -3925,8 +3961,8 @@ window.telefonicaData = [
   },
   {
     "id": "108-TEL-FIL-AV.02",
-    "title": "Alegres comadres, As - Alegres - Capa",
-    "serie": "Alegres comadres, As",
+    "title": "- Alegres comadres, As - Alegres - Capa",
+    "serie": "As alegres comadres",
     "ref": "108-TEL-FIL-AV.03-Alegres",
     "operator": "Telefonica",
     "price": 0.75,
@@ -3948,7 +3984,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.04-Filme",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04-Filme.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04C-Pernalonga.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.04A-Filme",
@@ -3957,7 +3993,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.04A-Filme",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04A-Filme.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04A-Patolino.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.04B-Filme",
@@ -3966,16 +4002,16 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.04B-Filme",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04B-Filme.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04B-Gaguinho.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.04C-Filme",
-    "title": "Filme - Looney Tunes - o filme - AV.04C-FIL-Filme",
+    "title": "Filme - Looney Tunes - o filme",
     "serie": "Filme - Looney Tunes - o filme",
-    "ref": "108-TEL-FIL-AV.04C-Filme",
+    "ref": "108-TEL-FIL-AV.04C",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04C-Filme.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04D-Carro.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.05-Capa",
@@ -3989,74 +4025,47 @@ window.telefonicaData = [
   {
     "id": "108-TEL-FIL-AV.06-Capa",
     "title": "Filme - Profissao de risco - AV.06-FIL-Capa",
-    "serie": "Filme - Profissao de risco",
+    "serie": "Profissao de risco",
     "ref": "108-TEL-FIL-AV.06-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.06-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.06B-Depp.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.06A-Capa",
-    "title": "Filme - Profissao de risco - AV.06A-FIL-Capa",
-    "serie": "Filme - Profissao de risco",
-    "ref": "108-TEL-FIL-AV.06A-Capa",
+    "title": "Profissao de risco - Marrom - Capa",
+    "serie": "Profissao de risco",
+    "ref": "108-TEL-FIL-AV.06-Marrom",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.06A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.06A-Penelope.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.07",
-    "title": "Capa- Leis da Atracao - AV.07-FIL",
-    "serie": "Capa- Leis da Atracao",
-    "ref": "108-TEL-FIL-AV.07",
+    "title": "Leis da Atracao - Par romantico",
+    "serie": "Leis da Atracao",
+    "ref": "108-TEL-FIL-AV.07-Par",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.07-Leis.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.08",
-    "title": "Enviado, O - Capa",
+    "title": "Enviado, O - Assustador",
     "serie": "Enviado, O",
-    "ref": "108-TEL-FIL-AV.08-Capa",
+    "ref": "108-TEL-FIL-AV.08-Assustador",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.08-Capa.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.56-Capa",
-    "title": "Retorno do Talentoso Ripley, O - Capa",
+    "title": "Filme - O Retorno do Talentoso Ripley - Capa",
     "serie": "Retorno do Talentoso Ripley, O",
     "ref": "108-TEL-FIL-AV.56-Capa",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.56-Capa.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.03-Alien",
-    "title": "Alien x Predador - AV.03-FIL-Alien",
-    "serie": "Alien x Predador",
-    "ref": "108-TEL-FIL-AV.03-Alien",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.09A-Alien.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.09A-Capa",
-    "title": "Filme - Alien x Predador - AV.09A-FIL-Capa",
-    "serie": "Filme - Alien x Predador",
-    "ref": "108-TEL-FIL-AV.09A-Capa",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.09-Alien.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.09B-Capa",
-    "title": "Filme - Alien x Predador - AV.09B-FIL-Capa",
-    "serie": "Filme - Alien x Predador",
-    "ref": "108-TEL-FIL-AV.09B-Capa",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.09B-Alien.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.03-Capa",
@@ -4074,7 +4083,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.11-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.11-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.11- Pele.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.57-Capa",
@@ -4092,7 +4101,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.12-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.12B-Ricos.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.12C-Casal.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.58-Capa",
@@ -4110,16 +4119,16 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.12A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.12A-Ricos.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.12B-Patins.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.12B-Capa",
     "title": "Filme - Ricos, bonitos e infeis - AV.12B-FIL-Capa",
     "serie": "Filme - Ricos, bonitos e infeis",
     "ref": "108-TEL-FIL-AV.12B-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.12-Ricos.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.06A-Profissao.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.59-Capa",
@@ -4144,25 +4153,25 @@ window.telefonicaData = [
     "title": "Filme - Encantadora de baleias - AV.03-FIL-Capa",
     "serie": "Filme - Encantadora de baleias",
     "ref": "108-TEL-FIL-AV.03-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.15-Encantadora.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.03-Capa--Filme-Dogtown",
     "title": "Filme - Dogtown - AV.03-FIL-Capa",
     "serie": "Filme - Dogtown",
     "ref": "108-TEL-FIL-AV.03-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.16-Dogtown.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.03-Capa--Filme-P-nico-na-floresta",
     "title": "Filme - Pânico na floresta - AV.03-FIL-Capa",
     "serie": "Filme - Pânico na floresta",
     "ref": "108-TEL-FIL-AV.03-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.03-Capa.jpg"
   },
@@ -4173,7 +4182,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.18-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.18-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.18-Show.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.19-Capa",
@@ -4182,14 +4191,14 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.19-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.19-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.19-Casal.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.20B-Capa",
     "title": "Filme - Olhos famintos 2 - laranja - AV.20B-FIL-Capa",
     "serie": "Filme - Olhos famintos 2 - laranja",
     "ref": "108-TEL-FIL-AV.20B-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.20B-Capa.jpg"
   },
@@ -4198,7 +4207,7 @@ window.telefonicaData = [
     "title": "Filme - Olhos famintos 2 - laranja - AV.20A-FIL-Capa",
     "serie": "Filme - Olhos famintos 2 - laranja",
     "ref": "108-TEL-FIL-AV.20A-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.20A-Capa.jpg"
   },
@@ -4209,7 +4218,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.20-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.20-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.20A-Capa.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.21-Capa",
@@ -4218,7 +4227,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.21-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.21-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.21B-Casal.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.21A-Capa",
@@ -4227,7 +4236,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.21A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.21A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.21A-Menina.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.22-Capa",
@@ -4236,7 +4245,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.22-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.22-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.22-Elenco.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.23-Capa",
@@ -4245,7 +4254,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.23-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.23-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.23A-Casal.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.23A-Capa",
@@ -4254,7 +4263,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.23A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.23A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.23B-Rapel.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.24A-Capa",
@@ -4263,7 +4272,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.24A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.24A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.24A-Bigbang.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.24-Capa",
@@ -4272,7 +4281,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.24-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.24-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.24-Coroa.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.25A-Capa",
@@ -4281,7 +4290,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.25A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.25A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01-Motos.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.25-Capa",
@@ -4290,7 +4299,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.25-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.25-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.17-Motoqueira.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.25B-Capa",
@@ -4299,7 +4308,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.25B-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.25B-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.20-Casal.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.26-Capa",
@@ -4308,7 +4317,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.26-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.26-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.26B-Rush02.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.25C-Capa",
@@ -4317,7 +4326,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.25C-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.25C-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.07-Motoqueiro.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.26B-Capa",
@@ -4326,7 +4335,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.26B-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.26B-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.26A-Rush02.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.26C-Capa",
@@ -4335,7 +4344,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.26C-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.26C-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.26D-Rush03.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.26A-Capa",
@@ -4344,7 +4353,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.26A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.26A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.26C-Rush02.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.27-Capa",
@@ -4353,7 +4362,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.27-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.27-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.27- Fatale.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.28-Capa",
@@ -4362,7 +4371,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.28-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.28-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.28- Schimidt.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.29-Capa",
@@ -4371,7 +4380,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.29-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.29-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.29- Magnata.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.30-Capa",
@@ -4380,7 +4389,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.30-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.30-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.30- Estimacao.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.31-Capa",
@@ -4389,16 +4398,16 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.31-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.31-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.31-JasonX.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.32-Capa",
     "title": "Filme - Corpo, O - AV.32-FIL-Capa",
     "serie": "Filme - Corpo, O",
     "ref": "108-TEL-FIL-AV.32-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.32-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.32-Corpo.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.33-Capa",
@@ -4407,25 +4416,25 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.33-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.33-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.33- Didi.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.34A-Capa",
     "title": "Filme - Insonia - Pacino x Williams - AV.34A-FIL-Capa",
     "serie": "Filme - Insonia - Pacino x Williams",
     "ref": "108-TEL-FIL-AV.34A-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.34A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.34A-Insonia.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.34-Capa",
     "title": "Filme - Insonia - All Pacino - AV.34-FIL-Capa",
     "serie": "Filme - Insonia - All Pacino",
     "ref": "108-TEL-FIL-AV.34-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.34-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.34-Insonia.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.35-Capa",
@@ -4434,7 +4443,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.35-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.35-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.35- Coragem.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.35A-Capa",
@@ -4443,7 +4452,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.35A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.35A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.35A-Denzel.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.36-Capa",
@@ -4452,7 +4461,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.36-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.36-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.36A-Salsicha.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.36A-Capa",
@@ -4461,7 +4470,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.36A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.36A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.36B-Scooby.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.37-Capa",
@@ -4470,7 +4479,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.37-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.37-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.37- Kickboxing.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.38-Capa",
@@ -4479,16 +4488,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.38-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.38-Capa.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.38A-Capa",
-    "title": "Filme - Mulher é essa?, Que - AV.38A-FIL-Capa",
-    "serie": "Filme - Mulher é essa?, Que",
-    "ref": "108-TEL-FIL-AV.38A-Capa",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.38A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.38A.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.38B-Capa",
@@ -4497,7 +4497,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.38B-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.38B-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.38B.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.39-Capa",
@@ -4506,14 +4506,14 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.39-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.39-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.39- Noiva.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.40-Capa",
     "title": "Filme - Quebrando a banca - AV.40-FIL-Capa",
     "serie": "Filme - Quebrando a banca",
     "ref": "108-TEL-FIL-AV.40-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.40-Capa.jpg"
   },
@@ -4524,7 +4524,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.41-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.41-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.41-Pacino.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.42-Capa",
@@ -4533,7 +4533,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.42-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.42-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.03-Trio.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.42A-Capa",
@@ -4542,7 +4542,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.42A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.42A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01-Cadu.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.43-Capa",
@@ -4551,7 +4551,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.43-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.43-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04- Museu.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.43A-Capa",
@@ -4560,7 +4560,7 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.43A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.43A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.02- Museu.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.43B-Capa",
@@ -4569,25 +4569,25 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.43B-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.43B-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01- Museu.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.44-Capa",
     "title": "15minutos - Capa",
-    "serie": "15 minutos",
+    "serie": "15minutos",
     "ref": "108-TEL-FIL-AV.44-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.44-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.44-Burns.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.47A-Capa",
     "title": "Filme - Violacao de privacidade - AV.47A-FIL-Capa",
     "serie": "Filme - Violacao de privacidade",
     "ref": "108-TEL-FIL-AV.47A-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.47A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.47A-Violacao.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.47-Capa",
@@ -4596,61 +4596,34 @@ window.telefonicaData = [
     "ref": "108-TEL-FIL-AV.47-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.47-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.47A-Violacao.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.48-Capa",
-    "title": "Novela - Senhora do destinho - AV.48-FIL-Capa",
-    "serie": "Novela - Senhora do destinho",
+    "title": "Novela - Senhora do destino - AV.48-FIL-Capa",
+    "serie": "Novela - Senhora do destino",
     "ref": "108-TEL-FIL-AV.48-Capa",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.48-Capa.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.49-Capa",
-    "title": "Novela - Beijo do vampiro, O - AV.49-FIL-Capa",
-    "serie": "Novela - Beijo do vampiro, O",
-    "ref": "108-TEL-FIL-AV.49-Capa",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.49-Capa.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.50-Capa",
-    "title": "Novela - Vale a pena ver de novo - AV.50-FIL-Capa",
-    "serie": "Novela - Vale a pena ver de novo",
-    "ref": "108-TEL-FIL-AV.50-Capa",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.50-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.48-Novela.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.51-Capa",
-    "title": "Cor do pecado, Da - Novela nº 11",
-    "serie": "Cor do pecado, Da",
-    "ref": "108-TEL-FIL-AV.11-Novela",
-    "operator": "Telefonica",
+    "title": "Novela - Cor do pecado, Da - AV.51-FIL-Capa",
+    "serie": "Novela - Cor do pecado, Da",
+    "ref": "108-TEL-FIL-AV.51-Capa",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.11-Novela.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.51-Cor.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.51A-Capa",
-    "title": "Novela - Cor do pecado, Da - AV.51A-FIL-Capa",
-    "serie": "Novela - Cor do pecado, Da",
-    "ref": "108-TEL-FIL-AV.51A-Capa",
+    "title": "Cor do pecado, Da - Novela -Capa",
+    "serie": "Cor do pecado, Da",
+    "ref": "108-TEL-FIL-AV.51-Novela",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.51A-Capa.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.52-Capa",
-    "title": "Novela - Comecar de novo - AV.52-FIL-Capa",
-    "serie": "Novela - Comecar de novo",
-    "ref": "108-TEL-FIL-AV.52-Capa",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.52-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.51-Cor.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.53-Capa",
@@ -4666,27 +4639,27 @@ window.telefonicaData = [
     "title": "Filme - Filho do Maskara, O - AV.54-FIL-Capa",
     "serie": "Filme - Filho do Maskara, O",
     "ref": "108-TEL-FIL-AV.54-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.54-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.54-Filho.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.55-Capa",
     "title": "Filme - Dogao - AV.55-FIL-Capa",
     "serie": "Filme - Dogao",
     "ref": "108-TEL-FIL-AV.55-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.55-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.55-Dogao.jpg"
   },
   {
     "id": "108-TEL-FIL-AV.55A-Capa",
     "title": "Filme - Dogao - AV.55A-FIL-Capa",
     "serie": "Filme - Dogao",
     "ref": "108-TEL-FIL-AV.55A-Capa",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.55A-Capa.jpg"
+    "image": "fotos/telefonica/108-TEL-FIL-AV.55A-Dogao.jpg"
   },
   {
     "id": "109-TEL-CUR-AV.01-O",
@@ -4722,7 +4695,7 @@ window.telefonicaData = [
     "ref": "111-TEL-FZE-AV.01A-R$3,8",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/11-TEL-FZE-AV.01.jpg"
+    "image": "fotos/telefonica/111-TEL-FZE-AV.01.jpg"
   },
   {
     "id": "111-TEL-FZE-AV.01-40C",
@@ -4731,7 +4704,7 @@ window.telefonicaData = [
     "ref": "111-TEL-FZE-AV.01B-40C",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/11-TEL-FZE-AV.02.jpg"
+    "image": "fotos/telefonica/111-TEL-FZE-AV.02.jpg"
   },
   {
     "id": "113-TEL-JUS-AV.01-Mulher",
@@ -4740,7 +4713,7 @@ window.telefonicaData = [
     "ref": "113-TEL-JUS-AV.01-Mulher",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/13-TEL-JUS-AV.14.jpg"
+    "image": "fotos/telefonica/113-TEL-JUS-AV.14.jpg"
   },
   {
     "id": "114-TEL-VES-AV.01-Para",
@@ -4749,11 +4722,11 @@ window.telefonicaData = [
     "ref": "114-TEL-VES-AV.04-Para",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/14-TEL-VES-AV.04.jpg"
+    "image": "fotos/telefonica/114-TEL-VES-AV.04.jpg"
   },
   {
     "id": "115-TEL-POL-AV.01-Leao",
-    "title": "Animais Polares - Leao marinho",
+    "title": "Animais Polares - AV.01-POL-Leao",
     "serie": "Animais Polares",
     "ref": "115-TEL-POL-AV.01-Leao",
     "operator": "Telefonica",
@@ -4767,7 +4740,7 @@ window.telefonicaData = [
     "ref": "116-TEL-N2000-AV.01-Prenuncio",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/16-TEL-N2000-AV.03.jpg"
+    "image": "fotos/telefonica/116-TEL-N2000-AV.03.jpg"
   },
   {
     "id": "117-TEL-SRA-AV.01-Skate",
@@ -4776,7 +4749,7 @@ window.telefonicaData = [
     "ref": "117-TEL-SRA-AV.07-Skate",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/17-TEL-SRA-AV.07.jpg"
+    "image": "fotos/telefonica/117-TEL-SRA-AV.07.jpg"
   },
   {
     "id": "119-TEL-HAL-AV.01-Dia",
@@ -4785,7 +4758,7 @@ window.telefonicaData = [
     "ref": "119-TEL-HAL-AV.04-Dia",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/19-TEL-HAL-AV.04.jpg"
+    "image": "fotos/telefonica/119-TEL-HAL-AV.04.jpg"
   },
   {
     "id": "120-TEL-RAD-AV.01-Praca",
@@ -5100,7 +5073,7 @@ window.telefonicaData = [
     "ref": "138-TEL-LUG-AV.01F-Osasco",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/138-TEL-LUG-AV.01-Osasco.jpg"
+    "image": "fotos/telefonica/138-TEL-LUG-AV.06.jpg"
   },
   {
     "id": "139-TEL-PROP-AV.01-Cg",
@@ -5194,64 +5167,64 @@ window.telefonicaData = [
   },
   {
     "id": "1000-TEL-ECO-AV.03-Orelhao",
-    "title": "Telefonica-Fale mais - Nova Linha da Economia",
-    "serie": "Telefonica-Fale mais",
-    "ref": "1000-TEL-FMA-AV.1D-Nova",
-    "operator": "Telefonica",
+    "title": "Telefonica-Economia - AV.03-ECO-Orelhao",
+    "serie": "Telefonica-Economia",
+    "ref": "1000-TEL-ECO-AV.03-Orelhao",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telefonica/1000-TEL-FMA-AV04.jpg"
+    "image": "fotos/telefonica/1000-TEL-ECO-AV.01.jpg"
   },
   {
     "id": "1000-TEL-FMA-AV.06-C.06",
     "title": "Telefonica-Fale mais - C.06-FMA",
     "serie": "Telefonica-Fale mais",
     "ref": "1000-TEL-FMA-AV.06-C.06",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 4,
-    "image": "fotos/telefonica/1000-TEL-FMA-C.jpg"
+    "image": "fotos/telefonica/1000-TEL-USE-C.jpg"
   },
   {
     "id": "1000-TEL-FMA-AV.03-Fale",
-    "title": "Telefonica-Fale mais - Cartão laranja",
+    "title": "Telefonica-Fale mais - AV.03-FMA-Fale",
     "serie": "Telefonica-Fale mais",
-    "ref": "1000-TEL-FMA-AV.1B-Cartão Laranja",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-FMA-AV.03-Fale",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-FMA-AV02.jpg"
   },
   {
     "id": "1000-TEL-FMA-AV.03-Fale--Telefonica-Fale-mais",
-    "title": "Telefonica-Fale mais - Cartão azul",
+    "title": "Telefonica-Fale mais - AV.03-FMA-Fale",
     "serie": "Telefonica-Fale mais",
-    "ref": "1000-TEL-FMA-AV.1A-Cartão Azul",
+    "ref": "1000-TEL-FMA-AV.03-Fale",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-FMA-AV01.jpg"
   },
   {
     "id": "1000-TEL-FMA-AV.03-Speedy",
-    "title": "Telefonica-Fale mais - Speedy",
+    "title": "Telefonica-Fale mais - AV.03-FMA-Speedy",
     "serie": "Telefonica-Fale mais",
-    "ref": "1000-TEL-FMA-AV.1C-Speedy",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-FMA-AV.03-Speedy",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-FMA-AV03.jpg"
   },
   {
     "id": "1000-TEL-FMA-AV.03-Nv",
-    "title": "Telefonica-Fale mais - Cartão azul",
+    "title": "Telefonica-Fale mais - AV.03-FMA-Nv",
     "serie": "Telefonica-Fale mais",
-    "ref": "1000-TEL-FMA-AV.1A-Azul",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-FMA-AV.03-Nv",
+    "operator": "Telefônica",
     "price": 0.75,
-    "image": "fotos/telebras/1000-TEL-FMA-AV01.jpg"
+    "image": "fotos/telefonica/1000-TEL-FMA-AV04.jpg"
   },
   {
     "id": "1000-TEL-GAN-AV.04-C.04",
     "title": "Telefonica-Ganhe mais - C.04-GAN",
     "serie": "Telefonica-Ganhe mais",
     "ref": "1000-TEL-GAN-AV.04-C.04",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 3,
     "image": "fotos/telefonica/1000-TEL-GAN-C.jpg"
   },
@@ -5260,16 +5233,16 @@ window.telefonicaData = [
     "title": "Telefonica-APAE - AV.01-APAE-Apae",
     "serie": "Telefonica-APAE",
     "ref": "1000-TEL-APAE-AV.01-Apae",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-APAE-AV.01.jpg"
   },
   {
     "id": "1000-TEL-CAP-AV.02-C.02",
-    "title": "Telefonica-Capa - C.02",
+    "title": "Telefonica-Capa - C.02-CAP",
     "serie": "Telefonica-Capa",
-    "ref": "1000-TEL-CAP-C.02",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-CAP-AV.02-C.02",
+    "operator": "Telefônica",
     "price": 2,
     "image": "fotos/telefonica/1000-TEL-CAP-C.jpg"
   },
@@ -5278,63 +5251,63 @@ window.telefonicaData = [
     "title": "Telefonica-Desfrute o progresso - AV.01-PRO-Desfrute",
     "serie": "Telefonica-Desfrute o progresso",
     "ref": "1000-TEL-PRO-AV.01-Desfrute",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-PRO-AV.01.jpg"
   },
   {
     "id": "1000-TEL-LCO-AV.01-Recarga",
-    "title": "Telefonica-Linha Controle - Recarga programada",
+    "title": "Telefonica-Linha Controle - AV.01-LCO-Recarga",
     "serie": "Telefonica-Linha Controle",
-    "ref": "1000-TEL-LCO-AV.1B-Recarga",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-LCO-AV.01-Recarga",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-LCO-AV.02.jpg"
   },
   {
     "id": "1000-TEL-LCO-AV.08-C.08",
-    "title": "Telefonica-Linha Controle - C.08",
+    "title": "Telefonica-Linha Controle - C.08-LCO",
     "serie": "Telefonica-Linha Controle",
-    "ref": "1000-TEL-LCO-C.08",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-LCO-AV.08-C.08",
+    "operator": "Telefônica",
     "price": 5,
     "image": "fotos/telefonica/1000-TEL-LCO-C.08.jpg"
   },
   {
     "id": "1000-TEL-S15-AV.03-S15--Telefonica-Super-15--4",
-    "title": "Telefonica-Super 15 - Cristo",
+    "title": "Telefonica-Super 15 - AV.03-S15-S15",
     "serie": "Telefonica-Super 15",
-    "ref": "1000-TEL-S15-AV.1D-Cristo",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-S15-AV.03-S15",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-S15-AV04.jpg"
   },
   {
     "id": "1000-TEL-S15-AV.03-S15--Telefonica-Super-15--3",
-    "title": "Telefonica-Super 15 - S15 no Cristo sem tarjeta",
+    "title": "Telefonica-Super 15 - AV.03-S15-S15",
     "serie": "Telefonica-Super 15",
-    "ref": "1000-TEL-S15-AV.1C-S15",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/1000-TEL-S15-AV03.jpg"
-  },
-  {
-    "id": "1000-TEL-S15-AV.03-S15--Telefonica-Super-15",
-    "title": "Telefonica-Super 15 - Voando",
-    "serie": "Telefonica-Super 15",
-    "ref": "1000-TEL-S15-AV.1B-Voando",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-S15-AV.03-S15",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-S15.AV.01.jpg"
   },
   {
-    "id": "1000-TEL-S15-AV.03-S15",
-    "title": "Telefonica-Super 15 - S15 no Cristo",
+    "id": "1000-TEL-S15-AV.03-S15--Telefonica-Super-15",
+    "title": "Telefonica-Super 15 - AV.03-S15-S15",
     "serie": "Telefonica-Super 15",
-    "ref": "1000-TEL-S15-AV.1A-S15",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-S15-AV.03-S15",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-S15-AV02.jpg"
+  },
+  {
+    "id": "1000-TEL-S15-AV.03-S15",
+    "title": "Telefonica-Super 15 - AV.03-S15-S15",
+    "serie": "Telefonica-Super 15",
+    "ref": "1000-TEL-S15-AV.03-S15",
+    "operator": "Telefônica",
+    "price": 0.75,
+    "image": "fotos/telefonica/1000-TEL-S15-AV03.jpg"
   },
   {
     "id": "1000-TEL-S15-AV.06-C.06",
@@ -5343,13 +5316,13 @@ window.telefonicaData = [
     "ref": "1000-TEL-S15-AV.06-C.06",
     "operator": "Telefonica",
     "price": 4,
-    "image": "fotos/telefonica/1000-TEL-USE-C.jpg"
+    "image": "fotos/telefonica/1000-TEL-FMA-C.jpg"
   },
   {
     "id": "003-TEL-ANV-AV.01-Feliz--Ano-Novo-2001",
-    "title": "Ano Novo 2001 - AV.01-ANV-Feliz",
+    "title": "AV.03-ANV-Feliz",
     "serie": "Ano Novo 2001",
-    "ref": "003-TEL-ANV-AV.01-Feliz",
+    "ref": "003-TEL-ANV-AV.03-Feliz",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/003-TEL-ANV-AV.03-Feliz.jpg"
@@ -5383,15 +5356,51 @@ window.telefonicaData = [
   },
   {
     "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--5",
-    "title": "A Sociedade do Anel - AV.01-FIL-CAPA-FRODO",
-    "serie": "A Sociedade do Anel",
-    "ref": "108-TEL-FIL-AV.01",
+    "title": "Senhor dos Aneis, O - Legolas",
+    "serie": "Senhor dos Aneis, O",
+    "ref": "108-TEL-FIL-AV.08-Legolas",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Legolas.jpg"
+  },
+  {
+    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--6",
+    "title": "Senhor dos Aneis, O - Sam",
+    "serie": "Senhor dos Aneis, O",
+    "ref": "108-TEL-FIL-AV.08-Sam",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Sam.jpg"
+  },
+  {
+    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--7",
+    "title": "Senhor dos Aneis, O - Frodo",
+    "serie": "Senhor dos Aneis, O",
+    "ref": "108-TEL-FIL-AV.10-Frodo",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.10-Frodo.jpg"
+  },
+  {
+    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--8",
+    "title": "Senhor dos Aneis, O - Pacote - Capa em branco e preto",
+    "serie": "Senhor dos Aneis, O",
+    "ref": "108-TEL-FIL-AV.04-Capa",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.04-Capa.jpg"
+  },
+  {
+    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--9",
+    "title": "Sociedade do Anel, A - Capa com o Frodo",
+    "serie": "Sociedade do Anel, A",
+    "ref": "108-TEL-FIL-AV.01A-Capa",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/108-TEL-FIL-AV.01-Capa.jpg"
   },
   {
-    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--6",
+    "id": "108-TEL-FIL-AV.03-05",
     "title": "Sociedade do Anel, A - Pipi",
     "serie": "Sociedade do Anel, A",
     "ref": "108-TEL-FIL-AV.01B-Pipi",
@@ -5400,7 +5409,16 @@ window.telefonicaData = [
     "image": "fotos/telefonica/108-TEL-FIL-AV.01B-Pipi.jpg"
   },
   {
-    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--7",
+    "id": "108-TEL-FIL-AV.03-08",
+    "title": "Sociedade do Anel, A - Boromir",
+    "serie": "Sociedade do Anel, A",
+    "ref": "108-TEL-FIL-AV.01C-Boromir",
+    "operator": "Telefonica",
+    "price": 0.75,
+    "image": "fotos/telefonica/108-TEL-FIL-AV.01C-Boromir.jpg"
+  },
+  {
+    "id": "108-TEL-FIL-AV.03-A",
     "title": "Sociedade do Anel, A - Aragorn",
     "serie": "Sociedade do Anel, A",
     "ref": "108-TEL-FIL-AV.01D-Aragorn",
@@ -5409,75 +5427,30 @@ window.telefonicaData = [
     "image": "fotos/telefonica/108-TEL-FIL-AV.01D-Aragorn.jpg"
   },
   {
-    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--8",
-    "title": "Sociedade do Anel, A - Arwen",
-    "serie": "Sociedade do Anel, A",
-    "ref": "108-TEL-FIL-AV.01E-Arwen",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.01E-Arwen.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.03--A-Sociedade-do-Anel--9",
-    "title": "Sociedade do Anel, A - Boromir",
-    "serie": "Sociedade do Anel, A",
-    "ref": "108-TEL-FIL-AV108-TEL-FIL-AV.01C-Boromir.06",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.01C-Boromir.06.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.03-05",
-    "title": "Sociedade do Anel, A - Gandalf",
-    "serie": "Sociedade do Anel, A",
-    "ref": "108-TEL-FIL-AV.01F-Gandalf",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.01F-Gandalf.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.03-08",
-    "title": "A Sociedade do Anel - AV.08-FIL-12-SAM",
-    "serie": "Senhor dos Aneis, O - Sam",
-    "ref": "108-TEL-FIL-AV.03-08",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.08-Sam.jpg"
-  },
-  {
-    "id": "108-TEL-FIL-AV.03-A",
-    "title": "Senhor dos Aneis, O - Legolas",
-    "serie": "Senhor dos Aneis, O",
-    "ref": "108-TEL-FIL-AV.05-Legolas",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.05-Legolas.jpg"
-  },
-  {
     "id": "096-TEL-ALC-AV.02",
-    "title": "Alcool - Alcool causam mais mortes no transito",
+    "title": "Alcool - Acidentes que levam a morte",
     "serie": "Alcool",
-    "ref": "096-TEL-ALC-AV.03-Transito",
+    "ref": "096-TEL-ALC-AV.01-Acidentes",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/telefonica/096-TEL-ALC-AV.03-Causa.jpg"
+    "image": "fotos/telefonica/096-TEL-ALC-AV.01-Acidentes.jpg"
   },
   {
     "id": "078-TEL-ART-AV.05-C.05--ART-B.DIAS",
     "title": "ART-B.DIAS - LOT.05-ART-C.05",
     "serie": "ART-B.DIAS",
     "ref": "078-TEL-ART-AV.05-C.05",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 3,
-    "image": "fotos/telefonica/telefonica/078-TEL-ART-AV-16-WEIN-05.jpg"
+    "image": "fotos/telefonica/078-TEL-ART-AV.05-C.05.jpg"
   },
   {
     "id": "078-TEL-ART-AV.05-C.05",
     "title": "ART-FERRACIOLI - LOT.05-ART-C.05",
     "serie": "ART-FERRACIOLI",
-    "ref": "078-TEL-ART-C.05",
-    "operator": "Telefonica",
-    "price": 6,
+    "ref": "078-TEL-ART-AV.05-C.05",
+    "operator": "Telefônica",
+    "price": 3,
     "image": "fotos/telefonica/078-TEL-ART-C.05-FERRAC.jpg"
   },
   {
@@ -5563,7 +5536,7 @@ window.telefonicaData = [
   },
   {
     "id": "custom-1796866781348",
-    "title": "Evento 1ºMaio - Linha interurbana",
+    "title": "Evento 1ºMaio - Linha interurbana, 1ºMaio",
     "serie": "Evento 1ºMaio",
     "ref": "091-TEL-1MA-AV.04-Linha",
     "operator": "Telefonica",
@@ -5605,15 +5578,6 @@ window.telefonicaData = [
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/055-TEL-89F-AV.01-Tika.jpg"
-  },
-  {
-    "id": "custom-1796873235408",
-    "title": "Alien x Predador - N02 - Disco cortante",
-    "serie": "Alien x Predador",
-    "ref": "108-TEL-FIL-AV.02-N02",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/108-TEL-FIL-AV.04-N04.jpg"
   },
   {
     "id": "custom-1796873380585",
@@ -5662,7 +5626,7 @@ window.telefonicaData = [
   },
   {
     "id": "024-TEL-BRA-AV.01-Extrativismo",
-    "title": "Extrativismo mineral",
+    "title": "Brasil 500 anos - AV.01-BRA-Extrativismo",
     "serie": "Brasil 500 anos",
     "ref": "024-TEL-BRA-AV.01-Extrativismo",
     "operator": "Telefonica",
@@ -5689,10 +5653,10 @@ window.telefonicaData = [
   },
   {
     "id": "037-TEL-CPA-AV.01-Campinas",
-    "title": "Cidades Paulistas - Campinas",
+    "title": "Cidades Paulistas - AV.01-CPA-Campinas",
     "serie": "Cidades Paulistas",
     "ref": "037-TEL-CPA-AV.01-Campinas",
-    "operator": "Telefonica",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/037-TEL-CPA-AV.01-Campinas.jpg"
   },
@@ -5784,7 +5748,7 @@ window.telefonicaData = [
     "ref": "032-TEL-AMI-AV.01-Amigos",
     "operator": "Telefonica",
     "price": 0.75,
-    "image": "fotos/outras/032-TEL-AMI-AV.01.jpg"
+    "image": "fotos/telefonica/032-TEL-AMI-AV.02.jpg"
   },
   {
     "id": "032-TEL-AMI-AV.01-Tres",
@@ -5950,19 +5914,19 @@ window.telefonicaData = [
   },
   {
     "id": "1000-TEL-ECO-AV.09-C.09",
-    "title": "Telefonica-Economia - Cartao azul com o orelhao",
+    "title": "Telefonica-Economia - C.09-ECO",
     "serie": "Telefonica-Economia",
-    "ref": "1000-TEL-ECO-AV.1A-Azul",
-    "operator": "Telefonica",
-    "price": 0.75,
-    "image": "fotos/telefonica/1000-TEL-USE-AV.01A.jpg"
+    "ref": "1000-TEL-ECO-AV.09-C.09",
+    "operator": "Telefônica",
+    "price": 6,
+    "image": "fotos/telefonica/1000-TEL-ECO-C.jpg"
   },
   {
     "id": "1000-TEL-LCO-AV.01-Posso",
-    "title": "Telefonica-Linha Controle - Posso ligar",
+    "title": "Telefonica-Linha Controle - AV.01-LCO-Posso",
     "serie": "Telefonica-Linha Controle",
-    "ref": "1000-TEL-LCO-AV.1A-Posso",
-    "operator": "Telefonica",
+    "ref": "1000-TEL-LCO-AV.01-Posso",
+    "operator": "Telefônica",
     "price": 0.75,
     "image": "fotos/telefonica/1000-TEL-LCO-AV.01.jpg"
   },
@@ -5995,18 +5959,18 @@ window.telefonicaData = [
   },
   {
     "id": "010-TEL-DIA-AV.01-Músico,",
-    "title": "Musico, Dia do",
+    "title": "Dias Comemorativos - Musico, Dia do",
     "serie": "Dias Comemorativos",
-    "ref": "010-TEL-DIA-AV.02-Musico",
+    "ref": "010-TEL-DIA-AV.01-Musico",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/010-TEL-DIA-AV.02-Musico.jpg"
   },
   {
     "id": "010-TEL-DIA-AV.01-Namorados,",
-    "title": "Namorados, Dia dos",
+    "title": "Dias Comemorativos - Namorados, Dia dos",
     "serie": "Dias Comemorativos",
-    "ref": "010-TEL-DIA-AV.03-Namorados",
+    "ref": "010-TEL-DIA-AV.02-Namorados",
     "operator": "Telefonica",
     "price": 0.75,
     "image": "fotos/telefonica/010-TEL-DIA-AV.03-Namorados.jpg"

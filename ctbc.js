@@ -203,7 +203,7 @@ window.ctbcData = [
     "serie": "12 e a nossa ligacao",
     "ref": "016-CT-12L-AV.02",
     "operator": "CTBC",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/ctbc/016-CTBC-12L-AV02.jpg"
   },
   {

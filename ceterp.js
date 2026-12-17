@@ -21,9 +21,9 @@ window.ceterpData = [
     "id": "001-CRP-RPR-C.0300",
     "title": "Ribeirao Preto - C.03 - COMPLETA",
     "serie": "Ribeirao Preto",
-    "ref": "01-CRP-RPR-C.3",
+    "ref": "001-CRP-RPR-C.03",
     "operator": "Ceterp",
-    "price": 5,
+    "price": 3,
     "image": "fotos/ceterp/001-CRP-RPR-C.3.jpg"
   }
 ];

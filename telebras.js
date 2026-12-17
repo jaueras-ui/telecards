@@ -1,5 +1,14 @@
 window.telebrasData = [
   {
+    "id": "custom-1793411459824",
+    "title": "010 - Cartões-Telebrás - Parques Nacionais - card nº 6 - Parque Nacional das Sete Cidades - PI",
+    "serie": "",
+    "ref": "010-TB-PAR-AV06",
+    "operator": "Telebrás",
+    "price": 1,
+    "image": "fotos/telebras/010-TB-PAR-AV06.JPG"
+  },
+  {
     "id": "custom-1794148275922",
     "title": "- Namoradeira ",
     "serie": "Série Dia dos Namorados",
@@ -24,7 +33,7 @@ window.telebrasData = [
     "ref": "010-TB-PAR-AV06",
     "operator": "Telebrás",
     "price": 0.75,
-    "image": "fotos/telebras/010-TB-PAR-AV06.jpg"
+    "image": "fotos/telebras/010-TB-PAR-AV06.JPG"
   },
   {
     "id": "001-TB-MON-C.02-02",
@@ -1888,177 +1897,6 @@ window.telebrasData = [
     "operator": "Telebrás",
     "price": 0.75,
     "image": "fotos/telebras/033-TB-CAP-AV02.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.01-01",
-    "title": "0800 / card nº 1",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.01",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV01.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.02-02",
-    "title": "Facilidade CPA - telefone vermelho / card nº 2",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.02",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV02.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.03-03",
-    "title": "Abraco ao orelhao / card nº 3",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.03",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV03.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.04-04",
-    "title": "Orelhao duplo / card nº 4",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.04",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV04.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.05-05",
-    "title": "25a de Orelhao / card nº 5",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.05",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV05.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.06-06",
-    "title": "Correio de voz / card nº 6",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.06",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV06.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.07-07",
-    "title": "Cuide do orelhao / card nº 7",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.07",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV07.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.08-08",
-    "title": "Proteja o orelhao / card nº 8",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.08",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV08.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.09-09",
-    "title": "Orelhoes no Brasil / card nº 9",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.09",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV09.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.10-10",
-    "title": "Centro de treinamento da Telebras / card nº 10",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.10",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV10.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.11-11",
-    "title": "Orelhao duplo / card nº 11",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.11",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV11.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.12-12",
-    "title": "Debito automatico / card nº 12",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.12",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV12.jpg"
-  },
-  {
-    "id": "034-TB-TEL-AV.13-13",
-    "title": "Telefone publico internacional / card nº 13",
-    "serie": "Telefone",
-    "ref": "034-TB-TEL-AV.13",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034-TB-TEL-AV13.jpg"
-  },
-  {
-    "id": "034A-TB-TEL-AV.01-01",
-    "title": "Fala Brasil / card nº 1",
-    "serie": "Telefone",
-    "ref": "034A-TB-TEL-AV.01",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV01.jpg"
-  },
-  {
-    "id": "034A-TB-TEL-AV.02-02",
-    "title": "0800 - ganhar premios / card nº 2",
-    "serie": "Telefone",
-    "ref": "034A-TB-TEL-AV.02",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV02.jpg"
-  },
-  {
-    "id": "034A-TB-TEL-AV.03-03",
-    "title": "Recorde da Telepar / card nº 3",
-    "serie": "Telefone",
-    "ref": "034A-TB-TEL-AV.03",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV03.jpg"
-  },
-  {
-    "id": "034A-TB-TEL-AV.04-04",
-    "title": "Predio da CTBC / card nº 4",
-    "serie": "Telefone",
-    "ref": "034A-TB-TEL-AV.04",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV04.jpg"
-  },
-  {
-    "id": "034A-TB-TEL-AV.05-05",
-    "title": "Telasa / card nº 5",
-    "serie": "Telefone",
-    "ref": "034A-TB-TEL-AV.05",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV05.jpg"
-  },
-  {
-    "id": "034A-TB-TEL-AV.06-06",
-    "title": "Correio de voz / card nº 6",
-    "serie": "Telefone",
-    "ref": "034A-TB-TEL-AV.06",
-    "operator": "Telebrás",
-    "price": 0.75,
-    "image": "fotos/telebras/034A-TB-TEL-AV06.jpg"
   },
   {
     "id": "040-TB-BRAS-AV.03-03",

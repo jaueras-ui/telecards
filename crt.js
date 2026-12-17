@@ -14,16 +14,16 @@ window.crtData = [
     "serie": "Série CRT",
     "ref": "001-CRT-CRT-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/001-CRT-CRT-AV.01.jpg"
   },
   {
     "id": "001-CRT-CRT-AV02",
-    "title": "CRT - Telefone vermelho",
+    "title": "Telefone comunitário - Telefone vermelho",
     "serie": "Série CRT",
-    "ref": "001-CRT-CRT-AV.02",
+    "ref": "001-CRT-CRT-AV02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 1,
     "image": "fotos/crt/001-CRT-CRT-AV.02.jpg"
   },
   {
@@ -32,7 +32,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.01.jpg"
   },
   {
@@ -41,7 +41,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.02.jpg"
   },
   {
@@ -50,7 +50,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.03",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.03.jpg"
   },
   {
@@ -59,7 +59,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.04",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.04.jpg"
   },
   {
@@ -67,9 +67,9 @@ window.crtData = [
     "title": "- Gorgonias",
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV05",
-    "operator": "CRT",
+    "operator": "crt",
     "price": 0.75,
-    "image": "fotos/crt/002-CRT-BEL-AV05.jpg"
+    "image": "fotos/crt/002-CRT-BEL-AV05.JPG"
   },
   {
     "id": "002-CRT-BEL-AV06",
@@ -77,7 +77,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.06",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.06.jpg"
   },
   {
@@ -86,7 +86,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.07",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.07.jpg"
   },
   {
@@ -95,7 +95,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.08",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.08.jpg"
   },
   {
@@ -104,7 +104,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.09",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.09.jpg"
   },
   {
@@ -113,7 +113,7 @@ window.crtData = [
     "serie": "Série Belezas do Mar",
     "ref": "002-CRT-BEL-AV.10",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/002-CRT-BEL-AV.10.jpg"
   },
   {
@@ -122,7 +122,7 @@ window.crtData = [
     "serie": "Série Propaganda ",
     "ref": "003-CRT-PROP-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/003-CRT-PROP-AV.01.jpg"
   },
   {
@@ -131,16 +131,16 @@ window.crtData = [
     "serie": "Série Propaganda",
     "ref": "003-CRT-PROP-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/003-CRT-PROP-AV.02.jpg"
   },
   {
     "id": "004-CRT-DES-C",
-    "title": "Desenho - C.06 - COMPLETA",
+    "title": "Desenho -C.06 - COMPLETA",
     "serie": "Série Desenho",
     "ref": "004-CRT-DES-C.06",
     "operator": "CRT",
-    "price": 7,
+    "price": 4,
     "image": "fotos/crt/004-CRT-DES-C.06.jpg"
   },
   {
@@ -149,7 +149,7 @@ window.crtData = [
     "serie": "Série Desenho",
     "ref": "004-CRT-DES-AV.03",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/004-CRT-DES-AV.03.jpg"
   },
   {
@@ -158,7 +158,7 @@ window.crtData = [
     "serie": "Série Desenho",
     "ref": "004-CRT-DES-AV.06",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/004-CRT-DES-AV.06.jpg"
   },
   {
@@ -167,7 +167,7 @@ window.crtData = [
     "serie": "Série Cidades Gaúchas",
     "ref": "005-CRT-CID-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/005-CRT-CID-AV.01.jpg"
   },
   {
@@ -176,7 +176,7 @@ window.crtData = [
     "serie": "Série Prédios Históricos",
     "ref": "006-CRT-PRE-AV.10",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/006-CRT-PRE-AV.10.jpg"
   },
   {
@@ -185,7 +185,7 @@ window.crtData = [
     "serie": "Série Prédios Históricos",
     "ref": "006-CRT-PRE-AV.07",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/006-CRT-PRE-AV.07.jpg"
   },
   {
@@ -194,7 +194,7 @@ window.crtData = [
     "serie": "Série Torres",
     "ref": "007-CRT-TOR-AV.05",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/007-CRT-TOR-AV.05.jpg"
   },
   {
@@ -203,7 +203,7 @@ window.crtData = [
     "serie": "Série Tecnologia",
     "ref": "008-CRT-TEC-AV.04",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/008-CRT-TEC-AV.04.jpg"
   },
   {
@@ -212,7 +212,7 @@ window.crtData = [
     "serie": "Série Tecnologia",
     "ref": "008-CRT-TEC-AV.05",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/008-CRT-TEC-AV.05.jpg"
   },
   {
@@ -220,9 +220,9 @@ window.crtData = [
     "title": "- Maltes",
     "serie": "Série Cães de Luxo",
     "ref": "009-CRT-CAES-AV02",
-    "operator": "CRT",
+    "operator": "crt",
     "price": 0.75,
-    "image": "fotos/crt/009-CRT-CAES-AV02.jpg"
+    "image": "fotos/crt/009-CRT-CAES-AV02.JPG"
   },
   {
     "id": "010-CRT-SLE-AV01",
@@ -239,7 +239,7 @@ window.crtData = [
     "serie": "Série Aviões",
     "ref": "011-CRT-AVI-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/011-CRT-AVI-AV.01.jpg"
   },
   {
@@ -248,7 +248,7 @@ window.crtData = [
     "serie": "Série Internacional",
     "ref": "012-CRT-INT-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/012-CRT-INT-AV.01.jpg"
   },
   {
@@ -257,7 +257,7 @@ window.crtData = [
     "serie": "Série Internacional",
     "ref": "012-CRT-INT-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/012-CRT-INT-AV.02.jpg"
   },
   {
@@ -266,7 +266,7 @@ window.crtData = [
     "serie": "Série Internacional",
     "ref": "012-CRT-INT-AV.03",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/012-CRT-INT-AV.03.jpg"
   },
   {
@@ -275,7 +275,7 @@ window.crtData = [
     "serie": "Série Internacional",
     "ref": "012-CRT-INT-AV.04",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/012-CRT-INT-AV.04.jpg"
   },
   {
@@ -284,7 +284,7 @@ window.crtData = [
     "serie": "Série Internacional",
     "ref": "012A-CRT-INT-AV.04",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/012A-CRT-INT-AV.04.jpg"
   },
   {
@@ -293,16 +293,16 @@ window.crtData = [
     "serie": "Série Internacional",
     "ref": "012A-CRT-INT-AV.05",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/012A-CRT-INT-AV.05.jpg"
   },
   {
     "id": "012A-CRT-INT-AV07",
     "title": "- Vista aerea do Beira-rio",
     "serie": "Série Internacional",
-    "ref": "012A-CRT-INT-AV.07",
+    "ref": "012A-CRT-INT-AV07",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 1,
     "image": "fotos/crt/012A-CRT-INT-AV.07.jpg"
   },
   {
@@ -311,7 +311,7 @@ window.crtData = [
     "serie": "Série Estâncias Históricas",
     "ref": "013-CRT-EST-AV.03",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/013-CRT-EST-AV.03.jpg"
   },
   {
@@ -320,7 +320,7 @@ window.crtData = [
     "serie": "Série Cidades",
     "ref": "014-CRT-CID-AV.04",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/014-CRT-CID-AV.04.jpg"
   },
   {
@@ -329,7 +329,7 @@ window.crtData = [
     "serie": "Série Praias e Lagoas",
     "ref": "015-CRT-PRA-AV.05",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/015-CRT-PRA-AV.05.jpg"
   },
   {
@@ -338,7 +338,7 @@ window.crtData = [
     "serie": "Série Carnaval - GAPA",
     "ref": "016-CRT-CAR-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/016-CRT-CAR-AV.01.jpg"
   },
   {
@@ -347,7 +347,7 @@ window.crtData = [
     "serie": "Série Carnaval - GAPA",
     "ref": "016-CRT-CAR-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/016-CRT-CAR-AV.02.jpg"
   },
   {
@@ -356,7 +356,7 @@ window.crtData = [
     "serie": "Série Brasil 500",
     "ref": "017-CRT-500-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/017-CRT-500-AV.01.jpg"
   },
   {
@@ -365,7 +365,7 @@ window.crtData = [
     "serie": "Série Brasil 500",
     "ref": "017-CRT-500-AV.03",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/017-CRT-500-AV.03.jpg"
   },
   {
@@ -374,7 +374,7 @@ window.crtData = [
     "serie": "Série Brasil 500",
     "ref": "017-CRT-500-AV.05",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/017-CRT-500-AV.05.jpg"
   },
   {
@@ -383,7 +383,7 @@ window.crtData = [
     "serie": "Série Brasil 500",
     "ref": "017-CRT-500-AV.06",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/017-CRT-500-AV.06.jpg"
   },
   {
@@ -392,7 +392,7 @@ window.crtData = [
     "serie": "Série Brasil 500",
     "ref": "017-CRT-500-AV.07",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/017-CRT-500-AV.07.jpg"
   },
   {
@@ -401,7 +401,7 @@ window.crtData = [
     "serie": "Série Brasil 500",
     "ref": "017-CRT-500-AV.08",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/017-CRT-500-AV.08.jpg"
   },
   {
@@ -410,7 +410,7 @@ window.crtData = [
     "serie": "Série Eu Te Amo",
     "ref": "018-CRT-NAM-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/018-CRT-NAM-AV.01.jpg"
   },
   {
@@ -419,7 +419,7 @@ window.crtData = [
     "serie": "Série Tele Facilidades",
     "ref": "019-CRT-FAC-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/019-CRT-FAC-AV.01.jpg"
   },
   {
@@ -428,7 +428,7 @@ window.crtData = [
     "serie": "Série Tele Facilidades",
     "ref": "019-CRT-FAC-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/019-CRT-FAC-AV.02.jpg"
   },
   {
@@ -437,7 +437,7 @@ window.crtData = [
     "serie": "Série Use Telefone",
     "ref": "020-CRT-USE-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/020-CRT-USE-AV.01.jpg"
   },
   {
@@ -446,7 +446,7 @@ window.crtData = [
     "serie": "Série Use Telefone",
     "ref": "020-CRT-USE-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/020-CRT-USE-AV.02.jpg"
   },
   {
@@ -455,7 +455,7 @@ window.crtData = [
     "serie": "Série Grêmio",
     "ref": "021-CRT-GRE-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/021-CRT-GRE-AV.01.jpg"
   },
   {
@@ -464,7 +464,7 @@ window.crtData = [
     "serie": "Série Grêmio",
     "ref": "021-CRT-GRE-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/021-CRT-GRE-AV.02.jpg"
   },
   {
@@ -473,7 +473,7 @@ window.crtData = [
     "serie": "Série Grêmio",
     "ref": "021A-CRT-GRE-AV.10",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/021A-CRT-GRE-AV.10.jpg"
   },
   {
@@ -482,7 +482,7 @@ window.crtData = [
     "serie": "Série CRT - Serviço adicionais",
     "ref": "022-CRT-SER-AV26",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/022-CRT-SER-AV.26.jpg"
   },
   {
@@ -491,7 +491,7 @@ window.crtData = [
     "serie": "Série CRT - Serviço adicionais",
     "ref": "022-CRT-SER-AV.27",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/022-CRT-SER-AV.27.jpg"
   },
   {
@@ -500,7 +500,7 @@ window.crtData = [
     "serie": "Série CRT - Telefonia Pública",
     "ref": "023-CRT-TPU-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/023-CRT-TPU-AV.01.jpg"
   },
   {
@@ -509,7 +509,7 @@ window.crtData = [
     "serie": "Série CRT - Telefonia Pública",
     "ref": "023-CRT-TPU-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/023-CRT-TPU-AV.02.jpg"
   },
   {
@@ -518,7 +518,7 @@ window.crtData = [
     "serie": "Série CRT - Telefonia Pública",
     "ref": "023-CRT-TPU-AV.03",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/023-CRT-TPU-AV.03.jpg"
   },
   {
@@ -527,7 +527,7 @@ window.crtData = [
     "serie": "Série CRT - Probleminha",
     "ref": "024-CRT-PRO-AV.01",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/024-CRT-PRO-AV.01.jpg"
   },
   {
@@ -536,7 +536,7 @@ window.crtData = [
     "serie": "Série CRT - Probleminha",
     "ref": "024-CRT-PRO-AV.02",
     "operator": "CRT",
-    "price": 0.75,
+    "price": 0.5,
     "image": "fotos/crt/024-CRT-PRO-AV.02.jpg"
   }
 ];

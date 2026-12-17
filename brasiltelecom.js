@@ -5,8 +5,8 @@ window.brasiltelecomData = [
     "serie": "Telefones",
     "ref": "001-BT-TEL-INC.06",
     "operator": "Brasil Telecom",
-    "price": 3,
-    "image": "fotos/brasil_telecom/001-BT-TEL-INC.06.jpg"
+    "price": 4,
+    "image": "fotos/brasil_telecom/001-BT-TEL-INC.jpg"
   },
   {
     "id": "001-BT-TEL-AV.06",
@@ -60,7 +60,7 @@ window.brasiltelecomData = [
     "ref": "002-BT-ANV-C.11",
     "operator": "Brasil Telecom",
     "price": 7,
-    "image": "fotos/brasil_telecom/002-BT-ANV-C.11.jpg"
+    "image": "fotos/brasil_telecom/002-BT-ANV-C.jpg"
   },
   {
     "id": "002-BT-ANV-AV.01",
@@ -150,7 +150,7 @@ window.brasiltelecomData = [
     "ref": "003 - BT - MTA - AV.03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/003 - BT - MTA - AV.03.jpg"
+    "image": "fotos/brasil_telecom/003-BT-MTA-AV03.jpg"
   },
   {
     "id": "003-BT-MTA-AV.04",
@@ -172,12 +172,12 @@ window.brasiltelecomData = [
   },
   {
     "id": "004-BT-COP-C.08",
-    "title": "Copa 2002 - C.08",
-    "serie": "Copa 2002",
+    "title": "- Copa 2002 (8 cards): COMPLETA",
+    "serie": "Série Copa 2002",
     "ref": "004-BT-COP-C.08",
     "operator": "Brasil Telecom",
     "price": 5,
-    "image": "fotos/brasil_telecom/004-BT-COP-C.08.jpg"
+    "image": "fotos/brasil_telecom/004-BT-COP-C.jpg"
   },
   {
     "id": "004-BT-COP-AV.01",
@@ -294,7 +294,7 @@ window.brasiltelecomData = [
     "ref": "006-BT-FER-C.04",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/006-BT-FER-C.04.jpg"
+    "image": "fotos/brasil_telecom/006-BT-FER-C.jpg"
   },
   {
     "id": "006-BT-FER-AV.01",
@@ -330,7 +330,7 @@ window.brasiltelecomData = [
     "ref": "007-BT-TEC-C.10",
     "operator": "Brasil Telecom",
     "price": 6,
-    "image": "fotos/brasil_telecom/007-BT-TEC-C.10.jpg"
+    "image": "fotos/brasil_telecom/007-BT-TEC-C.jpg"
   },
   {
     "id": "007-BT-TEC-AV.01",
@@ -388,12 +388,12 @@ window.brasiltelecomData = [
   },
   {
     "id": "009-BT-INV-C.04",
-    "title": "Inverno - C.04",
-    "serie": "Inverno",
+    "title": "- Inverno (4 cards): COMPLETA",
+    "serie": "Série Inverno ",
     "ref": "009-BT-INV-C.04",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/009-BT-INV-C.04.jpg"
+    "image": "fotos/brasil_telecom/009-BT-INV-C.jpg"
   },
   {
     "id": "009-BT-INV-AV.01",
@@ -429,7 +429,7 @@ window.brasiltelecomData = [
     "ref": "010-BT-OUT-C.04",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/010-BT-OUT-C.04.jpg"
+    "image": "fotos/brasil_telecom/010-BT-OUT-C.jpg"
   },
   {
     "id": "010-BT-OUT-AV.02",
@@ -460,12 +460,12 @@ window.brasiltelecomData = [
   },
   {
     "id": "011-BT-MAE-C.04",
-    "title": "Dia das Maes - C.04",
-    "serie": "Dia das Maes",
+    "title": "Dia das Mães (4 cards): COMPLETA ",
+    "serie": "Série Dia das Mães",
     "ref": "011-BT-MAE-C.04",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/011-BT-MAE-C.04.jpg"
+    "image": "fotos/brasil_telecom/011-BT-MAE-C.jpg"
   },
   {
     "id": "012-BT-FNO-AV.02",
@@ -532,12 +532,12 @@ window.brasiltelecomData = [
   },
   {
     "id": "014-BT-SIG-C.12",
-    "title": "Signos - C.12",
-    "serie": "Signos",
+    "title": "Signos (12 cards): COMPLETA ",
+    "serie": "Série Signos",
     "ref": "014-BT-SIG-C.12",
     "operator": "Brasil Telecom",
     "price": 7,
-    "image": "fotos/brasil_telecom/014-BT-SIG-C.12.jpg"
+    "image": "fotos/brasil_telecom/014-BT-SIG-C.jpg"
   },
   {
     "id": "014-BT-SIG-AV.02",
@@ -748,12 +748,12 @@ window.brasiltelecomData = [
   },
   {
     "id": "019-BT-IRO-C.04",
-    "title": "IronMan - C.04",
-    "serie": "IronMan",
+    "title": " IronMan (4 cards): COMPLETA",
+    "serie": "Série IronMan",
     "ref": "019-BT-IRO-C.04",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/019-BT-IRO-C.04.jpg"
+    "image": "fotos/brasil_telecom/019-BT-IRO-C.jpg"
   },
   {
     "id": "019-BT-IRO-AV.01",
@@ -870,7 +870,7 @@ window.brasiltelecomData = [
     "ref": "025-BT-AVI-C.04",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/025-BT-AVI-C.04.jpg"
+    "image": "fotos/brasil_telecom/025-BT-AVI-C.jpg"
   },
   {
     "id": "025-BT-AVI-AV.01",
@@ -1095,7 +1095,7 @@ window.brasiltelecomData = [
     "ref": "040-BT-NAM-AV.02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/040-BT-NAM-AV.02.jpg"
+    "image": "fotos/brasil_telecom/040_namorados_02.jpg"
   },
   {
     "id": "040-BT-NAM-AV.03",
@@ -1104,7 +1104,7 @@ window.brasiltelecomData = [
     "ref": "040-BT-NAM-AV.03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/040-BT-NAM-AV.03.jpg"
+    "image": "fotos/brasil_telecom/040_namorados_03.jpg"
   },
   {
     "id": "041-BT-VER-AV.01",
@@ -1113,7 +1113,7 @@ window.brasiltelecomData = [
     "ref": "041-BT-VER-AV.01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/041-BT-VER-AV.01.jpg"
+    "image": "fotos/brasil_telecom/041_dicas_01.jpg"
   },
   {
     "id": "041-BT-VER-AV.04",
@@ -1126,12 +1126,12 @@ window.brasiltelecomData = [
   },
   {
     "id": "042-BT-CRI-C.02",
-    "title": "Dia das Criancas 2005 - C.02",
-    "serie": "Dia das Criancas 2005",
+    "title": "Dia das Crianças 2005 (2 cards): COMPLETA",
+    "serie": "Série Dia das Crianças 2005",
     "ref": "042-BT-CRI-C.02",
     "operator": "Brasil Telecom",
     "price": 2,
-    "image": "fotos/brasil_telecom/042-BT-CRI-C.02.jpg"
+    "image": "fotos/brasil_telecom/042-BT-CRI-C.jpg"
   },
   {
     "id": "042-BT-CRI-AV.01",
@@ -1140,7 +1140,7 @@ window.brasiltelecomData = [
     "ref": "042-BT-CRI-AV.01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/042-BT-CRI-AV.01.jpg"
+    "image": "fotos/brasil_telecom/042_cri_01.jpg"
   },
   {
     "id": "043-BT-COM-AV.01",
@@ -1158,7 +1158,7 @@ window.brasiltelecomData = [
     "ref": "044-BT-INC-C.02",
     "operator": "Brasil Telecom",
     "price": 2,
-    "image": "fotos/brasil_telecom/044-BT-INC-C.02.jpg"
+    "image": "fotos/brasil_telecom/044-BT-INC-C.jpg"
   },
   {
     "id": "044-BT-INC-AV.01",
@@ -1230,7 +1230,7 @@ window.brasiltelecomData = [
     "ref": "049-BT-OCE-C.04",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/049-BT-OCE-C.04.jpg"
+    "image": "fotos/brasil_telecom/049-BT-OCE-C.jpg"
   },
   {
     "id": "050-BT-P&R-C.02",
@@ -1239,7 +1239,7 @@ window.brasiltelecomData = [
     "ref": "050-BT-P&R-C.02",
     "operator": "Brasil Telecom",
     "price": 2,
-    "image": "fotos/brasil_telecom/050-BT-P&R-C.02.jpg"
+    "image": "fotos/brasil_telecom/050-BT-P.R-C.02.jpg"
   },
   {
     "id": "050-BT-P&R-AV.02",
@@ -1248,7 +1248,7 @@ window.brasiltelecomData = [
     "ref": "050-BT-P&R-AV.02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/050-BT-P&R-AV.02.jpg"
+    "image": "fotos/brasil_telecom/061-BT-PAS-AV02.jpg"
   },
   {
     "id": "051-BT-PHQ-AV.10",
@@ -1401,7 +1401,7 @@ window.brasiltelecomData = [
     "ref": "061-BT-PAS-AV.04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/061-BT-PAS-AV.04.jpg"
+    "image": "fotos/brasil_telecom/061_pas_04.jpg"
   },
   {
     "id": "062-BT-TIA-AV.01",
@@ -1428,7 +1428,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.01",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.01.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-001.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.02",
@@ -1437,7 +1437,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.02",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.02.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-002.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.03",
@@ -1446,7 +1446,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.03",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.03.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-003.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.04",
@@ -1455,7 +1455,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.04",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.04.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-004.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.05",
@@ -1464,7 +1464,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.05",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.05.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-005.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.06",
@@ -1473,7 +1473,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.06",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.06.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-006.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.07",
@@ -1482,7 +1482,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.07",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.07.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-007.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.08",
@@ -1491,7 +1491,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.08",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.08.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-008.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.09",
@@ -1500,7 +1500,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.09",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.09.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-009.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.10",
@@ -1509,7 +1509,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.10",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.10.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-010.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.11",
@@ -1518,7 +1518,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.11",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.11.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-011.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.12",
@@ -1527,7 +1527,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.12",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.12.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-012.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.13",
@@ -1536,7 +1536,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.13",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.13.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-013.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.14",
@@ -1545,7 +1545,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.14",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.14.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-014.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.15",
@@ -1554,7 +1554,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.15",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.15.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-015.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.16",
@@ -1563,7 +1563,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.16",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.16.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-016.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.17",
@@ -1572,7 +1572,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.17",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.17.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-017.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.18",
@@ -1581,7 +1581,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.18",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.18.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-018.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.19",
@@ -1590,7 +1590,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.19",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.19.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-019.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.20",
@@ -1599,7 +1599,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.20",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.20.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-020.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.21",
@@ -1608,7 +1608,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.21",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.21.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-021.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.22",
@@ -1617,7 +1617,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.22",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.22.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-022.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.23",
@@ -1626,7 +1626,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.23",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.23.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-023.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.24",
@@ -1635,7 +1635,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.24",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.24.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-024.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.25",
@@ -1644,7 +1644,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.25",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.25.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-025.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.26",
@@ -1653,7 +1653,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.26",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.26.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-026.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.27",
@@ -1671,7 +1671,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.28",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.28.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-028.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.29",
@@ -1680,7 +1680,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.29",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.29.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-029.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.30",
@@ -1689,7 +1689,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.30",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.30.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-030.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.31",
@@ -1698,7 +1698,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.31",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.31.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-031.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.32",
@@ -1707,7 +1707,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.32",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.32.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-032.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.33",
@@ -1716,7 +1716,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.33",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.33.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-033.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.34",
@@ -1725,7 +1725,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.34",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.34.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-034.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.35",
@@ -1734,7 +1734,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.35",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.35.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-035.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.36",
@@ -1743,7 +1743,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.36",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.36.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-036.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.37",
@@ -1752,7 +1752,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.37",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.37.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-037.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.38",
@@ -1761,7 +1761,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.38",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.38.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-038.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.39",
@@ -1770,7 +1770,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.39",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.39.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-039.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.40",
@@ -1779,7 +1779,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.40",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.40.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-040.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.41",
@@ -1788,7 +1788,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.41",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.41.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-041.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.42",
@@ -1797,7 +1797,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.42",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.42.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-042.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.43",
@@ -1806,7 +1806,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.43",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.43.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-043.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.44",
@@ -1815,7 +1815,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.44",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.44.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-044.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.45",
@@ -1824,7 +1824,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.45",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.45.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-045.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.46",
@@ -1833,7 +1833,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.46",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.46.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-046.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.47",
@@ -1842,7 +1842,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.47",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.47.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-047.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.48",
@@ -1851,7 +1851,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.48",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.48.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-048.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.49",
@@ -1860,7 +1860,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.49",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.49.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-049.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.50",
@@ -1869,7 +1869,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.50",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.50.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-050.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.51",
@@ -1878,7 +1878,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.51",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.51.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-051.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.52",
@@ -1887,16 +1887,16 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.52",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.52.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-052.jpg"
   },
   {
     "id": "1000-BT-PRO1-INC.03",
-    "title": "Propaganda - INC.03",
-    "serie": "Propaganda",
+    "title": " Propaganda - INCOMPL.: 3 card - LOTE",
+    "serie": "Série Propaganda ",
     "ref": "1000-BT-PRO1-INC.03",
     "operator": "Brasil Telecom",
     "price": 2,
-    "image": "fotos/brasil_telecom/1000-BT-PRO1-INC.03.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-040.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.54",
@@ -1905,7 +1905,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.54",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.54.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-054.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.55",
@@ -1914,7 +1914,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.55",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.55.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-055.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.56",
@@ -1923,7 +1923,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.56",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.56.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-056.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.57",
@@ -1932,7 +1932,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.57",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.57.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-057.jpg"
   },
   {
     "id": "1000-BT-PRO2-INC.03",
@@ -1941,7 +1941,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO2-INC.03",
     "operator": "Brasil Telecom",
     "price": 2,
-    "image": "fotos/brasil_telecom/1000-BT-PRO2-INC.03.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-058.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.59",
@@ -1950,7 +1950,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.59",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.59.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-059.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.60",
@@ -1959,7 +1959,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.60",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.60.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-060.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.60A",
@@ -1977,7 +1977,7 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO3-INC.06",
     "operator": "Brasil Telecom",
     "price": 3,
-    "image": "fotos/brasil_telecom/1000-BT-PRO3-INC.06.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-061.jpg"
   },
   {
     "id": "1000-BT-PRO-AV.62",
@@ -1986,16 +1986,16 @@ window.brasiltelecomData = [
     "ref": "1000-BT-PRO-AV.62",
     "operator": "Brasil Telecom",
     "price": 0.75,
-    "image": "fotos/brasil_telecom/1000-BT-PRO-AV.62.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-062.jpg"
   },
   {
     "id": "1000-BT-PRO4-INC.09",
-    "title": "Propaganda - INC.09",
-    "serie": "Propaganda",
+    "title": "Propaganda: INCOMPL.: 9 card - LOTE",
+    "serie": "Série Propaganda",
     "ref": "1000-BT-PRO4-INC.09",
     "operator": "Brasil Telecom",
     "price": 5,
-    "image": "fotos/brasil_telecom/1000-BT-PRO4-INC.09.jpg"
+    "image": "fotos/brasil_telecom/1000-BT-063.jpg"
   },
   {
     "id": "1000-BT-PRO4-AV.64",
